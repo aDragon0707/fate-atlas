@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "title": "魔术修炼体系 & 实力规格客观参考",
+    "disclaimer": "型月世界观的核心铁律是「神秘相性 + 魔力供给 + 场地/性格弱点 > 纯纸面数值」。以下分层仅按官方背景设定规格大致归类、同档不分先后，绝非绝对胜负排行，供看番理清体系参考，欢迎同好交流指正。"
+  },
+  "cultivationPath": [
+    {
+      "step": "01 先天底子",
+      "title": "魔术回路 × 属性 × 起源",
+      "summary": "魔术师的“灵根”先天决定上限：回路数量与质量终身固定；属性分五大元素（地水火风空）与罕见架空元素（樱的「虚数」）；起源是灵魂从根源诞生时的绝对方向性（如切嗣「切断与结合」、士郎「剑」）。",
+      "examples": ["tohsaka-rin", "matou-sakura", "emiya-shirou"]
+    },
+    {
+      "step": "02 家族传功",
+      "title": "魔术刻印（世代积累外挂）",
+      "summary": "把历代祖先毕生钻研的魔术式固化成器官移植给唯一继承人，相当于免去数百年重复造轮子。这就是魔术名门普遍执行“一子继承”的冷酷根源，也是无刻印的卫宫士郎练魔术九死一生的原因。",
+      "examples": ["tohsaka-tokiomi", "tohsaka-rin", "kayneth"]
+    },
+    {
+      "step": "03 流派与礼装",
+      "title": "专精流派 & 概念礼装 / 魔眼",
+      "summary": "不同魔术师依家族传统专精特定赛道：宝石储魔（远坂）、原初卢恩与完美人偶（苍崎橙子）、童话使魔（久远寺有珠）、虫魔术（间桐）、直死/石化魔眼，以及用圣遗物/起源弹放大实战效能。",
+      "examples": ["aozaki-touko", "kuonji-alice", "emiya-kiritsugu"]
+    },
+    {
+      "step": "04 禁断顶点",
+      "title": "固有结界（逼近真魔法边缘）",
+      "summary": "常规魔术的最高禁断奥义：将施术者扭曲的内心风景强行覆写现实世界（如红A的无限剑制、征服王的王之军势、尼禄的黄金剧场）。因违背星球法则，会持续遭到盖亚抑止力排斥修正，魔力耗费极大。",
+      "examples": ["emiya-archer", "iskandar", "nero-claudius"]
+    },
+    {
+      "step": "05 极少数奇迹",
+      "title": "触及根源 → 登临五大真魔法",
+      "summary": "全魔术界追求的终极彼岸：突破“科学未来也能实现”的魔术范畴，掌握人类科技永不可能重现的五大真魔法（如第二法平行世界、第三法灵魂物质化、第五法时间因果借贷）。",
+      "examples": ["zelretch", "aozaki-aoko", "illyasviel"]
+    }
+  ],
+  "clockTowerRanks": [
+    {
+      "rank": "冠位（Grand）",
+      "level": 7,
+      "badge": "最高荣誉阶位",
+      "desc": "魔术协会最高色彩荣誉位，代表该学科旷世奇才（如苍崎橙子获冠位称号「伤痛之赤」）。注意：此“冠位”是魔术师阶位，与 FGO 英灵侧“冠位从者 Grand Class”并非同一概念！",
+      "chars": ["aozaki-touko"]
+    },
+    {
+      "rank": "色位（Brand）",
+      "level": 6,
+      "badge": "学科王牌",
+      "desc": "各学科绝对顶尖的荣誉席位，通常会获赐色彩名号，是时钟塔各大派系真正的中流砥柱与学术权威。",
+      "chars": ["kayneth"]
+    },
+    {
+      "rank": "典位（Pride）",
+      "level": 5,
+      "badge": "名门骨干",
+      "desc": "实力雄厚的资深精英阶层，多数名门当主与强力独立魔术师处于此区间（部分拥有实战底牌者战力可逼近色位）。",
+      "chars": ["tohsaka-tokiomi", "matou-zouken"]
+    },
+    {
+      "rank": "祭位（Fes）",
+      "level": 4,
+      "badge": "特殊功绩特批",
+      "desc": "不按纯魔力强弱、而是专门授予有非凡学术/教学/特殊贡献者的荣誉位——埃尔梅罗二世虽魔术天赋三流，凭无双解析力与桃李满天下破格获此席位。",
+      "chars": ["waver-velvet"]
+    },
+    {
+      "rank": "开位（Cause）",
+      "level": 3,
+      "badge": "正式中坚",
+      "desc": "真正独当一面的正式魔术师门槛，也是多数年轻天才踏入时钟塔后率先拿下的证明（远坂凛五战后入时钟塔即展现远超同辈的上位潜质）。",
+      "chars": ["tohsaka-rin", "gray"]
+    },
+    {
+      "rank": "长子（Count） & 末子（Frame）",
+      "level": 1,
+      "badge": "见习与学徒",
+      "desc": "魔术协会的基础见习与入门学徒阶层；像卫宫士郎、卫宫切嗣这类偏科野路子则根本不走时钟塔阶位体系，但实战针对性极强。",
+      "chars": ["emiya-shirou", "emiya-kiritsugu"]
+    }
+  ],
+  "servantMetrics": {
+    "stats": [
+      { "grade": "E ~ A", "meaning": "以普通人类为基准 1，E=10、D=20、C=30、B=40、A=50（数值每进一阶代表显著身体/魔力规格跃升）。" },
+      { "grade": "+ / ++ / +++", "meaning": "并非永久加分，而是指在特定条件触发的瞬间，基础数值可以临时翻倍（+ 为 2 倍，++ 为 3 倍）。" },
+      { "grade": "EX（高频误区！）", "meaning": "EX 绝不等于“无敌或最强”！它的准确含义是“规格特殊，超出常规测量尺子无法量化比较”（既有乖离剑这类灭世级，也有特殊概念/极弱异质技能）。" }
+    ],
+    "noblePhantasms": [
+      { "type": "对人宝具", "note": "单体精准必杀，耗魔低、针对性极强（如库·丘林「刺穿死棘之枪」、小次郎「燕返」级别剑技）。" },
+      { "type": "对军宝具", "note": "覆盖整支军团的广域压制（如征服王「王之军势」、红A/士郎「无限剑制」）。" },
+      { "type": "对城宝具", "note": "一击夷平城堡与防线的超高出力光炮（如阿尔托莉雅「誓约胜利之剑 Excalibur」）。" },
+      { "type": "对界 / 对肃正", "note": "直接干涉世界法则或空间本身（如吉尔伽美什「乖离剑 Ea」、玛修防御壁垒）。" },
+      { "type": "冠位灵基（Grand）", "note": "抑止力为讨伐「人类恶 Beast」特批的超高维容器，规格远超常规圣杯战争七职阶。" }
+    ],
+    "deadApostleLadder": [
+      { "tier": "真祖（星球侧顶峰）", "note": "盖亚以朱月为模板创造的自然灵，爱尔奎特即最高位真祖公主。" },
+      { "tier": "死徒二十七祖", "note": "仅在月姬世界线成立的暗夜霸权阶梯，凭「原理血戒」掌握足以撼动文明的异能。" },
+      { "tier": "上位 / 常规死徒", "note": "由人类魔术师追求永生或遭吸血转化而成，在 Fate 世界线受人理压制未成二十七祖制度。" }
+    ]
+  },
+  "powerTiers": [
+    {
+      "code": "Spec S",
+      "name": "星球 / 宇宙终极规格",
+      "accent": "#e3bf78",
+      "desc": "超出人类文明尺度的行星生命体、根源特异点与神域完全体（注：根源式因无战斗欲望设定上不参与常规比拼；常规状态两仪式归入 Spec D）。",
+      "chars": ["arcueid-brunestud", "ryougi-shiki"]
+    },
+    {
+      "code": "Spec A",
+      "name": "五大魔法使 · 人类恶 · 冠位与神灵化",
+      "accent": "#c44444",
+      "desc": "掌握真魔法的奇迹执掌者、FGO 冠位灵基/冠位候补、七大人类恶 Beast 以及彻底神灵化的狮子王，规格整体凌驾于常规圣杯从者之上。",
+      "chars": ["zelretch", "aozaki-aoko", "romani-archaman", "merlin", "artoria-pendragon"]
+    },
+    {
+      "code": "Spec B",
+      "name": "常规圣杯战争·破格神话天花板",
+      "accent": "#d4a653",
+      "desc": "在常规七职阶召唤体系里站到纸面与神格最顶层的顶级大英雄（同档不分先后：认真态闪闪、真恩奇都、迦尔纳、阿喀琉斯、全盛/复仇者赫拉克勒斯）。",
+      "chars": ["gilgamesh", "enkidu", "karna", "achilles", "heracles"]
+    },
+    {
+      "code": "Spec C",
+      "name": "常规顶尖从者主力",
+      "accent": "#53b08e",
+      "desc": "各方圣杯战争的绝对中坚主力：拥有顶尖武艺、神代魔术或一击逆转战局的顶级宝具，在合适御主供魔与相性下完全具备掀翻上位者的机会。",
+      "chars": ["artoria-pendragon", "cu-chulainn", "lancelot", "iskandar", "medusa", "medea", "mordred", "jeanne-darc", "amakusa-shirou", "nero-claudius"]
+    },
+    {
+      "code": "Spec D",
+      "name": "跨界奇才 · 异能者 · 战术特化选手",
+      "accent": "#5b9bd5",
+      "desc": "虽然面板数值或肉体不及神话大英雄，却凭直死魔眼、完美人偶、固有结界、纯剑技或极端反魔术战术屡屡上演“以下克上”名场面的核心人物。",
+      "chars": ["aozaki-touko", "kuonji-alice", "tohno-shiki", "emiya-archer", "sasaki-kojirou", "hassan-cursed-arm", "kotomine-kirei", "emiya-kiritsugu", "emiya-shirou", "gray"]
+    },
+    {
+      "code": "Spec E",
+      "name": "常规魔术师 · 智囊与凡人御主",
+      "accent": "#9b7ede",
+      "desc": "单兵肉搏并非强项，但他们是驱动整场战争的真正大脑与灵魂：远坂凛的宝石爆发、二世的顶级魔术解析、立香统御数百英灵的共情力，往往比单纯武力更决定胜负。",
+      "chars": ["tohsaka-rin", "kayneth", "tohsaka-tokiomi", "matou-zouken", "waver-velvet", "fujimaru-ritsuka", "mash-kyrielight", "kokutou-mikiya", "angra-mainyu"]
+    }
+  ],
+  "upsetCases": [
+    {
+      "title": "无限剑制天克王之财宝",
+      "badge": "Spec D 反杀 Spec B",
+      "left": ["emiya-shirou"],
+      "right": ["gilgamesh"],
+      "reason": "不是士郎数值比英雄王高！而是结界内早已插满待命复制剑、出剑速度比王财“开门发射”快零点几秒，叠加英雄王对凡人极度轻敌拒穿黄金甲、迟拔乖离剑。",
+      "anchor": "fsn-ubw#analysis"
+    },
+    {
+      "title": "现代杀手降维打击色位君主",
+      "badge": "野路子完克名门",
+      "left": ["emiya-kiritsugu"],
+      "right": ["kayneth"],
+      "reason": "正面比魔术肯尼斯碾压切嗣十条街；但切嗣根本不按魔术师规矩决斗——先 C4 夷平整栋酒店，再用专克高魔力回路的「起源弹」一枪令对方自身魔力反噬报废。",
+      "anchor": "fate-zero#outline"
+    },
+    {
+      "title": "白昼偷袭十七分割真祖公主",
+      "badge": "概念异能越级",
+      "left": ["tohno-shiki"],
+      "right": ["arcueid-brunestud"],
+      "reason": "全盛爱尔奎特规格远超人类，但在白昼压制七成力量且毫无防备时，直死之魔眼直接无视防御数值沿“死线”概念斩断，证明概念克制可跨越鸿沟。",
+      "anchor": "tsukihime#outline"
+    },
+    {
+      "title": "剑鞘阿瓦隆完防对界乖离剑",
+      "badge": "绝对概念防御",
+      "left": ["artoria-pendragon"],
+      "right": ["gilgamesh"],
+      "reason": "「远离尘世的理想乡」不是堆护甲厚度，而是直接将持有者置入连五大魔法都难以干涉的妖精乡隔离层，令毁天灭地的对界宝具 Ea 彻底落空。",
+      "anchor": "fsn-fate#outline"
+    }
+  ]
+}

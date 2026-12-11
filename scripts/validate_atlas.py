@@ -57,6 +57,7 @@ def main():
     manifest = load_json("portraits_manifest.json")
     visuals = load_json("visual_storyboards.json")
     posters_manifest = load_json("posters_manifest.json")
+    systems = load_json("systems.json")
     posters_dir = ROOT / "assets" / "posters"
 
     # 1. Validate works and collect section anchors
@@ -223,12 +224,45 @@ def main():
                 if cid not in char_ids:
                     errors.append(f"Work '{slug}' storyboard references unknown char: {cid}")
 
+    # 7. Validate cultivation & power specification systems
+    if not str(systems.get("meta", {}).get("disclaimer", "")).strip():
+        errors.append("systems.json missing non-empty meta.disclaimer")
+    for idx, step in enumerate(systems.get("cultivationPath", [])):
+        for cid in step.get("examples", []):
+            if cid not in char_ids:
+                errors.append(f"systems.cultivationPath[{idx}] unknown char: {cid}")
+    for idx, rank in enumerate(systems.get("clockTowerRanks", [])):
+        for cid in rank.get("chars", []):
+            if cid not in char_ids:
+                errors.append(f"systems.clockTowerRanks[{idx}] unknown char: {cid}")
+    for idx, tier in enumerate(systems.get("powerTiers", [])):
+        for cid in tier.get("chars", []):
+            if cid not in char_ids:
+                errors.append(f"systems.powerTiers[{idx}] unknown char: {cid}")
+    for idx, uc in enumerate(systems.get("upsetCases", [])):
+        for cid in list(uc.get("left", [])) + list(uc.get("right", [])):
+            if cid not in char_ids:
+                errors.append(f"systems.upsetCases[{idx}] unknown char: {cid}")
+        anchor = uc.get("anchor", "")
+        if "#" not in anchor:
+            errors.append(f"systems.upsetCases[{idx}] missing #section in anchor: {anchor}")
+        else:
+            ws, sec = anchor.split("#", 1)
+            if ws not in work_slugs or sec not in work_anchors.get(ws, set()):
+                errors.append(f"systems.upsetCases[{idx}] broken anchor: {anchor}")
+
     # Report
     print("=== Fate Grand Atlas Validation Report ===")
     print(f"Works validated       : {len(works)} (visual storyboards: {len(work_visuals)})")
     print(f"Official posters      : {len(posters_manifest)}")
     print(f"Characters validated  : {len(characters)} (unique Bangumi portraits: {len(seen_bgm_ids)})")
     print(f"Relations validated   : {len(relations)} (0 isolated characters)")
+    print(
+        f"Systems validated     : {len(systems.get('cultivationPath', []))} cultivation steps, "
+        f"{len(systems.get('clockTowerRanks', []))} Clock Tower rank tiers, "
+        f"{len(systems.get('powerTiers', []))} spec tiers, "
+        f"{len(systems.get('upsetCases', []))} upset cases"
+    )
     print(f"Inline [[char:...]]   : {total_char_links}")
     print(f"Inline [[work:...]]   : {total_work_links}")
     if warnings:
