@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Fate &amp; TYPE-MOON 圣杯档案馆 · Fate Grand Atlas</title>
-  <meta name="description" content="Fate 全系列观影引导、冬木圣杯战争编年史、18部深度剧情与细节分析、50位去重核心人物高清头像与可交互命运纠缠身份图谱。" />
+  <title>Fate 剧情梳理 · 边看边理的图文关系笔记</title>
+  <meta name="description" content="个人整理的 Fate & 型月全系列剧情梳理笔记：追番顺序、圣杯战争时间线、18部图文故事板与50位核心人物关系图谱。" />
   <link rel="stylesheet" href="styles.css" />
   <script id="artifact-contract" type="application/json">
   {
@@ -41,13 +41,13 @@
           </svg>
         </span>
         <span class="brand-text">
-          <span class="brand-title">圣杯档案馆</span>
-          <span class="brand-sub">FATE GRAND ATLAS</span>
+          <span class="brand-title">Fate 剧情梳理</span>
+          <span class="brand-sub">FATE STORY NOTES</span>
         </span>
       </a>
 
       <nav class="main-nav" aria-label="主导航">
-        <a href="#guide" class="nav-link" data-nav="guide">观影引导</a>
+        <a href="#guide" class="nav-link" data-nav="guide">剧情梳理</a>
         <a href="#chronicle" class="nav-link" data-nav="chronicle">圣杯编年史</a>
         <a href="#work/fate-zero" class="nav-link" data-nav="works">剧情与分析</a>
         <a href="#graph" class="nav-link" data-nav="graph">命运图谱</a>
@@ -90,13 +90,62 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <strong>Fate &amp; TYPE-MOON 圣杯档案馆</strong> · 全开放百科 · 权威设定交叉核验与去重版
+        <strong>Fate 剧情梳理</strong> · 个人追番与设定整理笔记
       </div>
       <div class="footer-note">
-        本站点为非商业同人学习与设定考据整理项目；核心设定交叉核验自 <em>Fate/complete material</em>、<em>FGO Material</em> 与 <em>TYPE-MOON Ace</em> 官方年表（截至 2026 年 12 月）。角色图像检索自 Bangumi 公开词条，作品与角色著作权归 TYPE-MOON / ufotable / Aniplex 及各制作委员会所有。
+        本页为追番过程中顺手整理的非商业学习笔记，时间线与设定参考公开设定集与社区资料交叉核对，难免有理解偏差或遗漏，欢迎同好交流指正。角色头像与海报来源 Bangumi 公开条目，作品与角色著作权归 TYPE-MOON / ufotable / Aniplex 及各制作委员会所有。
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Fixed Bottom App Navigation Bar (<= 960px) -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="移动端底部导航">
+    <a href="#guide" class="mobile-tab" data-nav="guide">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M4 6h16M4 12h16M4 18h10"/>
+      </svg>
+      <span>梳理</span>
+    </a>
+    <a href="#chronicle" class="mobile-tab" data-nav="chronicle">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/>
+        <polyline points="12 7 12 12 15.5 14"/>
+      </svg>
+      <span>编年史</span>
+    </a>
+    <a href="#work/fate-zero" class="mobile-tab" data-nav="works">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13z"/>
+        <path d="M8 7h8M8 11h8"/>
+      </svg>
+      <span>剧情</span>
+    </a>
+    <a href="#graph" class="mobile-tab" data-nav="graph">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <circle cx="6" cy="12" r="2.5"/>
+        <circle cx="18" cy="6" r="2.5"/>
+        <circle cx="18" cy="18" r="2.5"/>
+        <line x1="8.3" y1="10.9" x2="15.7" y2="7.1"/>
+        <line x1="8.3" y1="13.1" x2="15.7" y2="16.9"/>
+      </svg>
+      <span>图谱</span>
+    </a>
+    <a href="#characters" class="mobile-tab" data-nav="characters">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <circle cx="9" cy="8" r="3.5"/>
+        <path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/>
+        <circle cx="17" cy="9" r="2.5"/>
+        <path d="M16.5 14.5c2.2.3 4.5 1.8 4.5 5.5"/>
+      </svg>
+      <span>人物</span>
+    </a>
+    <a href="#lore" class="mobile-tab" data-nav="lore">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <polygon points="12 3 14.8 9.2 21.5 9.8 16.4 14.3 17.9 21 12 17.4 6.1 21 7.6 14.3 2.5 9.8 9.2 9.2"/>
+      </svg>
+      <span>法则</span>
+    </a>
+  </nav>
 
   <!-- Right Slide-Over Character Identity & Plot-Link Dossier Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
@@ -111,16 +160,31 @@
     <div class="drawer-body" id="drawerBody"></div>
   </aside>
 
-  <!-- Global Command Palette Search Modal -->
+  <!-- Global Command Palette / Mobile Full-Sheet Search Modal -->
   <div class="modal-backdrop" id="searchModal" aria-hidden="true">
     <div class="search-dialog" role="dialog" aria-modal="true" aria-label="全局检索">
       <div class="search-input-row">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <circle cx="11" cy="11" r="7"/>
           <line x1="16.5" y1="16.5" x2="21" y2="21"/>
         </svg>
-        <input type="text" id="globalSearchInput" placeholder="输入真名、外号（红A / 呆毛王 / 金闪闪 / 麻婆 / 二世）、作品或专有名词…" autocomplete="off" />
-        <button type="button" class="close-btn" id="closeSearchBtn" aria-label="关闭搜索">ESC</button>
+        <input type="search" id="globalSearchInput" enterkeyhint="search" placeholder="搜真名、外号（红A / 呆毛王 / 金闪闪）或作品…" autocomplete="off" />
+        <button type="button" class="search-clear-btn" id="clearSearchBtn" aria-label="清空输入" hidden>✕</button>
+        <button type="button" class="search-cancel-btn" id="closeSearchBtn" aria-label="关闭搜索">
+          <span class="cancel-desktop">ESC</span>
+          <span class="cancel-mobile">取消</span>
+        </button>
+      </div>
+      <div class="search-quick-tags" id="searchQuickTags" aria-label="热门快捷检索">
+        <span class="quick-tags-label">热搜：</span>
+        <button type="button" class="quick-tag-chip" data-quick-query="红A">红A</button>
+        <button type="button" class="quick-tag-chip" data-quick-query="呆毛王">呆毛王</button>
+        <button type="button" class="quick-tag-chip" data-quick-query="金闪闪">金闪闪</button>
+        <button type="button" class="quick-tag-chip" data-quick-query="麻婆">麻婆</button>
+        <button type="button" class="quick-tag-chip" data-quick-query="二世">二世</button>
+        <button type="button" class="quick-tag-chip" data-quick-query="宝石翁">宝石翁</button>
+        <button type="button" class="quick-tag-chip" data-quick-query="第三法">第三法</button>
+        <button type="button" class="quick-tag-chip" data-quick-query="Heaven">HF三部曲</button>
       </div>
       <div class="search-results" id="searchResults"></div>
     </div>
