@@ -442,8 +442,8 @@
       }
     } else if (head === "lore") {
       setActiveNav("lore");
-      renderLoreView();
-      resetScrollTop();
+      renderLoreView(segments[1] || null);
+      if (!segments[1]) resetScrollTop();
     } else {
       setActiveNav("guide");
       renderGuideView();
@@ -498,6 +498,7 @@
             <div class="hero-actions">
               <a class="primary-btn" href="#graph">看人物关系图谱 →</a>
               <a class="ghost-btn" href="#chronicle">看圣杯时间线</a>
+              <a class="ghost-btn" href="#lore/cultivation">修炼与实力规格</a>
               <a class="ghost-btn" href="#work/fate-zero">看 Fate/Zero 梳理</a>
             </div>
           </div>
@@ -745,7 +746,7 @@
 
     mainEl.innerHTML = `
       <div class="works-layout">
-        <aside class="works-sidebar" aria-label="全部 18 部作品列表">
+        <aside class="works-sidebar" aria-label="全部 ${DATA.works.length} 部作品列表">
           ${tiers
             .map((t) => {
               const list = DATA.works.filter((w) => w.tier === t.id);
@@ -1062,64 +1063,333 @@
     });
   }
 
-  /* ==================== View 6: TYPE-MOON Cosmology & Fact-Check ==================== */
-  function renderLoreView() {
+  /* ==================== View 6: TYPE-MOON Cosmology, Cultivation & Power Specs ==================== */
+  function renderLoreView(focusSection) {
+    const sys = DATA.systems || {};
+    const cultSteps = sys.cultivationPath || [];
+    const ctRanks = sys.clockTowerRanks || [];
+    const sm = sys.servantMetrics || {};
+    const powerTiers = sys.powerTiers || [];
+    const upsetCases = sys.upsetCases || [];
+
     mainEl.innerHTML = `
       <div class="page-wrap">
         <div class="section-head">
           <div>
-            <div class="eyebrow">TYPE-MOON METAPHYSICS &amp; CANON AUDIT</div>
-            <h2>型月宇宙底层法则与权威考据中心</h2>
-            <p>一图贯通《Fate》《空之境界》《月姬》《魔法使之夜》共享的四层宇宙规则，告别专有名词困惑与二创误导。</p>
+            <div class="eyebrow">TYPE-MOON METAPHYSICS · CULTIVATION &amp; POWER SPECS</div>
+            <h2>宇宙法则、修炼体系与实力规格</h2>
+            <p>一页理顺型月四层世界观、魔术师修炼与时钟塔七阶位、从者面板与死徒位阶，以及客观克制的「实力规格与相性反转」参考。</p>
           </div>
+          <a class="primary-btn" href="#work/power-and-cultivation">进入修炼与实力专题长文 →</a>
         </div>
 
-        ${renderSpecialDiagram("cosmology-layers", "typemoon-cosmology")}
+        <nav class="lore-jump-bar" aria-label="本页快速跳转">
+          <button type="button" class="toc-pill" data-lore-jump="lore-cosmology">四层宇宙架构</button>
+          <button type="button" class="toc-pill" data-lore-jump="lore-cultivation">魔术修炼 &amp; 时钟塔七阶位</button>
+          <button type="button" class="toc-pill" data-lore-jump="lore-metrics">从者面板 &amp; 死徒位阶</button>
+          <button type="button" class="toc-pill" data-lore-jump="lore-power">客观实力规格 (Spec S–E)</button>
+          <button type="button" class="toc-pill" data-lore-jump="lore-upsets">四大相性反转案例</button>
+          <button type="button" class="toc-pill" data-lore-jump="lore-glossary">宇宙词典与考据</button>
+        </nav>
 
-        <div class="cosmology-grid">
-          ${DATA.chronicle.cosmology
-            .map(
-              (item) => `
-            <article class="cosmology-card">
-              <div>
-                <h3>${esc(item.term)}</h3>
-                <div class="cosmology-alias">${esc(item.alias)}</div>
-              </div>
-              <p>${esc(item.summary)}</p>
-              <div class="cast-chips" style="margin-top:6px;">
-                ${item.relatedChars.map((cid) => charChipHtml(cid)).join("")}
-              </div>
-              <div class="branch-links">
-                ${item.relatedWorks
-                  .map((ws) => {
-                    const w = WORK_MAP.get(ws);
-                    return w ? `<a class="mini-pill" href="#work/${esc(ws)}">${esc(w.title)} →</a>` : "";
-                  })
+        <div id="lore-cosmology" class="lore-anchor-block">
+          ${renderSpecialDiagram("cosmology-layers", "typemoon-cosmology")}
+        </div>
+
+        ${
+          cultSteps.length
+            ? `
+        <section id="lore-cultivation" class="systems-section lore-anchor-block" aria-label="现代魔术修炼路径与时钟塔七阶位">
+          <div class="section-head" style="margin-bottom:16px;">
+            <div>
+              <div class="eyebrow">MAGIC CULTIVATION &amp; CLOCK TOWER RANKS</div>
+              <h2>一、魔术师是怎么“修炼”变强的？× 时钟塔七阶位</h2>
+              <p>型月现代魔术不是单一“打怪升级”，而是先天回路 + 世代魔术刻印 + 流派专精的残酷积累；少数极才才得以逼近固有结界与真魔法。</p>
+            </div>
+          </div>
+
+          <div class="cultivation-grid">
+            ${cultSteps
+              .map(
+                (st) => `
+              <article class="cultivation-card">
+                <div class="cultivation-step-badge">${esc(st.step)}</div>
+                <h3>${esc(st.title)}</h3>
+                <p>${esc(st.summary)}</p>
+                <div class="cast-chips">
+                  ${(st.examples || []).map((cid) => charChipHtml(cid)).join("")}
+                </div>
+              </article>`
+              )
+              .join("")}
+          </div>
+
+          <div class="rank-ladder-box">
+            <div class="rank-ladder-head">
+              <h3>时钟塔魔术协会七大阶位（荣誉与实力梯度）</h3>
+              <span class="visual-block-sub">注意区分：时钟塔「冠位 Grand」是人类魔术师最高荣誉位，并非 FGO 冠位从者</span>
+            </div>
+            <div class="rank-ladder-list">
+              ${ctRanks
+                .map((r) => {
+                  const pct = Math.max(18, Math.round((Number(r.level || 1) / 7) * 100));
+                  return `
+                <div class="rank-row">
+                  <div class="rank-row-meta">
+                    <div class="rank-title-line">
+                      <strong>${esc(r.rank)}</strong>
+                      <span class="badge">${esc(r.badge)}</span>
+                    </div>
+                    <div class="rank-bar-track" aria-hidden="true">
+                      <div class="rank-bar-fill" style="width:${pct}%"></div>
+                    </div>
+                  </div>
+                  <div class="rank-row-body">
+                    <p>${esc(r.desc)}</p>
+                    <div class="cast-chips">
+                      ${(r.chars || []).map((cid) => charChipHtml(cid)).join("")}
+                    </div>
+                  </div>
+                </div>`;
+                })
+                .join("")}
+            </div>
+          </div>
+        </section>`
+            : ""
+        }
+
+        ${
+          sm.stats
+            ? `
+        <section id="lore-metrics" class="systems-section lore-anchor-block" aria-label="从者面板去伪、宝具类型与死徒位阶">
+          <div class="section-head" style="margin-bottom:16px;">
+            <div>
+              <div class="eyebrow">SERVANT PARAMETERS &amp; DEAD APOSTLE LADDER</div>
+              <h2>二、从者面板与宝具规格 × 月姬侧死徒位阶</h2>
+              <p>看懂设定集里的 E~A++、破除「EX = 最强」高频误区，并把 Fate 英灵体系与月姬暗夜体系并排理清。</p>
+            </div>
+          </div>
+
+          <div class="metrics-grid">
+            <article class="metric-panel">
+              <h3>从者六维面板（别再误解 EX！）</h3>
+              <div class="metric-items">
+                ${(sm.stats || [])
+                  .map(
+                    (item) => `
+                  <div class="metric-item ${item.grade.includes("EX") ? "metric-warn" : ""}">
+                    <span class="metric-key">${esc(item.grade)}</span>
+                    <p>${esc(item.meaning)}</p>
+                  </div>`
+                  )
                   .join("")}
               </div>
-            </article>`
-            )
-            .join("")}
-        </div>
+            </article>
 
-        <div class="lore-cta-row">
-          <div class="lore-cta-box">
-            <h3 style="margin:0;font-family:var(--font-serif);">型月宇宙底层法则完整法典</h3>
-            <p style="margin:0;font-size:0.89rem;color:var(--text-secondary);">系统详解五大魔法全览、魔术回路与起源、固有结界原理、两双直死之魔眼精确对照与战力金字塔。</p>
-            <div style="margin-top:auto;padding-top:8px;">
-              <a class="primary-btn" href="#work/typemoon-cosmology">阅读完整宇宙法典 →</a>
+            <article class="metric-panel">
+              <h3>宝具规格与冠位灵基（Grand）</h3>
+              <div class="metric-items">
+                ${(sm.noblePhantasms || [])
+                  .map(
+                    (np) => `
+                  <div class="metric-item">
+                    <span class="metric-key">${esc(np.type)}</span>
+                    <p>${esc(np.note)}</p>
+                  </div>`
+                  )
+                  .join("")}
+              </div>
+            </article>
+
+            <article class="metric-panel">
+              <h3>月姬侧 · 真祖与死徒位阶</h3>
+              <div class="metric-items">
+                ${(sm.deadApostleLadder || [])
+                  .map(
+                    (da) => `
+                  <div class="metric-item">
+                    <span class="metric-key">${esc(da.tier)}</span>
+                    <p>${esc(da.note)}</p>
+                  </div>`
+                  )
+                  .join("")}
+              </div>
+              <div style="margin-top:auto;padding-top:8px;">
+                <a class="mini-pill" href="#work/tsukihime">查看《月姬》暗夜世界线梳理 →</a>
+              </div>
+            </article>
+          </div>
+        </section>`
+            : ""
+        }
+
+        ${
+          powerTiers.length
+            ? `
+        <section id="lore-power" class="systems-section lore-anchor-block" aria-label="实力规格客观参考 Spec S 到 E">
+          <div class="section-head" style="margin-bottom:14px;">
+            <div>
+              <div class="eyebrow">OBJECTIVE SPECIFICATION TIERS · NON-RANKING REFERENCE</div>
+              <h2>三、实力规格客观参考（Spec S–E · 同档不分先后）</h2>
+              <p>仅按官方世界观背景的“存在尺度与常规上限”大致分层，帮你快速定位不同作品角色所处的设定量级。</p>
             </div>
           </div>
-          <div class="lore-cta-box">
-            <h3 style="margin:0;font-family:var(--font-serif);">官方权威核验 &amp; 15 条二创误区勘误</h3>
-            <p style="margin:0;font-size:0.89rem;color:var(--text-secondary);">逐条拆穿“三线先后论”“樱黑化污名”“罗曼转世论”“2003月姬动画”等 15 个高频谣言，并附跨作人物去重总表。</p>
-            <div style="margin-top:auto;padding-top:8px;">
-              <a class="primary-btn" href="#work/canon-factcheck-errata">阅读权威勘误报告 →</a>
+
+          <div class="objective-callout" role="note">
+            <span class="objective-callout-tag">客观说明</span>
+            <p>${esc(sys.meta && sys.meta.disclaimer ? sys.meta.disclaimer : "")}</p>
+          </div>
+
+          <div class="spec-tiers-stack">
+            ${powerTiers
+              .map(
+                (t) => `
+              <article class="spec-tier-row" style="--tier-accent:${esc(t.accent || "#c9a25b")};">
+                <div class="spec-tier-head">
+                  <span class="spec-code">${esc(t.code)}</span>
+                  <div>
+                    <h3>${esc(t.name)}</h3>
+                    <p>${esc(t.desc)}</p>
+                  </div>
+                </div>
+                <div class="cast-chips">
+                  ${(t.chars || []).map((cid) => charChipHtml(cid)).join("")}
+                </div>
+              </article>`
+              )
+              .join("")}
+          </div>
+        </section>`
+            : ""
+        }
+
+        ${
+          upsetCases.length
+            ? `
+        <section id="lore-upsets" class="systems-section lore-anchor-block" aria-label="四大以下克上相性反转案例">
+          <div class="section-head" style="margin-bottom:16px;">
+            <div>
+              <div class="eyebrow">COMPATIBILITY OVER RAW NUMBERS</div>
+              <h2>四、为什么不能只看纸面数值？四大经典相性反转</h2>
+              <p>型月战斗最好看的地方就在“弱势方靠概念天敌、情报差与战术布局掀翻上位规格”——点击头像查档案，点按钮直达对应剧情分析。</p>
             </div>
           </div>
-        </div>
+
+          <div class="upset-grid">
+            ${upsetCases
+              .map((uc) => {
+                const [ws, sec] = (uc.anchor || "").split("#");
+                return `
+              <article class="matchup-card upset-card">
+                <div class="matchup-top">
+                  <span class="matchup-tag">${esc(uc.title)}</span>
+                  <span class="badge crimson">${esc(uc.badge)}</span>
+                </div>
+                <div class="matchup-versus">
+                  <div class="matchup-side">${(uc.left || []).map(avatarBtnHtml).join("")}</div>
+                  <span class="matchup-connector">⚔</span>
+                  <div class="matchup-side">${(uc.right || []).map(avatarBtnHtml).join("")}</div>
+                </div>
+                <p class="matchup-note">${esc(uc.reason)}</p>
+                ${
+                  ws
+                    ? `<div class="upset-foot"><a class="mini-pill" href="#work/${esc(ws)}/${esc(sec || "analysis")}">直达剧情依据 →</a></div>`
+                    : ""
+                }
+              </article>`;
+              })
+              .join("")}
+          </div>
+        </section>`
+            : ""
+        }
+
+        <section id="lore-glossary" class="systems-section lore-anchor-block">
+          <div class="section-head" style="margin-bottom:16px;">
+            <div>
+              <div class="eyebrow">CORE GLOSSARY &amp; DEEP DOSSIERS</div>
+              <h2>五、型月底层术语速查与延伸长文</h2>
+              <p>看番遇到根源、抑止力、剪定事象或跨作人物马甲疑问时，直接在这里速查。</p>
+            </div>
+          </div>
+
+          <div class="cosmology-grid">
+            ${DATA.chronicle.cosmology
+              .map(
+                (item) => `
+              <article class="cosmology-card">
+                <div>
+                  <h3>${esc(item.term)}</h3>
+                  <div class="cosmology-alias">${esc(item.alias)}</div>
+                </div>
+                <p>${esc(item.summary)}</p>
+                <div class="cast-chips" style="margin-top:6px;">
+                  ${item.relatedChars.map((cid) => charChipHtml(cid)).join("")}
+                </div>
+                <div class="branch-links">
+                  ${item.relatedWorks
+                    .map((ws) => {
+                      const w = WORK_MAP.get(ws);
+                      return w ? `<a class="mini-pill" href="#work/${esc(ws)}">${esc(w.title)} →</a>` : "";
+                    })
+                    .join("")}
+                </div>
+              </article>`
+              )
+              .join("")}
+          </div>
+
+          <div class="lore-cta-row">
+            <div class="lore-cta-box">
+              <h3 style="margin:0;font-family:var(--font-serif);">魔术修炼体系与实力规格专题</h3>
+              <p style="margin:0;font-size:0.89rem;color:var(--text-secondary);">完整梳理四条力量赛道、时钟塔七阶位、供魔与知名度补正，以及 3 条高频战力误区澄清。</p>
+              <div style="margin-top:auto;padding-top:8px;">
+                <a class="primary-btn" href="#work/power-and-cultivation">阅读修炼与实力专题 →</a>
+              </div>
+            </div>
+            <div class="lore-cta-box">
+              <h3 style="margin:0;font-family:var(--font-serif);">型月宇宙底层法则完整法典</h3>
+              <p style="margin:0;font-size:0.89rem;color:var(--text-secondary);">系统详解五大魔法全览、魔术回路与起源、固有结界原理、两双直死之魔眼精确对照与宇宙互斥律。</p>
+              <div style="margin-top:auto;padding-top:8px;">
+                <a class="primary-btn" href="#work/typemoon-cosmology">阅读完整宇宙法典 →</a>
+              </div>
+            </div>
+            <div class="lore-cta-box">
+              <h3 style="margin:0;font-family:var(--font-serif);">官方权威核验 &amp; 15 条二创误区勘误</h3>
+              <p style="margin:0;font-size:0.89rem;color:var(--text-secondary);">逐条拆穿“三线先后论”“樱黑化污名”“罗曼转世论”“2003月姬动画”等 15 个高频谣言，并附跨作人物去重总表。</p>
+              <div style="margin-top:auto;padding-top:8px;">
+                <a class="primary-btn" href="#work/canon-factcheck-errata">阅读权威勘误报告 →</a>
+              </div>
+            </div>
+          </div>
+        </section>
       </div>
     `;
+
+    mainEl.querySelectorAll("[data-lore-jump]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = document.getElementById(btn.getAttribute("data-lore-jump"));
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    if (focusSection) {
+      const aliasMap = {
+        cosmology: "lore-cosmology",
+        cultivation: "lore-cultivation",
+        ranks: "lore-cultivation",
+        metrics: "lore-metrics",
+        power: "lore-power",
+        upsets: "lore-upsets",
+        glossary: "lore-glossary",
+      };
+      const targetId = aliasMap[focusSection] || `lore-${focusSection}`;
+      requestAnimationFrame(() => {
+        const el = document.getElementById(targetId);
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
   }
 
   /* ==================== Right Slide-Over Character Drawer ==================== */
@@ -1346,6 +1616,54 @@
       .filter((item) => !q || `${item.term} ${item.alias} ${item.summary}`.toLowerCase().includes(q))
       .slice(0, 4);
 
+    const systemEntries = [];
+    if (DATA.systems && q) {
+      const sys = DATA.systems;
+      (sys.cultivationPath || []).forEach((st) => {
+        systemEntries.push({
+          title: `${st.step} · ${st.title}`,
+          sub: st.summary,
+          hash: "#lore/cultivation",
+          hay: `修炼 魔术 魔术回路 魔术刻印 起源 固有结界 ${st.step} ${st.title} ${st.summary}`,
+        });
+      });
+      (sys.clockTowerRanks || []).forEach((r) => {
+        systemEntries.push({
+          title: `时钟塔阶位 · ${r.rank}`,
+          sub: `${r.badge} — ${r.desc}`,
+          hash: "#lore/cultivation",
+          hay: `时钟塔 阶位 冠位 色位 典位 祭位 开位 长子 末子 ${r.rank} ${r.badge} ${r.desc}`,
+        });
+      });
+      ((sys.servantMetrics && sys.servantMetrics.stats) || []).forEach((st) => {
+        systemEntries.push({
+          title: `从者面板 · ${st.grade}`,
+          sub: st.meaning,
+          hash: "#lore/metrics",
+          hay: `从者 面板 六维 战力 实力规格 EX ${st.grade} ${st.meaning}`,
+        });
+      });
+      (sys.powerTiers || []).forEach((t) => {
+        systemEntries.push({
+          title: `${t.code} · ${t.name}`,
+          sub: t.desc,
+          hash: "#lore/power",
+          hay: `战力 实力 规格 分层 排行 ${t.code} ${t.name} ${t.desc}`,
+        });
+      });
+      (sys.upsetCases || []).forEach((uc) => {
+        systemEntries.push({
+          title: `相性反转 · ${uc.title}`,
+          sub: `${uc.badge} — ${uc.reason}`,
+          hash: "#lore/upsets",
+          hay: `战力 相性 克制 以下克上 反杀 ${uc.title} ${uc.badge} ${uc.reason}`,
+        });
+      });
+    }
+    const systemHits = q
+      ? systemEntries.filter((e) => e.hay.toLowerCase().includes(q)).slice(0, 5)
+      : [];
+
     let html = "";
     if (charHits.length) {
       html += `<div class="search-group-title">核心人物档案 (${charHits.length})</div>`;
@@ -1377,6 +1695,21 @@
         )
         .join("");
     }
+    if (systemHits.length && q) {
+      html += `<div class="search-group-title">修炼体系与实力规格 (${systemHits.length})</div>`;
+      html += systemHits
+        .map(
+          (s) => `
+        <button type="button" class="search-item" data-search-hash="${esc(s.hash)}">
+          <div style="width:34px;text-align:center;color:var(--accent-bright);font-weight:700;">⚔</div>
+          <div>
+            <div><strong>${esc(s.title)}</strong></div>
+            <div class="search-item-sub">${esc(s.sub.slice(0, 72))}${s.sub.length > 72 ? "…" : ""}</div>
+          </div>
+        </button>`
+        )
+        .join("");
+    }
     if (loreHits.length && q) {
       html += `<div class="search-group-title">型月世界观核心术语 (${loreHits.length})</div>`;
       html += loreHits
@@ -1394,7 +1727,7 @@
     }
 
     if (!html) {
-      html = '<div style="padding:36px;text-align:center;color:var(--text-muted);">未找到相关条目，试试搜“阿瓦隆”“红A”“第三法”“空之境界”“狮子王”。</div>';
+      html = '<div style="padding:36px;text-align:center;color:var(--text-muted);">未找到相关条目，试试搜“时钟塔”“实力规格”“EX”“红A”“第三法”“空之境界”。</div>';
     }
     searchResults.innerHTML = html;
 
@@ -1412,10 +1745,17 @@
         navigateTo(`#work/${ws}`);
       });
     });
+    searchResults.querySelectorAll("[data-search-hash]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetHash = btn.getAttribute("data-search-hash");
+        closeSearch();
+        navigateTo(targetHash);
+      });
+    });
     searchResults.querySelectorAll("[data-search-lore]").forEach((btn) => {
       btn.addEventListener("click", () => {
         closeSearch();
-        navigateTo("#lore");
+        navigateTo("#lore/glossary");
       });
     });
   }

@@ -266,7 +266,7 @@ def generate_obsidian_index(works: list, characters: list):
         "",
         "> 本目录为单一数据源。双击 `site/index.html` 即可打开精装离线交互式网页（含人物头像墙、可拖拽命运纠缠图谱与剧情一键跳转）；在 Obsidian 中可直接浏览下方双链笔记或打开 [[Fate-Relationship.canvas]] 关系画布。",
         "",
-        "## 一、全系列 18 份深度档案",
+        f"## 一、全系列 {len(works)} 份深度档案",
         "",
     ]
     for tier, label in [
@@ -388,6 +388,7 @@ def main():
     manifest = load_json("portraits_manifest.json")
     visuals = load_json("visual_storyboards.json")
     posters_manifest = load_json("posters_manifest.json")
+    systems = load_json("systems.json")
 
     char_map = {c["id"]: c for c in characters}
     work_map = {w["slug"]: w for w in works}
@@ -499,6 +500,7 @@ def main():
         "characters": compiled_characters,
         "relations": relations,
         "posters": posters_manifest,
+        "systems": systems,
     }
     js_out = "window.FATE_ATLAS_DATA = " + json.dumps(payload, ensure_ascii=False) + ";\n"
     (SITE_DIR / "atlas-data.js").write_text(js_out, encoding="utf-8")

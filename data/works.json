@@ -304,5 +304,22 @@
     "tagline": "把 Fate 圈流传最广的 15 个经典误读逐条拆穿，并完整交代全站跨作品同源人物的实体去重归并原则。",
     "keyCharacters": ["artoria-pendragon", "emiya-shirou", "emiya-archer", "gilgamesh", "matou-sakura", "emiya-kiritsugu", "kotomine-kirei", "angra-mainyu", "romani-archaman", "enkidu"],
     "sources": ["Fate/complete material I–V", "Fate/Zero material", "FGO Material", "奈须蘑菇 竹箒日记官方访谈"]
+  },
+  {
+    "slug": "power-and-cultivation",
+    "file": "18-power-and-cultivation.md",
+    "tier": 3,
+    "tierLabel": "Tier 3 · 广义型月世界观与考据",
+    "category": "修炼与实力规格",
+    "title": "魔术修炼体系与实力规格梳理",
+    "subtitle": "魔术回路与刻印 · 时钟塔七阶位 · 从者面板与 EX 误区 · 客观规格参考与相性反转",
+    "year": "体系总纲",
+    "studio": "TYPE-MOON 官方设定客观汇总",
+    "format": "修炼与实力规格专题",
+    "timelineEra": "跨全系列通用规则",
+    "branch": "全型月力量与相性体系",
+    "tagline": "理清魔术师“修炼”路径、时钟塔七阶位与从者面板/宝具规格，用客观克制的视角看懂“为什么相性比纯纸面数值更重要”。",
+    "keyCharacters": ["tohsaka-rin", "emiya-shirou", "emiya-kiritsugu", "waver-velvet", "aozaki-touko", "aozaki-aoko", "zelretch", "gilgamesh", "enkidu", "artoria-pendragon", "cu-chulainn", "karna", "arcueid-brunestud", "ryougi-shiki", "tohno-shiki", "romani-archaman", "merlin"],
+    "sources": ["Fate/complete material III: World Material", "君主·埃尔梅罗二世事件簿设定集", "魔法使之夜术语库", "FGO Material 世界观专栏"]
   }
 ]

@@ -290,6 +290,23 @@
         {"step": "红线 02", "tone": "turning", "title": "FGO 2004 冬木战争 ≠ FSN 第五次战争", "actors": ["romani-archaman", "fujimaru-ritsuka", "angra-mainyu"], "punchline": "FGO 线 2004 年是冬木唯一一次无污染战争，获胜者马里斯比利与所罗门王建起迦勒底。", "leadsTo": "↳ 严防把手游马甲梗硬套回本传"},
         {"step": "红线 03", "tone": "climax", "title": "型月战力铁律：神秘相性 > 纸面数值", "actors": ["gilgamesh", "emiya-shirou", "arcueid-brunestud", "zelretch"], "punchline": "士郎赢闪闪靠极速天敌相性 + 英雄王轻敌，绝非士郎面板无敌；常规从者远低于真祖全盛与五大魔法使。", "leadsTo": "✦ 下方展开全部 15 条官方出处实锤勘误"}
       ]
+    },
+    "power-and-cultivation": {
+      "diagramType": "cosmology-layers",
+      "posterKeys": ["el-melloi-1", "mahoyo-1", "fsn-ubw-2", "fgo-solomon"],
+      "oneLiner": "告别云战力拉踩：一张图理清魔术师修炼与时钟塔七阶位、从者面板与 EX 真义，以及“神秘相性 > 纸面数值”的四大经典以下克上。",
+      "matchups": [
+        {"tag": "Spec D 反杀 Spec B", "left": ["emiya-shirou"], "right": ["gilgamesh"], "link": "⚔", "outcome": "无限剑制出剑速度天克王财", "note": "不是士郎数值碾压英雄王，而是结界内省去“开门发射”步骤抢快零点几秒，外加英雄王对凡人轻敌未穿金甲、迟拔乖离剑。"},
+        {"tag": "野路子完克名门", "left": ["emiya-kiritsugu"], "right": ["kayneth"], "link": "⚡", "outcome": "炸楼破防 + 起源弹毁魔术回路", "note": "正面比魔术肯尼斯碾压切嗣十条街，但切嗣完全不讲魔术师决斗规矩，专攻高魔力回路的致命死穴。"},
+        {"tag": "概念异能越级", "left": ["tohno-shiki"], "right": ["arcueid-brunestud"], "link": "⚡", "outcome": "白昼偷袭十七分割真祖公主", "note": "全盛爱尔奎特属于星球级规格，但在白昼压制七成且毫无防备时，直死之魔眼直接无视护甲沿“死线”概念斩断。"},
+        {"tag": "绝对概念防御", "left": ["artoria-pendragon"], "right": ["gilgamesh"], "link": "✦", "outcome": "阿瓦隆完防对界宝具乖离剑", "note": "剑鞘「远离尘世的理想乡」不是堆护甲数值，而是将持有者隔绝进连魔法都难干涉的妖精乡次元，令 Ea 彻底落空。"}
+      ],
+      "storyboard": [
+        {"step": "01 魔术修炼", "tone": "normal", "title": "先天魔术回路 + 家族魔术刻印 → 固有结界", "actors": ["tohsaka-rin", "tohsaka-tokiomi", "emiya-shirou", "aozaki-touko"], "punchline": "魔术师拼的是先天回路容量与世代传承的「魔术刻印」；没有刻印的野路子必须靠偏科特化或固有结界打破天花板。", "leadsTo": "↳ 魔术协会按成就授予时钟塔七大阶位"},
+        {"step": "02 阶位与神迹", "tone": "normal", "title": "时钟塔七阶位（末子 → 冠位）≠ 五大魔法", "actors": ["aozaki-touko", "kayneth", "waver-velvet", "aozaki-aoko"], "punchline": "时钟塔「冠位 Grand」是魔术师最高荣誉（如橙子），与 FGO 冠位从者不同；二世靠教学与解析破格获「祭位」。", "leadsTo": "↳ 切换到英灵与死徒两条独立高维赛道"},
+        {"step": "03 面板去伪", "tone": "turning", "title": "从者六维 E~A++ / EX 绝不等于无敌！", "actors": ["cu-chulainn", "artoria-pendragon", "romani-archaman", "arcueid-brunestud"], "punchline": "E~A 按 10~50 量化，+ 为条件瞬时翻倍；EX 意思是“特殊无法量化”而非最强！月姬侧另有真祖与死徒二十七祖阶梯。", "leadsTo": "↳ 理解设定规格后，实战永远回到相性法则"},
+        {"step": "04 第一铁律", "tone": "climax", "title": "神秘相性 + 供魔 + 情报弱点 > 纯纸面数值", "actors": ["emiya-shirou", "gilgamesh", "emiya-kiritsugu", "tohno-shiki"], "punchline": "御主供魔差距、地理知名度补正与宝具概念克制，让弱势方频繁打出极具张力的反杀——这正是 Fate 战斗最迷人之处。", "leadsTo": "✦ 切到顶部「体系与战力」看完整 Spec S–E 客观参考图"}
+      ]
     }
   }
 }
