@@ -483,8 +483,8 @@ def main():
     # Write site/atlas-data.js (zero-CORS file:// & static-host compatible!)
     payload = {
         "meta": {
-            "title": "Fate & TYPE-MOON 圣杯档案馆",
-            "subtitle": "全系列观影引导 · 圣杯编年史 · 可视化剧情故事板 · 人物身份与命运纠缠图谱",
+            "title": "Fate 剧情梳理",
+            "subtitle": "边看边理的 Fate & 型月剧情、时间线与人物关系笔记",
             "builtAt": datetime.now().strftime("%Y-%m-%d %H:%M"),
             "counts": {
                 "works": len(compiled_works),

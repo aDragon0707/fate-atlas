@@ -32,6 +32,7 @@
   const drawerHeaderMeta = document.getElementById("drawerHeaderMeta");
   const searchModal = document.getElementById("searchModal");
   const searchInput = document.getElementById("globalSearchInput");
+  const clearSearchBtn = document.getElementById("clearSearchBtn");
   const searchResults = document.getElementById("searchResults");
   const toastEl = document.getElementById("toast");
   const lightboxEl = document.getElementById("posterLightbox");
@@ -379,7 +380,7 @@
 
   /* ==================== Navigation & URL Hash Router ==================== */
   function setActiveNav(navKey) {
-    document.querySelectorAll(".nav-link").forEach((a) => {
+    document.querySelectorAll(".nav-link, .mobile-tab").forEach((a) => {
       a.classList.toggle("active", a.getAttribute("data-nav") === navKey);
     });
   }
@@ -486,15 +487,15 @@
       <section class="editorial-hero">
         <div class="hero-inner">
           <div>
-            <div class="eyebrow">TYPE-MOON VISUAL ATLAS · 2026 VERIFIED</div>
-            <h1 class="hero-title">Fate &amp; 型月全系列<br/>可视化圣杯档案馆与观影引导</h1>
+            <div class="eyebrow">个人追番整理笔记 · 持续补充中</div>
+            <h1 class="hero-title">Fate 剧情梳理<br/>边看边理的时间线与人物笔记</h1>
             <p class="hero-desc">
-              告别枯燥文字墙！融合 <strong>${DATA.meta.counts.posters || 25} 张官方主视觉海报</strong>、<strong>阵营配对头像板</strong>、<strong>可视化因果分幕故事板</strong>与 <strong>50 位官方高清头像命运图谱</strong>，让你先看图解 1 分钟摸清因果，再按需展开万字深度剖析。
+              追 Fate 时很容易被平行世界、三线分岔和跨作人物马甲绕晕，于是自己顺手整理了这份图文笔记。把 <strong>${DATA.meta.counts.posters || 25} 张官方海报</strong>、<strong>阵营配对</strong>、<strong>因果故事板</strong>和 <strong>50 位人物关系图</strong>串在一起，方便边看番边随手查；整理难免有疏漏，欢迎同好一起交流指正。
             </p>
             <div class="hero-actions">
-              <a class="primary-btn" href="#graph">进入命运纠缠图谱 →</a>
-              <a class="ghost-btn" href="#chronicle">圣杯200年因果总图</a>
-              <a class="ghost-btn" href="#work/fate-zero">看 Fate/Zero 图解</a>
+              <a class="primary-btn" href="#graph">看人物关系图谱 →</a>
+              <a class="ghost-btn" href="#chronicle">看圣杯时间线</a>
+              <a class="ghost-btn" href="#work/fate-zero">看 Fate/Zero 梳理</a>
             </div>
           </div>
           <div class="hero-visual">
@@ -520,8 +521,8 @@
       <div class="page-wrap">
         <div class="section-head">
           <div>
-            <h2>全系列追番路线规划（附官方主视觉封面 · 2026 最新）</h2>
-            <p>按观看偏好切换 3 套权威追番顺序；点击海报可放大预览，点击“图解与分析”直接进入该作的阵营配对与因果故事板。</p>
+            <h2>追番顺序参考（附官方海报封面 · 2026 整理）</h2>
+            <p>按不同看番习惯整理了 3 套常见顺序；可以本地打勾记录追到哪一部，点海报看大图，点右侧直接看该作的剧情梳理与人物配对。</p>
           </div>
           <button type="button" class="ghost-btn small" id="exportWatchMdBtn" data-export-label="Copy Watch Progress as Obsidian Markdown" aria-label="Copy Watch Progress as Obsidian Markdown">
             复制追番进度 (Obsidian Markdown)
@@ -1279,17 +1280,25 @@
   });
 
   /* ==================== Global Ctrl+K Command Palette Search ==================== */
+  function syncClearSearchBtn() {
+    if (!clearSearchBtn) return;
+    clearSearchBtn.hidden = !searchInput.value.trim();
+  }
+
   function openSearch() {
     searchModal.classList.add("open");
     searchModal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
     searchInput.value = "";
+    syncClearSearchBtn();
     renderSearchResults("");
-    setTimeout(() => searchInput.focus(), 20);
+    setTimeout(() => searchInput.focus(), 40);
   }
 
   function closeSearch() {
     searchModal.classList.remove("open");
     searchModal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
   }
 
   function renderSearchResults(query) {
@@ -1391,10 +1400,29 @@
 
   document.getElementById("openSearchBtn").addEventListener("click", openSearch);
   document.getElementById("closeSearchBtn").addEventListener("click", closeSearch);
+  if (clearSearchBtn) {
+    clearSearchBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      syncClearSearchBtn();
+      renderSearchResults("");
+      searchInput.focus();
+    });
+  }
+  document.querySelectorAll("[data-quick-query]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      searchInput.value = btn.getAttribute("data-quick-query") || "";
+      syncClearSearchBtn();
+      renderSearchResults(searchInput.value);
+      searchInput.focus();
+    });
+  });
   searchModal.addEventListener("click", (e) => {
     if (e.target === searchModal) closeSearch();
   });
-  searchInput.addEventListener("input", () => renderSearchResults(searchInput.value));
+  searchInput.addEventListener("input", () => {
+    syncClearSearchBtn();
+    renderSearchResults(searchInput.value);
+  });
 
   document.addEventListener("keydown", (e) => {
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
