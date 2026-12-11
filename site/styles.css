@@ -3036,3 +3036,187 @@ html[data-theme="light"] .work-visual-bg {
   }
 }
 
+/* ==================== Interactive XY Coordinate Dot Timeline ==================== */
+.xy-timeline-card {
+  margin: 18px 0 28px;
+  padding: 20px 22px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+}
+
+.xy-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.xy-head h3 {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  color: var(--accent-bright);
+  margin: 0 0 4px;
+}
+
+.xy-sub {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.xy-filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.xy-pill-active {
+  background: var(--accent-soft) !important;
+  border-color: var(--accent) !important;
+  color: var(--accent-bright) !important;
+  font-weight: 600;
+}
+
+.xy-scroll-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  padding: 6px 4px;
+}
+
+.xy-svg {
+  display: block;
+  min-width: 980px;
+  width: 100%;
+  height: auto;
+}
+
+.xy-grid-v {
+  stroke: var(--border-subtle);
+  stroke-dasharray: 3 4;
+  stroke-width: 1;
+}
+
+.xy-axis-x {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  fill: var(--text-muted);
+  text-anchor: middle;
+}
+
+.xy-axis-y {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.xy-dot-node {
+  cursor: pointer;
+  transition: opacity 180ms ease;
+}
+
+.xy-dot-node.dimmed {
+  opacity: 0.2;
+}
+
+.xy-dot-label {
+  font-size: 11px;
+  fill: var(--text-secondary);
+  text-anchor: middle;
+  font-weight: 500;
+  paint-order: stroke;
+  stroke: var(--bg-page);
+  stroke-width: 3.5px;
+}
+
+.xy-dot-label.active {
+  fill: var(--text-primary);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.xy-inspector {
+  margin-top: 16px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.xy-inspector-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.xy-stepper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.xy-step-count {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  min-width: 44px;
+  text-align: center;
+}
+
+.xy-inspector-title {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  margin: 0 0 8px;
+  color: var(--text-primary);
+}
+
+.xy-inspector-summary {
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.xy-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+
+.xy-hl-chip {
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+}
+
+.xy-inspector-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 720px) {
+  .xy-timeline-card {
+    padding: 14px 12px;
+  }
+  .xy-inspector {
+    padding: 14px;
+  }
+}
+
+

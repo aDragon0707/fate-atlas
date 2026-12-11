@@ -653,6 +653,8 @@
           <a class="primary-btn" href="#work/holy-grail-chronicle">进入圣杯起源专题图解 →</a>
         </div>
 
+        <div id="xyTimelineMount"></div>
+
         ${renderSpecialDiagram("grail-chronicle-map", "holy-grail-chronicle")}
 
         <div class="timeline-spine">
@@ -712,6 +714,17 @@
         </div>
       </div>
     `;
+
+    const xyMount = document.getElementById("xyTimelineMount");
+    if (xyMount && window.FateTimelineXY) {
+      window.FateTimelineXY.mount(xyMount, {
+        charChipHtml: (cid) => charChipHtml(cid),
+        workTitle: (slug) => {
+          const w = WORK_MAP.get(slug);
+          return w ? w.title : slug;
+        },
+      });
+    }
   }
 
   /* ==================== View 3: Visual-First Work Storyboard & Collapsible Deep Reader ==================== */
