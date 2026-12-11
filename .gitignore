@@ -1,0 +1,13 @@
+# Generated deployment bundle
+fate-atlas-site.zip
+
+# Python & OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Obsidian local UI state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache

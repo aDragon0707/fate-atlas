@@ -1,0 +1,748 @@
+{
+  "nodes": [
+    {
+      "id": "node-emiya-shirou",
+      "type": "text",
+      "text": "![[assets/portraits/emiya-shirou.jpg|120]]\n### 卫宫士郎\n*第五次御主 · 魔术投影使*\n\n三条路线构成对其人格的三次解剖：Fate线坚持借来的理想并与亚瑟王互为剑鞘；UBW线直面未来的自己（红A）的血腥控诉仍无悔前行；HF线为了拯救间桐樱主动背叛...",
+      "x": 0,
+      "y": 0,
+      "width": 310,
+      "height": 230,
+      "color": "1"
+    },
+    {
+      "id": "node-tohsaka-rin",
+      "type": "text",
+      "text": "![[assets/portraits/tohsaka-rin.jpg|120]]\n### 远坂凛\n*第五次御主 · 远坂家第六代家主*\n\n十年前失去父亲与妹妹，在冷酷魔术师准则与人类温情间挣扎。在 UBW 线救赎了濒临崩坏的士郎并成为其前往时钟塔的伴侣；在 HF 线亲手用宝石剑斩断黑影并向樱告...",
+      "x": 360,
+      "y": 0,
+      "width": 310,
+      "height": 230,
+      "color": "1"
+    },
+    {
+      "id": "node-matou-sakura",
+      "type": "text",
+      "text": "![[assets/portraits/matou-sakura.jpg|120]]\n### 间桐樱\n*第五次真御主 · 黑圣杯容器*\n\n在 Fate 线与 UBW 线中命运悬而未决的“被遗忘之人”；唯有在 HF 线中，她十一年积累的痛苦、自卑与嫉妒借助安格拉·曼纽的黑影彻底决堤。最终士郎以放...",
+      "x": 720,
+      "y": 0,
+      "width": 310,
+      "height": 230,
+      "color": "1"
+    },
+    {
+      "id": "node-illyasviel",
+      "type": "text",
+      "text": "![[assets/portraits/illyasviel.jpg|120]]\n### 伊莉雅丝菲尔·冯·爱因兹贝伦\n*第五次御主 · 活体小圣杯*\n\n在 Fate 线与士郎和解；在 UBW 线惨遭吉尔伽美什掏心成为系列最大意难平之一；唯有在 HF 线真正完成姐姐的使命——身着「天之衣」启动不完全第三法，以...",
+      "x": 0,
+      "y": 280,
+      "width": 310,
+      "height": 230,
+      "color": "1"
+    },
+    {
+      "id": "node-emiya-kiritsugu",
+      "type": "text",
+      "text": "![[assets/portraits/emiya-kiritsugu.jpg|120]]\n### 卫宫切嗣\n*第四次御主 · 魔术师杀手*\n\n将“牺牲少数人拯救多数人”的功利天平奉为铁律，直到黑圣杯把他的计算逻辑推演至只剩毁灭时才彻底崩溃。他在冬木火海中救下孤儿士郎，第一次不是为了算术而是为了救眼...",
+      "x": 360,
+      "y": 280,
+      "width": 310,
+      "height": 230,
+      "color": "1"
+    },
+    {
+      "id": "node-kotomine-kirei",
+      "type": "text",
+      "text": "![[assets/portraits/kotomine-kirei.jpg|120]]\n### 言峰绮礼\n*第四次御主 / 第五次监督者 · 圣堂教会代行者*\n\n前半生拼命做善事、娶绝症妻子试图证明自己“是正常人”却彻底失败；在吉尔伽美什的诱惑下承认扭曲本性，背刺恩师时臣，将黑泥与英雄王留到十年后。在 HF 线末段，...",
+      "x": 720,
+      "y": 280,
+      "width": 310,
+      "height": 230,
+      "color": "1"
+    },
+    {
+      "id": "node-irisviel",
+      "type": "text",
+      "text": "![[assets/portraits/irisviel.jpg|120]]\n### 爱丽丝菲尔·冯·爱因兹贝伦\n*代理御主 · 第四次活体小圣杯*\n\n明知战争胜利之日便是自己化为器皿消亡之时，依然毫不犹豫地以代理御主身份陪阿尔托莉雅走入战场，在切嗣冷硬的世界里撑起唯一的温暖。临终惨死于言峰绮礼之手，其残留...",
+      "x": 0,
+      "y": 560,
+      "width": 310,
+      "height": 230,
+      "color": "1"
+    },
+    {
+      "id": "node-matou-zouken",
+      "type": "text",
+      "text": "![[assets/portraits/matou-zouken.jpg|120]]\n### 间桐脏砚（玛奇里·佐尔根）\n*御三家始祖 · 第五次幕后黑手*\n\n本打算等间桐樱再成长六十年迎接第六次战争，因第四次提前催生第五次而被迫孤注一掷，违规借小次郎肉体召出真 Assassin 咒腕哈桑，并在 HF 线企图夺舍黑...",
+      "x": 360,
+      "y": 560,
+      "width": 310,
+      "height": 230,
+      "color": "1"
+    },
+    {
+      "id": "node-waver-velvet",
+      "type": "text",
+      "text": "![[assets/portraits/waver-velvet.jpg|120]]\n### 韦伯·维尔维特（君主·埃尔梅罗二世）\n*第四次御主 → 时钟塔现代魔术科君主*\n\n四战中在征服王伊斯坎达尔的震撼引领下彻底摆脱懦弱与虚荣，许下“作为臣子活下去并向世人传颂王的背影”的誓言。十年后在《事件簿》以凡人之智斡旋魔术政局；又在 2...",
+      "x": 720,
+      "y": 560,
+      "width": 310,
+      "height": 230,
+      "color": "1"
+    },
+    {
+      "id": "node-artoria-pendragon",
+      "type": "text",
+      "text": "![[assets/portraits/artoria-pendragon.jpg|120]]\n### 阿尔托莉雅·潘德拉贡\n*Saber（骑士王）· 亦含 Alter / 枪阶狮子王变体*\n\n因契约特殊性，她是唯一保留四战完整记忆进入五战的“活体英灵”。在 Zero 遭切嗣冷遇与王者之宴否定而几近崩溃；在 Fate 线被士郎的包容唤醒“身为人类的...",
+      "x": 1250,
+      "y": 0,
+      "width": 310,
+      "height": 230,
+      "color": "3"
+    },
+    {
+      "id": "node-emiya-archer",
+      "type": "text",
+      "text": "![[assets/portraits/emiya-archer.jpg|120]]\n### 英灵卫宫（Archer / 红A）\n*Archer · 阿赖耶识守护者*\n\n因持有远坂凛救活少年士郎时留下的红宝石吊坠作为逆向圣遗物，跨越时空被召唤回 2004 年的冬木。UBW 线中他试图斩杀年轻的自己以制造时空悖论结束永恒折磨，...",
+      "x": 1610,
+      "y": 0,
+      "width": 310,
+      "height": 230,
+      "color": "3"
+    },
+    {
+      "id": "node-gilgamesh",
+      "type": "text",
+      "text": "![[assets/portraits/gilgamesh.jpg|120]]\n### 吉尔伽美什\n*Archer（暴君）/ Caster（贤王）*\n\n横跨整个 Fate 宇宙的终极坐标人物：在 Zero 与 FSN 中作为高傲暴君形态受肉现世十年，因蔑视现代人类的庸碌与冗杂，企图用黑泥“筛选”全人类，却分...",
+      "x": 1970,
+      "y": 0,
+      "width": 310,
+      "height": 230,
+      "color": "3"
+    },
+    {
+      "id": "node-cu-chulainn",
+      "type": "text",
+      "text": "![[assets/portraits/cu-chulainn.jpg|120]]\n### 库·丘林\n*Lancer（爱尔兰光之子）/ Caster*\n\n虽然在圈内以“自古枪兵幸运E”闻名，实则是第五次战争中最顶天立地的真正侠客：Fate 线为给士郎争取逃生机会独战吉尔伽美什半日不倒；UBW 线在被令咒逼迫自...",
+      "x": 1250,
+      "y": 280,
+      "width": 310,
+      "height": 230,
+      "color": "3"
+    },
+    {
+      "id": "node-medusa",
+      "type": "text",
+      "text": "![[assets/portraits/medusa.jpg|120]]\n### 美杜莎\n*Rider · 希腊神话戈耳工三姐妹幼妹*\n\n在 Fate 与 UBW 线因慎二的无能早早退场；在 HF 线中迎来惊天翻身——她从樱身上看到了当年同样被世界孤立、濒临怪物化的自己，誓死效忠樱。在剧场版终...",
+      "x": 1610,
+      "y": 280,
+      "width": 310,
+      "height": 230,
+      "color": "3"
+    },
+    {
+      "id": "node-heracles",
+      "type": "text",
+      "text": "![[assets/portraits/heracles.jpg|120]]\n### 赫拉克勒斯\n*Berserker · 希腊最强半神大英雄*\n\n即便理智被狂化烧毁，他仍以本能将孤苦的伊莉雅视作自己必须守护的孩子：UBW 线中为护伊莉雅强撑天之锁挣脱神性束缚；HF 线中虽被黑泥吞噬失去双眼与理智，仍在...",
+      "x": 1970,
+      "y": 280,
+      "width": 310,
+      "height": 230,
+      "color": "3"
+    },
+    {
+      "id": "node-iskandar",
+      "type": "text",
+      "text": "![[assets/portraits/iskandar.jpg|120]]\n### 伊斯坎达尔（征服王）\n*Rider · 马其顿征服王*\n\n《Fate/Zero》整部压抑悲剧中唯一如烈日般豪迈的存在。王者之宴上痛批阿尔托莉雅自我牺牲的孤王之道；终战前明知不敌吉尔伽美什的乖离剑，仍以全部尊严率军冲...",
+      "x": 1250,
+      "y": 560,
+      "width": 310,
+      "height": 230,
+      "color": "3"
+    },
+    {
+      "id": "node-angra-mainyu",
+      "type": "text",
+      "text": "![[assets/portraits/angra-mainyu.jpg|120]]\n### 安格拉·曼纽（此世全部之恶）\n*Avenger · 第三次圣杯战争违规从者*\n\n他是贯穿第三、第四、第五次圣杯战争全部悲剧的真正元凶，却在本体上极其悲悯讽刺：他本身只是最弱的凡人，在 HF 线中企图借间桐樱的子宫作为人类“此世全部之恶”...",
+      "x": 1610,
+      "y": 560,
+      "width": 310,
+      "height": 230,
+      "color": "3"
+    },
+    {
+      "id": "node-jeanne-darc",
+      "type": "text",
+      "text": "![[assets/portraits/jeanne-darc.jpg|120]]\n### 贞德\n*Ruler · 圣杯大战裁定者*\n\n面对试图借助无污染大圣杯发动第三法、将全人类灵魂物质化“强制消灭罪恶”的天草四郎，贞德坚定捍卫人类虽然丑陋却仍能凭自由意志走向美好的尊严。在见证人造人齐格成...",
+      "x": 0,
+      "y": 1150,
+      "width": 310,
+      "height": 230,
+      "color": "5"
+    },
+    {
+      "id": "node-amakusa-shirou",
+      "type": "text",
+      "text": "![[assets/portraits/amakusa-shirou.jpg|120]]\n### 天草四郎时贞\n*Ruler · 第三次圣杯战争受肉幸存者*\n\n与黑圣杯的毁灭不同，他怀抱着绝对无私而危险的“圣人式救世愿景”：用未受污染的大圣杯对全人类发动第三法「天之杯」，将所有人类灵魂物质化为不老不死、无欲无争的高...",
+      "x": 360,
+      "y": 1150,
+      "width": 310,
+      "height": 230,
+      "color": "5"
+    },
+    {
+      "id": "node-fujimaru-ritsuka",
+      "type": "text",
+      "text": "![[assets/portraits/fujimaru-ritsuka.jpg|120]]\n### 藤丸立香\n*迦勒底第 48 号御主 · 凡人拯救者*\n\n与士郎极端扭曲的自我牺牲不同，藤丸立香的核心力量是“极致的共情力与平凡人绝不放弃活下去的韧性”。他与玛修一步步踏破七大特异点，赢得贤王吉尔伽美什、梅林及数百...",
+      "x": 720,
+      "y": 1150,
+      "width": 310,
+      "height": 230,
+      "color": "5"
+    },
+    {
+      "id": "node-mash-kyrielight",
+      "type": "text",
+      "text": "![[assets/portraits/mash-kyrielight.jpg|120]]\n### 玛修·基列莱特\n*Shielder · 亚从者*\n\n从不知生命意义、只在冰冷病房里听罗曼医生讲故事的少女，在随立香穿越古今特异点的旅程中学会了喜怒哀乐与守护之志。在终局时间神殿中，她顶住足以蒸发星球的「诞生之...",
+      "x": 0,
+      "y": 1430,
+      "width": 310,
+      "height": 230,
+      "color": "5"
+    },
+    {
+      "id": "node-romani-archaman",
+      "type": "text",
+      "text": "![[assets/portraits/romani-archaman.jpg|120]]\n### 罗曼尼·阿基曼（魔术王所罗门）\n*迦勒底医疗部门长 / 代理司令官 · 冠位术阶所罗门*\n\n全 Fate 系列最催泪的伏笔回收之一：十年间他强忍孤寂与恐惧独自准备对策，温和地陪伴玛修长大、指导立香渡过难关；在终局面对冒充自己躯壳的魔神王盖提亚时，他...",
+      "x": 360,
+      "y": 1430,
+      "width": 310,
+      "height": 230,
+      "color": "5"
+    },
+    {
+      "id": "node-enkidu",
+      "type": "text",
+      "text": "![[assets/portraits/enkidu.jpg|120]]\n### 恩奇都\n*Lancer · 苏美尔神造兵器*\n\n在《Fate/strange Fake》中被一只银狼误触法阵作为真 Lancer 召唤，与英雄王跨越四千年后在美国荒漠重逢——二人见面第一件事便是互轰「乖离...",
+      "x": 720,
+      "y": 1430,
+      "width": 310,
+      "height": 230,
+      "color": "5"
+    },
+    {
+      "id": "node-ryougi-shiki",
+      "type": "text",
+      "text": "![[assets/portraits/ryougi-shiki.jpg|120]]\n### 两仪式\n*根源连接者 · 直死之魔眼持有者*\n\n整部《空之境界》是一场关于“空虚的杀人冲动如何被笨拙而纯粹的日常善意温柔填满”的哲学诗。她口中那句“只要是活着的，就算是神也杀给你看”成为整个型月宇宙最具辨...",
+      "x": 1250,
+      "y": 1150,
+      "width": 310,
+      "height": 230,
+      "color": "6"
+    },
+    {
+      "id": "node-aozaki-touko",
+      "type": "text",
+      "text": "![[assets/portraits/aozaki-touko.jpg|120]]\n### 苍崎橙子\n*冠位指定封印魔术师 · 最高位人偶师*\n\n她是串联起《魔法使之夜》《空之境界》《Fate/stay night [HF]》与《埃尔梅罗二世事件簿》四大作品的头号跨界灵魂人物！在魔夜中是极具压迫感的复...",
+      "x": 1610,
+      "y": 1150,
+      "width": 310,
+      "height": 230,
+      "color": "6"
+    },
+    {
+      "id": "node-aozaki-aoko",
+      "type": "text",
+      "text": "![[assets/portraits/aozaki-aoko.jpg|120]]\n### 苍崎青子\n*现存五大魔法使之一 · 第五魔法「青」*\n\n在《魔法使之夜》中从暴躁的高中少女一步步成长为真正驾驭时间与因果借贷的第五魔法使，为了救活山中少年静希草十郎甚至冒着加速宇宙热寂的代价动用第五魔法；十年后她...",
+      "x": 1970,
+      "y": 1150,
+      "width": 310,
+      "height": 230,
+      "color": "6"
+    },
+    {
+      "id": "node-arcueid-brunestud",
+      "type": "text",
+      "text": "![[assets/portraits/arcueid-brunestud.jpg|120]]\n### 爱尔奎特·布伦史塔德\n*真祖公主 · 星球抑止力（盖亚）触手*\n\n生来被当作无情感处刑工具、仅在猎杀邪恶死徒罗亚时苏醒，却在白天街角被拥有直死魔眼的少年远野志贵失控一刀切成十七块。重塑肉体后强拉虚弱的志贵充当保镖，在笨拙而...",
+      "x": 1250,
+      "y": 1430,
+      "width": 310,
+      "height": 230,
+      "color": "6"
+    },
+    {
+      "id": "node-zelretch",
+      "type": "text",
+      "text": "![[assets/portraits/zelretch.jpg|120]]\n### 基修亚·泽尔里奇·修拜因奥古\n*第二魔法使 · 平行世界运营者*\n\n全型月宇宙幕后的“老顽童总调度师”：1800 年亲自担任冬木御三家建杯见证人；赐予远坂家「宝石剑泽尔里奇」的设计图，直接让 HF 线的凛与士郎跨平行世界抽取...",
+      "x": 1610,
+      "y": 1430,
+      "width": 310,
+      "height": 230,
+      "color": "6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-0",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-artoria-pendragon",
+      "color": "3",
+      "label": "剑与鞘的契约"
+    },
+    {
+      "id": "edge-1",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-emiya-archer",
+      "color": "6",
+      "label": "现在与未来的残酷镜像"
+    },
+    {
+      "id": "edge-2",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-tohsaka-rin",
+      "color": "4",
+      "label": "同行者与灵魂锚点"
+    },
+    {
+      "id": "edge-3",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-matou-sakura",
+      "color": "4",
+      "label": "为一人背叛全世界"
+    },
+    {
+      "id": "edge-4",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-emiya-kiritsugu",
+      "color": "5",
+      "label": "养父子与梦想诅咒"
+    },
+    {
+      "id": "edge-5",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-illyasviel",
+      "color": "5",
+      "label": "义姐弟的跨越误解"
+    },
+    {
+      "id": "edge-6",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-kotomine-kirei",
+      "color": "1",
+      "label": "空洞同类的终极肉搏"
+    },
+    {
+      "id": "edge-7",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-gilgamesh",
+      "color": "1",
+      "label": "赝品对正品的逆袭"
+    },
+    {
+      "id": "edge-9",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-aozaki-touko",
+      "color": "2",
+      "label": "灵魂重塑的隐秘恩人"
+    },
+    {
+      "id": "edge-10",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-medusa",
+      "color": "4",
+      "label": "护樱同盟的生死默契"
+    },
+    {
+      "id": "edge-11",
+      "fromNode": "node-emiya-shirou",
+      "toNode": "node-heracles",
+      "color": "2",
+      "label": "九命原典与托付妹妹"
+    },
+    {
+      "id": "edge-12",
+      "fromNode": "node-tohsaka-rin",
+      "toNode": "node-matou-sakura",
+      "color": "5",
+      "label": "被魔术规矩拆散的亲姐妹"
+    },
+    {
+      "id": "edge-13",
+      "fromNode": "node-tohsaka-rin",
+      "toNode": "node-emiya-archer",
+      "color": "3",
+      "label": "红宝石羁绊的逆向召唤"
+    },
+    {
+      "id": "edge-15",
+      "fromNode": "node-tohsaka-rin",
+      "toNode": "node-kotomine-kirei",
+      "color": "2",
+      "label": "弑父仇人与十年监护人"
+    },
+    {
+      "id": "edge-16",
+      "fromNode": "node-tohsaka-rin",
+      "toNode": "node-waver-velvet",
+      "color": "5",
+      "label": "时钟塔师徒 & 解体战争战友"
+    },
+    {
+      "id": "edge-17",
+      "fromNode": "node-tohsaka-rin",
+      "toNode": "node-zelretch",
+      "color": "5",
+      "label": "远坂家祖师与宝石剑传人"
+    },
+    {
+      "id": "edge-18",
+      "fromNode": "node-tohsaka-rin",
+      "toNode": "node-aozaki-touko",
+      "color": "2",
+      "label": "购买完美人偶的隐秘委托"
+    },
+    {
+      "id": "edge-19",
+      "fromNode": "node-matou-sakura",
+      "toNode": "node-matou-zouken",
+      "color": "2",
+      "label": "十一年虫仓奴役与反噬"
+    },
+    {
+      "id": "edge-22",
+      "fromNode": "node-matou-sakura",
+      "toNode": "node-medusa",
+      "color": "3",
+      "label": "同病相怜的真正主从"
+    },
+    {
+      "id": "edge-23",
+      "fromNode": "node-matou-sakura",
+      "toNode": "node-angra-mainyu",
+      "color": "2",
+      "label": "黑圣杯子宫与黑暗共鸣"
+    },
+    {
+      "id": "edge-24",
+      "fromNode": "node-matou-sakura",
+      "toNode": "node-artoria-pendragon",
+      "color": "3",
+      "label": "黑影吞噬与黑化主从"
+    },
+    {
+      "id": "edge-25",
+      "fromNode": "node-matou-sakura",
+      "toNode": "node-gilgamesh",
+      "color": "2",
+      "label": "傲慢英雄王的唯一轻敌惨败"
+    },
+    {
+      "id": "edge-27",
+      "fromNode": "node-illyasviel",
+      "toNode": "node-emiya-kiritsugu",
+      "color": "5",
+      "label": "被雪原阻隔的父女重逢"
+    },
+    {
+      "id": "edge-28",
+      "fromNode": "node-illyasviel",
+      "toNode": "node-irisviel",
+      "color": "5",
+      "label": "两代活体小圣杯的母女"
+    },
+    {
+      "id": "edge-29",
+      "fromNode": "node-illyasviel",
+      "toNode": "node-heracles",
+      "color": "3",
+      "label": "无言巨人与孤独少女"
+    },
+    {
+      "id": "edge-30",
+      "fromNode": "node-illyasviel",
+      "toNode": "node-gilgamesh",
+      "color": "2",
+      "label": "UBW最残酷的夺心惨剧"
+    },
+    {
+      "id": "edge-31",
+      "fromNode": "node-illyasviel",
+      "toNode": "node-matou-zouken",
+      "color": "2",
+      "label": "冬之圣女的五百年回响"
+    },
+    {
+      "id": "edge-33",
+      "fromNode": "node-emiya-kiritsugu",
+      "toNode": "node-artoria-pendragon",
+      "color": "3",
+      "label": "形同陌路的冷漠主从"
+    },
+    {
+      "id": "edge-34",
+      "fromNode": "node-emiya-kiritsugu",
+      "toNode": "node-irisviel",
+      "color": "4",
+      "label": "注定分离的深爱夫妻"
+    },
+    {
+      "id": "edge-35",
+      "fromNode": "node-emiya-kiritsugu",
+      "toNode": "node-kotomine-kirei",
+      "color": "1",
+      "label": "宿命镜像与教堂枪拳决战"
+    },
+    {
+      "id": "edge-39",
+      "fromNode": "node-kotomine-kirei",
+      "toNode": "node-gilgamesh",
+      "color": "3",
+      "label": "十年共谋的愉悦知己"
+    },
+    {
+      "id": "edge-41",
+      "fromNode": "node-kotomine-kirei",
+      "toNode": "node-irisviel",
+      "color": "2",
+      "label": "掠夺小圣杯的残酷扼杀"
+    },
+    {
+      "id": "edge-42",
+      "fromNode": "node-kotomine-kirei",
+      "toNode": "node-cu-chulainn",
+      "color": "3",
+      "label": "窃取契约的恶徒与侠客"
+    },
+    {
+      "id": "edge-43",
+      "fromNode": "node-kotomine-kirei",
+      "toNode": "node-angra-mainyu",
+      "color": "1",
+      "label": "天生恶人的神学求证"
+    },
+    {
+      "id": "edge-45",
+      "fromNode": "node-artoria-pendragon",
+      "toNode": "node-gilgamesh",
+      "color": "1",
+      "label": "暴君贪欲与孤王执念"
+    },
+    {
+      "id": "edge-46",
+      "fromNode": "node-artoria-pendragon",
+      "toNode": "node-iskandar",
+      "color": "1",
+      "label": "王者之宴的王道大辩论"
+    },
+    {
+      "id": "edge-53",
+      "fromNode": "node-artoria-pendragon",
+      "toNode": "node-medusa",
+      "color": "1",
+      "label": "HF终章黑呆与Rider宿命决战"
+    },
+    {
+      "id": "edge-55",
+      "fromNode": "node-artoria-pendragon",
+      "toNode": "node-irisviel",
+      "color": "4",
+      "label": "互托后背的四战挚友"
+    },
+    {
+      "id": "edge-56",
+      "fromNode": "node-waver-velvet",
+      "toNode": "node-iskandar",
+      "color": "3",
+      "label": "跨越一生的君臣羁绊"
+    },
+    {
+      "id": "edge-59",
+      "fromNode": "node-waver-velvet",
+      "toNode": "node-aozaki-touko",
+      "color": "1",
+      "label": "时钟塔奇才间的危险交锋"
+    },
+    {
+      "id": "edge-60",
+      "fromNode": "node-gilgamesh",
+      "toNode": "node-enkidu",
+      "color": "4",
+      "label": "跨越四千年的唯一挚友"
+    },
+    {
+      "id": "edge-62",
+      "fromNode": "node-gilgamesh",
+      "toNode": "node-iskandar",
+      "color": "1",
+      "label": "英雄王唯一承认的宿敌之王"
+    },
+    {
+      "id": "edge-63",
+      "fromNode": "node-gilgamesh",
+      "toNode": "node-fujimaru-ritsuka",
+      "color": "4",
+      "label": "贤王与最后御主的并肩守城"
+    },
+    {
+      "id": "edge-67",
+      "fromNode": "node-matou-zouken",
+      "toNode": "node-zelretch",
+      "color": "2",
+      "label": "两百年前的建杯见证"
+    },
+    {
+      "id": "edge-73",
+      "fromNode": "node-jeanne-darc",
+      "toNode": "node-amakusa-shirou",
+      "color": "1",
+      "label": "两位Ruler的救世理念终战"
+    },
+    {
+      "id": "edge-76",
+      "fromNode": "node-amakusa-shirou",
+      "toNode": "node-angra-mainyu",
+      "color": "6",
+      "label": "第三次圣杯战争的分叉双面"
+    },
+    {
+      "id": "edge-79",
+      "fromNode": "node-fujimaru-ritsuka",
+      "toNode": "node-mash-kyrielight",
+      "color": "3",
+      "label": "跨越三千年人理的生死搭档"
+    },
+    {
+      "id": "edge-80",
+      "fromNode": "node-fujimaru-ritsuka",
+      "toNode": "node-romani-archaman",
+      "color": "5",
+      "label": "废柴上司与凡人御主的终局托付"
+    },
+    {
+      "id": "edge-81",
+      "fromNode": "node-mash-kyrielight",
+      "toNode": "node-romani-archaman",
+      "color": "5",
+      "label": "病房里的长兄与人类意义导师"
+    },
+    {
+      "id": "edge-84",
+      "fromNode": "node-cu-chulainn",
+      "toNode": "node-artoria-pendragon",
+      "color": "1",
+      "label": "FGO序章特异点F的决战"
+    },
+    {
+      "id": "edge-87",
+      "fromNode": "node-ryougi-shiki",
+      "toNode": "node-aozaki-touko",
+      "color": "5",
+      "label": "伽蓝之堂社长与灵魂引路人"
+    },
+    {
+      "id": "edge-89",
+      "fromNode": "node-aozaki-touko",
+      "toNode": "node-aozaki-aoko",
+      "color": "5",
+      "label": "第五魔法继承决裂的苍崎姐妹"
+    },
+    {
+      "id": "edge-94",
+      "fromNode": "node-arcueid-brunestud",
+      "toNode": "node-zelretch",
+      "color": "2",
+      "label": "击退朱月的星月古老因缘"
+    },
+    {
+      "id": "edge-96",
+      "fromNode": "node-aozaki-aoko",
+      "toNode": "node-zelretch",
+      "color": "1",
+      "label": "现存五大魔法使的同行者"
+    },
+    {
+      "id": "edge-97",
+      "fromNode": "node-emiya-archer",
+      "toNode": "node-arcueid-brunestud",
+      "color": "1",
+      "label": "阿赖耶识与盖亚的双翼象征"
+    },
+    {
+      "id": "edge-98",
+      "fromNode": "node-angra-mainyu",
+      "toNode": "node-emiya-shirou",
+      "color": "6",
+      "label": "四日梦境借壳与善恶镜像"
+    },
+    {
+      "id": "edge-99",
+      "fromNode": "node-heracles",
+      "toNode": "node-gilgamesh",
+      "color": "1",
+      "label": "最强半神与最古英雄王的宿命压制"
+    },
+    {
+      "id": "edge-101",
+      "fromNode": "node-tohsaka-rin",
+      "toNode": "node-illyasviel",
+      "color": "5",
+      "label": "御三家后裔的联手与托付"
+    },
+    {
+      "id": "edge-104",
+      "fromNode": "node-fujimaru-ritsuka",
+      "toNode": "node-enkidu",
+      "color": "2",
+      "label": "金固躯壳中苏醒的旧友余温"
+    },
+    {
+      "id": "edge-106",
+      "fromNode": "node-emiya-kiritsugu",
+      "toNode": "node-matou-zouken",
+      "color": "2",
+      "label": "毁杯引发的提前十年宿命"
+    },
+    {
+      "id": "edge-107",
+      "fromNode": "node-emiya-archer",
+      "toNode": "node-cu-chulainn",
+      "color": "1",
+      "label": "第五次战争打响的第一枪"
+    },
+    {
+      "id": "edge-109",
+      "fromNode": "node-waver-velvet",
+      "toNode": "node-gilgamesh",
+      "color": "2",
+      "label": "英雄王宽恕的忠诚臣子"
+    },
+    {
+      "id": "edge-110",
+      "fromNode": "node-waver-velvet",
+      "toNode": "node-enkidu",
+      "color": "2",
+      "label": "雪原市风暴的幕后串联者"
+    },
+    {
+      "id": "edge-112",
+      "fromNode": "node-emiya-archer",
+      "toNode": "node-illyasviel",
+      "color": "5",
+      "label": "不言说的未来弟弟守护"
+    },
+    {
+      "id": "edge-113",
+      "fromNode": "node-artoria-pendragon",
+      "toNode": "node-heracles",
+      "color": "1",
+      "label": "压倒性力量与誓约胜利之剑"
+    },
+    {
+      "id": "edge-115",
+      "fromNode": "node-fujimaru-ritsuka",
+      "toNode": "node-artoria-pendragon",
+      "color": "1",
+      "label": "凡人御主直面神化狮子王"
+    }
+  ]
+}

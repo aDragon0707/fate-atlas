@@ -1,0 +1,386 @@
+{
+  "meta": {
+    "title": "Fate & TYPE-MOON 全系列观影引导",
+    "updated": "2026-12",
+    "note": "基于官方设定年表与截至 2026 年 12 月动画最新播映进度整理，支持按不同观影偏好切换路线并在本地勾选追番进度。"
+  },
+  "routes": [
+    {
+      "id": "recommended-immersion",
+      "name": "新手最佳沉浸流（强烈推荐）",
+      "badge": "综合体验最佳",
+      "tagline": "先体验第五次圣杯战争由浅入深的悬念与三线反转，再回溯第四次宿命悲剧，最后自由展开外传与广义型月世界。",
+      "audience": "适合绝大多数观众：避免先看《Fate/Zero》提前剧透第五次核心身世（樱、伊莉雅、凛、绮礼），同时以 ufotable 顶级制作起步，零门槛入坑。",
+      "steps": [
+        {
+          "order": 1,
+          "workSlug": "fsn-ubw",
+          "stage": "第一阶段 · 冬木主线破冰",
+          "episodes": "TV 26话（含第0话序章，ufotable 2014-2015）",
+          "whyNow": "现代观感最佳的入坑起点：制作精良、节奏明快，清晰交代第五次圣杯战争规则，并以“卫宫士郎 vs 英灵卫宫”的理想审判建立 Fate 精神内核。",
+          "watchTip": "务必从第 0 话《序章》（远坂凛视角 48 分钟加长版）看起，不要跳过；若之前没看过 06 版，可顺手对照本站 Fate 线解析了解 Saber 的结局。"
+        },
+        {
+          "order": 2,
+          "workSlug": "fsn-hf",
+          "stage": "第一阶段 · 圣杯真相终章",
+          "episodes": "剧场版三部曲（2017 / 2019 / 2020，ufotable）",
+          "whyNow": "彻底撕开圣杯战争的底层黑暗真相：御三家历史、间桐樱的悲剧、黑圣杯与安格拉·曼纽，以及卫宫士郎从“正义伙伴”到“只为一个人的英雄”的终极蜕变。",
+          "watchTip": "建议连续观看三部曲（I 恶兆之花 → II 迷失之蝶 → III 春之歌），信息密度极高，看完后立刻阅读本站 HF 线细节与苍崎橙子人偶伏笔解析。"
+        },
+        {
+          "order": 3,
+          "workSlug": "fate-zero",
+          "stage": "第一阶段 · 十年前宿命回溯",
+          "episodes": "TV 25话（ufotable 2011-2012）",
+          "whyNow": "在知晓第五次结局后回头看 1994 年第四次圣杯战争，卫宫切嗣的理想崩塌、言峰绮礼的觉醒、冬木大火的悲剧宿命感会成倍爆发。",
+          "watchTip": "第 1 话为 45 分钟设定总览加长版，信息量极大；若你坚持按时间顺序看，也可把它放到第 1 步（本站第二套路线即编年史流）。"
+        },
+        {
+          "order": 4,
+          "workSlug": "fsn-fate",
+          "stage": "第二阶段 · 剑与鞘情怀补完",
+          "episodes": "TV 24话（Studio DEEN 2006，可选补完）",
+          "whyNow": "动画史上唯一重点刻画阿尔托莉雅恋爱线与“剑鞘阿瓦隆”结局的版本，补全《Fate/stay night》第一条路线的情感闭环。",
+          "watchTip": "DEEN 06 版后半段魔改融合了部分 UBW 与 HF 剧情，作画年代感明显；可直接配合本站“动画 vs 原作 Fate 线差异考据”边看边对照。"
+        },
+        {
+          "order": 5,
+          "workSlug": "emiya-gohan-carnival",
+          "stage": "第二阶段 · 精神疗愈与放松",
+          "episodes": "《卫宫饭》13话 +《幻想嘉年华》12话",
+          "whyNow": "刚被 Zero 和 HF 刀完的最佳解药！看第五次全员活下来一起做饭，再用《幻想嘉年华》把 Fate 与月姬的官方自黑梗一网打尽。",
+          "watchTip": "《幻想嘉年华》含大量《月姬》彩蛋，看之前粗览本站月姬档案体验翻倍。"
+        },
+        {
+          "order": 6,
+          "workSlug": "el-melloi-case-files",
+          "stage": "第三阶段 · 魔术体系进阶桥梁",
+          "episodes": "TV 13话 + 特别篇（2019-2021）",
+          "whyNow": "Zero 幸存者韦伯成长为时钟塔君主埃尔梅罗二世后的魔术推理剧，是理解“时钟塔、魔术刻印、圣杯战争幕后政治”的最佳教科书。",
+          "watchTip": "时间线位于第四次与第五次圣杯战争之间，衔接 Zero 与 FSN 的绝佳桥梁。"
+        },
+        {
+          "order": 7,
+          "workSlug": "fate-grand-order",
+          "stage": "第三阶段 · 宏大史诗外传（FGO 动画主线）",
+          "episodes": "First Order → 卡美洛前/后 → 巴比伦尼亚(21话) → 所罗门 → Lostroom",
+          "whyNow": "格局从“冬木一城”骤升至“拯救全人类历史（人理烧却）”，补完贤王吉尔伽美什、狮子王阿尔托莉雅、梅林与所罗门王的史诗弧光。",
+          "watchTip": "严格按序章 First Order → 第6章卡美洛 → 第7章巴比伦尼亚（先看第0话）→ 终章所罗门顺序观看；中间跳过的第1~5章可用本站大纲3分钟补齐。"
+        },
+        {
+          "order": 8,
+          "workSlug": "fate-apocrypha",
+          "stage": "第三阶段 · 平行世界圣杯大战",
+          "episodes": "TV 25话（A-1 Pictures 2017）",
+          "whyNow": "展示第三次圣杯战争被“劫杯”后的平行分支：罗马尼亚 7v7 阵营乱斗，莫德雷德、迦尔纳、阿喀琉斯、贞德与天草四郎的高燃群像。",
+          "watchTip": "注意它是第三次战争即分叉的平行宇宙，没有黑圣杯污染，但天草四郎试图强行发动原本的第三法。"
+        },
+        {
+          "order": 9,
+          "workSlug": "fate-strange-fake",
+          "stage": "第四阶段 · 型月全明星狂想（2026最新）",
+          "episodes": "序章《Whispers of Dawn》(2023) + TV第1季 13话（2026年1月开播）",
+          "whyNow": "成田良悟执笔的“规格崩坏”美国雪原市伪圣杯战争，同时串联英雄王、恩奇都、埃尔梅罗二世与死徒系角色，是型月老粉狂喜的集大成外传。",
+          "watchTip": "务必先看 2023 年序章特别篇，再接 2026 年 1 月播出的 TV 动画第 1 季（共 13 话，续篇已官宣）。"
+        },
+        {
+          "order": 10,
+          "workSlug": "prisma-illya",
+          "stage": "第四阶段 · 另一条极致卫宫线",
+          "episodes": "TV 1~4季 + 剧场版《雪下的誓言》+《Licht 无名少女》",
+          "whyNow": "别被第一季萌系表象迷惑！到《3rei!!》与剧场版《雪下的誓言》会迎来堪比 HF 线的神回——美游线卫宫士郎一夜打穿圣杯战争。",
+          "watchTip": "2026年7月已官宣最终章 TV 动画《PRISMA ILLYA FINALE》定档 2027 年，现在补完正当时。"
+        },
+        {
+          "order": 11,
+          "workSlug": "fate-extra-last-encore",
+          "stage": "第四阶段 · 月面赛博圣杯（进阶可选）",
+          "episodes": "TV 13话（SHAFT 2018）",
+          "whyNow": "完全脱离冬木的 2030 年月面灵子虚构世界 SE.RA.PH，新房昭之风格化演出，尼禄魅力拉满。",
+          "watchTip": "该作实质为 PSP 原作游戏“坏结局之后”的续篇，直接裸看极易一头雾水，强烈建议先读本站 EXTRA 背景导读再开看。"
+        },
+        {
+          "order": 12,
+          "workSlug": "kara-no-kyoukai",
+          "stage": "第五阶段 · 广义型月世界观登堂入室",
+          "episodes": "剧场版全8章 + 未来福音（ufotable 2007-2013）",
+          "whyNow": "型月哲学与“根源之涡”“直死之魔眼”“人偶魔术”的集大成之作，直接揭晓 HF 线结局中拯救士郎灵魂的神秘人偶师苍崎橙子的真身。",
+          "watchTip": "前四章采用刻意打乱的倒叙/插叙结构，坚持按发售顺序看到第五章《矛盾螺旋》会产生豁然开朗的震撼感。"
+        },
+        {
+          "order": 13,
+          "workSlug": "mahoutsukai-no-yoru",
+          "stage": "第五阶段 · 现代魔术世界原点（2026剧场版）",
+          "episodes": "ufotable 剧场版（2026年11月日本公映） / 视觉小说原作",
+          "whyNow": "时间线最早（1980年代末），讲述苍崎青子继承第五魔法「青」、与姐姐苍崎橙子决裂的故事，是理解型月“魔术 vs 五大魔法”的基石。",
+          "watchTip": "2026 年 11 月 20 日日本首映，海外 2027 年初陆续公映；也可直接游玩官方中文 HD 重制版视觉小说。"
+        },
+        {
+          "order": 14,
+          "workSlug": "tsukihime",
+          "stage": "第五阶段 · 死徒世界线对照",
+          "episodes": "原作 / 重制版《月姬 -A piece of blue glass moon-》（2021）",
+          "whyNow": "补完型月宇宙另一半版图：真祖爱尔奎特与死徒二十七祖体系，理解“人理奠基（Fate）”与“死徒强势（月姬）”为何在世界底层相互排斥。",
+          "watchTip": "2003 年旧版 TV 动画因严重魔改且被粉丝戏称“不存在的动画”，强烈建议以 2021 重制版原作/剧情解析为主，而非旧动画。"
+        }
+      ]
+    },
+    {
+      "id": "chronological-lore",
+      "name": "故事编年史时间线流（百科上帝视角）",
+      "badge": "适合不怕剧透",
+      "tagline": "严格按型月世界内部年代推进，从魔术原点、第四次战争一路纵览到第五次三线、解体战争与各平行世界分支。",
+      "audience": "特别适合选择了“全开放百科模式”、不怕剧透、想把圣杯战争前因后果和历史脉络一条直线串起来的观众。",
+      "steps": [
+        {
+          "order": 1,
+          "workSlug": "holy-grail-chronicle",
+          "stage": "前史 · 1800–1930s",
+          "episodes": "本站专题文档（必读奠基）",
+          "whyNow": "先掌握御三家建杯初衷、前三次战争演变与安格拉·曼纽污染圣杯的真相，看正片时每一句台词都会变成清晰伏笔。",
+          "watchTip": "重点留意第三次圣杯战争的分叉点：它同时分裂出了 Zero/FSN 正史线与 Apocrypha 平行线。"
+        },
+        {
+          "order": 2,
+          "workSlug": "mahoutsukai-no-yoru",
+          "stage": "1980年代末 · 三咲町",
+          "episodes": "剧场版（2026）/ 原作",
+          "whyNow": "型月现代时间线最早的起点，建立“魔术师、魔法使、魔术协会”的基本常识。",
+          "watchTip": "看懂苍崎青子与苍崎橙子姐妹恩怨，后面看空境和 HF 结局会秒懂彩蛋。"
+        },
+        {
+          "order": 3,
+          "workSlug": "fate-zero",
+          "stage": "1994年 · 第4次冬木圣杯战争",
+          "episodes": "TV 25话（ufotable）",
+          "whyNow": "从因果起点完整见证卫宫切嗣、言峰绮礼、远坂时臣、间桐雁夜与七位英灵的悲剧碰撞，亲眼看到冬木大火如何诞生。",
+          "watchTip": "注意 Zero 由虚渊玄执笔，个别细节（如 Saber 性格强度与第四次细节）与奈须蘑菇 FSN 设定略有微妙平行世界偏差，详见本站考据。"
+        },
+        {
+          "order": 4,
+          "workSlug": "kara-no-kyoukai",
+          "stage": "1995–1999年 · 观布子市",
+          "episodes": "剧场版全8章 + 未来福音",
+          "whyNow": "几乎与第四次战后同期发生的邻近世界故事，引入苍崎橙子与“根源”概念。",
+          "watchTip": "橙子在这段时间活跃于伽蓝之堂，数年后她制作的人偶成为拯救卫宫士郎的关键。"
+        },
+        {
+          "order": 5,
+          "workSlug": "el-melloi-case-files",
+          "stage": "2003–2004年初 · 伦敦时钟塔",
+          "episodes": "TV 13话 + 特别篇",
+          "whyNow": "时间精准卡在第四次结束 10 年后、第五次开战前夕，韦伯已成二世，远坂凛与樱已长大。",
+          "watchTip": "动画结尾直接隐晦指向“冬木那边又开始了”，完美无缝衔接 FSN！"
+        },
+        {
+          "order": 6,
+          "workSlug": "fsn-fate",
+          "stage": "2004年2月 · 第5次战争 Route 1",
+          "episodes": "2006 DEEN 24话 / Fate线解析",
+          "whyNow": "按照视觉小说强制解锁顺序，先走第一条“剑与鞘”路线，确立主角团基本关系。",
+          "watchTip": "配合本站“Fate 线与 DEEN 魔改对照”阅读，避免被融合段落混淆。"
+        },
+        {
+          "order": 7,
+          "workSlug": "fsn-ubw",
+          "stage": "2004年2月 · 第5次战争 Route 2",
+          "episodes": "ufotable TV 26话",
+          "whyNow": "第二条路线：解构第一条路线里士郎无条件坚持的“正义伙伴”理想，迎来红A身份大揭秘。",
+          "watchTip": "三条路线不是先后时间延续，而是从 2004 年 2 月初分岔的三个平行可能性。"
+        },
+        {
+          "order": 8,
+          "workSlug": "fsn-hf",
+          "stage": "2004年2月 · 第5次战争 Route 3",
+          "episodes": "ufotable 剧场版三部曲",
+          "whyNow": "第三条也是终极真相路线：解决御三家两百年因果，把圣杯战争的里侧彻底摊开。",
+          "watchTip": "看完 HF 后，再回头对照《holy-grail-chronicle》中的“大圣杯解体战争”，冬木篇彻底闭环。"
+        },
+        {
+          "order": 9,
+          "workSlug": "hollow-ataraxia",
+          "stage": "2004年10月 · 第5次战争残响",
+          "episodes": "原作后日谈（本站深度整理）",
+          "whyNow": "三线收束的梦境四日循环，给安格拉·曼纽与第五次全员一场盛大的告别。",
+          "watchTip": "虽无长篇正剧动画，但《卫宫家今天的饭》的日常温暖氛围正是延续于此。"
+        },
+        {
+          "order": 10,
+          "workSlug": "fate-apocrypha",
+          "stage": "平行分支 A · 2000年代罗马尼亚",
+          "episodes": "TV 25话",
+          "whyNow": "从 1930 年代第三次圣杯战争分岔出的“大圣杯被夺”宇宙。",
+          "watchTip": "对照正史思考：没有被安格拉·曼纽污染的圣杯，发动第三法就真的是好事吗？"
+        },
+        {
+          "order": 11,
+          "workSlug": "fate-strange-fake",
+          "stage": "平行分支 B · 2009年美国雪原市",
+          "episodes": "序章 + 2026 TV 第1季",
+          "whyNow": "第五次战争数年后，美国魔术师盗版复制冬木系统引发的伪圣杯战争。",
+          "watchTip": "同时融入了 Fate 与月姬两边元素的特殊混合世界线。"
+        },
+        {
+          "order": 12,
+          "workSlug": "fate-grand-order",
+          "stage": "平行分支 C · 2015–2016 迦勒底人理修复",
+          "episodes": "First Order → 卡美洛 → 巴比伦尼亚 → 所罗门 → Lostroom",
+          "whyNow": "在这个世界线中，2004 年举办的是“唯一一次”冬木圣杯战争，获胜者马里斯比利建立了迦勒底。",
+          "watchTip": "牢记 FGO 的 2004 冬木战争与 FSN 并非同一时间线！这是最常被混淆的官方设定。"
+        },
+        {
+          "order": 13,
+          "workSlug": "prisma-illya",
+          "stage": "平行分支 D · 无第四次战争的冬木",
+          "episodes": "TV 1~4季 + 两部剧场版",
+          "whyNow": "切嗣和爱丽毁掉了冬木圣杯仪式并活下来抚养伊莉雅，却意外牵扯出平行世界美游的残酷圣杯战争。",
+          "watchTip": "《雪下的誓言》可单独作为高水准电影欣赏。"
+        },
+        {
+          "order": 14,
+          "workSlug": "fate-extra-last-encore",
+          "stage": "平行分支 E · 2030年以后月面灵子世界",
+          "episodes": "TV 13话",
+          "whyNow": "1970 年代地球魔力枯竭后，人类依托月球超级灵子计算机 Moon Cell 举行的圣杯战争。",
+          "watchTip": "世界观最独立，看前务必读本站前置导读。"
+        },
+        {
+          "order": 15,
+          "workSlug": "tsukihime",
+          "stage": "平行宇宙 · 死徒二十七祖世界线",
+          "episodes": "重制版原作 / 剧情解析",
+          "whyNow": "与整个 Fate 宇宙并列的型月另一极，补全“人理 vs 死徒”的宏大宇宙观。",
+          "watchTip": "结合《typemoon-cosmology》一并阅读，彻底打通型月全宇宙。"
+        }
+      ]
+    },
+    {
+      "id": "release-history",
+      "name": "官方发售与制作演进流（考据党视角）",
+      "badge": "还原创作脉络",
+      "tagline": "顺着 TYPE-MOON 2000→2026 的真实发布时间，体会奈须蘑菇、虚渊玄、成田良悟与 ufotable 如何一步步扩建型月帝国。",
+      "audience": "适合想看画风演进、理解“为什么后面的作品一直在玩前面的梗和回收伏笔”的深度考据观众。",
+      "steps": [
+        {
+          "order": 1,
+          "workSlug": "tsukihime",
+          "stage": "2000 · 同人传奇起点",
+          "episodes": "原作（2000）/ 重制版（2021）",
+          "whyNow": "TYPE-MOON 诞生的第一块基石，奠定直死之魔眼、真祖、死徒与“月世界”语汇。",
+          "watchTip": "可先读本站精析或玩 2021 重制版，避开 2003 旧版动画。"
+        },
+        {
+          "order": 2,
+          "workSlug": "fsn-fate",
+          "stage": "2004 原作 / 2006 首部动画",
+          "episodes": "DEEN 2006 TV 24话",
+          "whyNow": "Fate 系列商业化腾飞的原点，川井宪次神级配乐《骑士王的荣耀》至今仍是系列灵魂。",
+          "watchTip": "先感受 2006 年的古典浪漫，后面看 ufotable 会有画质飞跃的爽感。"
+        },
+        {
+          "order": 3,
+          "workSlug": "kara-no-kyoukai",
+          "stage": "2007–2013 · ufotable 结缘神作",
+          "episodes": "剧场版全8章 + 未来福音",
+          "whyNow": "ufotable 与型月第一次深度合作，确立了往后近二十年型月动画的顶级电影级视听标杆。",
+          "watchTip": "梶浦由记配乐 + ufotable 光影美学的初次大爆发。"
+        },
+        {
+          "order": 4,
+          "workSlug": "fate-zero",
+          "stage": "2011–2012 · 破圈封神之作",
+          "episodes": "ufotable TV 25话",
+          "whyNow": "虚渊玄小说改编，以冷峻群像剧风格将 Fate 推向全球主流二次元殿堂。",
+          "watchTip": "同期还诞生了纪念型月十周年的《幻想嘉年华》（2011）。"
+        },
+        {
+          "order": 5,
+          "workSlug": "prisma-illya",
+          "stage": "2013–2021（及 2027 FINALE）",
+          "episodes": "TV 1~4季 + 两部剧场版",
+          "whyNow": "从外传漫画一步步演化出“美游线卫宫士郎”这一足以比肩本传的高光篇章。",
+          "watchTip": "第 1 季偏轻松，第 3~4 季与《雪下的誓言》画风与格局剧变。"
+        },
+        {
+          "order": 6,
+          "workSlug": "fsn-ubw",
+          "stage": "2014–2015 · 本传高燃重塑",
+          "episodes": "ufotable TV 26话",
+          "whyNow": "ufotable 正式接手《Fate/stay night》本传改编，经费燃烧的战斗名场面密度拉满。",
+          "watchTip": "与 2010 年 DEEN UBW 剧场版相比，TV 版完整保留了心理博弈与人物弧光。"
+        },
+        {
+          "order": 7,
+          "workSlug": "fate-apocrypha",
+          "stage": "2017 · 东出祐一郎外传动画化",
+          "episodes": "A-1 Pictures TV 25话",
+          "whyNow": "A-1 Pictures 呈现极具冲击力的作画回（尤其是第 22 话迦尔纳 vs 齐格）。",
+          "watchTip": "同年开启了《Heaven's Feel》剧场版三部曲序幕。"
+        },
+        {
+          "order": 8,
+          "workSlug": "fsn-hf",
+          "stage": "2017–2020 · 本传视听巅峰终章",
+          "episodes": "ufotable 剧场版三部曲",
+          "whyNow": "须藤友德执导，以大银幕尺度完成本传最黑暗也最深情的收束，黑呆 vs Rider 被誉为电视动画史级打戏。",
+          "watchTip": "期间 2018 年穿插播出了《卫宫家今天的饭》和《EXTRA Last Encore》。"
+        },
+        {
+          "order": 9,
+          "workSlug": "el-melloi-case-files",
+          "stage": "2019 · 三田诚魔术推理剧",
+          "episodes": "TROYCA TV 13话 + 特别篇",
+          "whyNow": "型月设定集大成者三田诚执笔，系统梳理了时钟塔与魔术体系。",
+          "watchTip": "动画原创了前半段日常案件，后半段改编原作核心篇《魔眼收集列车》。"
+        },
+        {
+          "order": 10,
+          "workSlug": "fate-grand-order",
+          "stage": "2016–2021 · 手游帝国动画化高潮",
+          "episodes": "First Order / 卡美洛 / 巴比伦尼亚 / 所罗门",
+          "whyNow": "CloverWorks 在《巴比伦尼亚》交出极致动作演出，完成 FGO 第一部“人理烧却”动画闭环。",
+          "watchTip": "2025/2026 年官方亦发布了 FGO 10/11 周年纪念动画短片。"
+        },
+        {
+          "order": 11,
+          "workSlug": "fate-strange-fake",
+          "stage": "2023 序章 → 2026 TV 第1季",
+          "episodes": "A-1 Pictures（序章 + 13话）",
+          "whyNow": "泽野弘之配乐 + A-1 高规格制作，2026 年最重磅的 Fate 长篇 TV 新番。",
+          "watchTip": "已宣布续篇制作决定。"
+        },
+        {
+          "order": 12,
+          "workSlug": "mahoutsukai-no-yoru",
+          "stage": "2026 年 11 月 · ufotable 新纪元",
+          "episodes": "ufotable 剧场版（2026.11 日本首映）",
+          "whyNow": "奈须蘑菇最初的小说原型经 2012 年视觉小说封神后，终于在 2026 年末迎来 ufotable 电影化。",
+          "watchTip": "标志着型月动画在《HF》之后迈入新的电影视觉时代。"
+        }
+      ]
+    }
+  ],
+  "pitfalls": [
+    {
+      "title": "误区 1：把 FSN 三条路线当成“第一季、第二季、第三季”",
+      "reality": "《Fate/stay night》原作为视觉小说，Fate线（06版）、UBW线（14版）、HF线（剧场版）是从 2004 年 2 月初同一时间点分岔出的**三条平行世界线**，而非时间先后延续。三条线共同拼出完整的“卫宫士郎性格解剖”与“第五次圣杯战争真相”。"
+    },
+    {
+      "title": "误区 2：以为 FGO 的“2004 冬木战争”就是 FSN 本传",
+      "reality": "在 FGO 世界线中，冬木市直到 2004 年才举办了**有史以来第一次（也是唯一一次）**圣杯战争，获胜者是迦勒底所长马里斯比利与从者所罗门，大圣杯从未被污染。因此 FGO 与 FSN 是完全独立的平行时间线。"
+    },
+    {
+      "title": "误区 3：直接裸看《Fate/EXTRA Last Encore》然后怀疑人生",
+      "reality": "这部由奈须蘑菇亲自重写剧本的动画**不是** PSP 游戏《Fate/EXTRA》的常规改编，而是假设“原作主角在最终战输给觉者之后”展开的续篇路线，信息高度碎片化，看前务必先读背景前置。"
+    },
+    {
+      "title": "误区 4：去看 2003 年版《真月谭月姬》动画来补《月姬》",
+      "reality": "2003 年 J.C.STAFF 改编版对原作剧情删改严重、世界观设定大量失真，在型月圈内素有“月姬没有动画”的调侃。了解月姬请直接看 2021 年重制版《月姬 -A piece of blue glass moon-》或本站深度剧情解析。"
+    },
+    {
+      "title": "误区 5：把“看动画跳过 FGO 前五章”当成漏了剧情",
+      "reality": "FGO 动画化采用的是**官方玩家投票精选章**策略：只做了序章（冬木）、第6章（卡美洛）、第7章（巴比伦尼亚）与终章（所罗门）。第1~5特异点（法国/罗马/俄刻阿诺斯/伦敦/北美）核心只需记住“圣杯回收 + 所罗门王/魔神柱在伦敦现身宣战”即可无缝衔接。"
+    }
+  ]
+}

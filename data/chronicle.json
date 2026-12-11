@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "title": "冬木圣杯战争编年史 & 型月世界观总图",
+    "subtitle": "从 1800 年御三家构筑「天之杯」到 2014 年大圣杯解体，以及由第三次战争与人理法则劈开的平行宇宙树"
+  },
+  "timeline": [
+    {
+      "id": "founding",
+      "era": "约 1800 年",
+      "title": "御三家建杯与「天之杯」诞生",
+      "tag": "起源",
+      "branch": "common",
+      "workSlug": "holy-grail-chronicle",
+      "sectionAnchor": "origin-three-families",
+      "summary": "爱因兹贝伦、远坂、玛奇里（后改姓间桐）三大魔术家族在第二魔法使基修亚·泽尔里奇的见证下联手，试图借由召唤七骑英灵填满大圣杯、在英灵返还英灵座的瞬间撕开直通「根源之涡」的孔洞，重现失落的第三魔法「天之杯（灵魂物质化）」。",
+      "keyFacts": [
+        "爱因兹贝伦献出「冬之圣女」羽斯缇萨·里姿莱希·冯·爱因兹贝伦作为大圣杯核心魔术回路。",
+        "远坂永人提供冬木市极东灵脉（圆藏山柳洞寺地下大空洞）作为魔力供给源与地主。",
+        "玛奇里·佐尔根（年轻时的间桐脏砚）设计了「令咒」与召唤从者的束缚框架；此时他尚怀救世初心，尚未腐朽。",
+        "所谓“万能许愿机”只是对外掩人耳目、吸引外部魔术师充当祭品的幌子，御三家真正目标始终是抵达根源。"
+      ],
+      "characters": ["matou-zouken", "zelretch", "tohsaka-tokiomi", "irisviel"]
+    },
+    {
+      "id": "war-1",
+      "era": "约 1810 年",
+      "title": "第一次圣杯战争：无规则的失败试运行",
+      "tag": "第1次",
+      "branch": "common",
+      "workSlug": "holy-grail-chronicle",
+      "sectionAnchor": "first-and-second-wars",
+      "summary": "大圣杯首次蓄满魔力启动。但由于尚未确立清晰的停战与胜负机制，也缺乏“令咒”的强制约束，御三家内部迅速反目，从者拒绝听令，仪式最终在混乱中无果而终。",
+      "keyFacts": [
+        "暴露出致命缺陷：没有绝对服从手段，魔术师根本无法驾驭远超人类的英灵。",
+        "促使玛奇里家族在战后正式完善「三划令咒」系统，并制定七职阶容器限制。"
+      ],
+      "characters": ["matou-zouken"]
+    },
+    {
+      "id": "war-2",
+      "era": "约 1870 年",
+      "title": "第二次圣杯战争：规则确立与教会介入",
+      "tag": "第2次",
+      "branch": "common",
+      "workSlug": "holy-grail-chronicle",
+      "sectionAnchor": "first-and-second-wars",
+      "summary": "令咒与七职阶规则首次投入实战，战斗惨烈程度远超预期，七组御主与从者全员玉碎。为避免神秘暴露于现代社会，御三家邀请圣堂教会作为中立监督者介入。",
+      "keyFacts": [
+        "确立了「圣杯战争每隔约 60 年蓄满魔力举办一次」的常态周期。",
+        "确定了「小圣杯（移动接收器）」与「大圣杯（圆藏山地下仪式核心）」双层结构。"
+      ],
+      "characters": ["matou-zouken", "kotomine-kirei"]
+    },
+    {
+      "id": "war-3",
+      "era": "1930 年代（二战前夜）",
+      "title": "第三次圣杯战争：决定命运的宇宙大分叉",
+      "tag": "第3次 · 转折点",
+      "branch": "divergence",
+      "workSlug": "holy-grail-chronicle",
+      "sectionAnchor": "third-war-divergence",
+      "summary": "连败两次的爱因兹贝伦打破规则，召唤了常规七职阶之外的第八职阶从者，直接将 Fate 世界劈成截然不同的两条主要时间线——正史线召唤出 Avenger 污染圣杯，Apocrypha 线召唤出 Ruler 引发大圣杯失窃。",
+      "keyFacts": [
+        "【正史 FSN / Zero 线】爱因兹贝伦召唤 Avenger「安格拉·曼纽」。他生前只是被村人强加“世间一切罪恶”的普通青年，战斗力极弱，第四天即败亡并被吸入大圣杯；但他承载的人类诅咒反向污染了大圣杯，从此圣杯沦为只会以毁灭实现愿望的「黑圣杯」。",
+        "【Apocrypha 平行线】爱因兹贝伦改为召唤 Ruler「天草四郎时贞」。战斗混战中，尤格多米雷尼亚族长达尼克借纳粹德国势力直接强行搬走了圆藏山大圣杯并藏于罗马尼亚，冬木圣杯战争就此中止。",
+        "正史线中小圣杯在混战中被摧毁，但被污染的「大圣杯」安然留存地下，默默孕育着名为“此世全部之恶”的灾厄胚胎。"
+      ],
+      "characters": ["angra-mainyu", "amakusa-shirou", "matou-zouken"]
+    },
+    {
+      "id": "war-4",
+      "era": "1994 年 11 月",
+      "title": "第四次圣杯战争（《Fate/Zero》）：理想崩塌与冬木大火",
+      "tag": "第4次",
+      "branch": "main",
+      "workSlug": "fate-zero",
+      "sectionAnchor": "outline",
+      "summary": "爱因兹贝伦雇佣“魔术师杀手”卫宫切嗣入赘并交出圣剑剑鞘阿瓦隆召唤阿尔托莉雅；远坂时臣召唤吉尔伽美什却遭弟子言峰绮礼背刺。切嗣触及圣杯后惊觉其已被黑泥污染，绝望中用两划令咒强迫 Saber 斩毁小圣杯，却导致黑泥倾泻引发毁灭新都的「冬木大火」。",
+      "keyFacts": [
+        "吉尔伽美什沐浴黑泥未受污染，反借其力量获得真实肉体，潜伏人世十年。",
+        "言峰绮礼心脏被黑泥重构复活，彻底直面内心以他人痛苦为乐的扭曲本性。",
+        "卫宫切嗣在火海废墟中救出唯一幸存少年（卫宫士郎），并将阿瓦隆埋入其体内续命。",
+        "因第四次战争未将大圣杯内积蓄的庞大魔力彻底消耗，下一次开战周期从 60 年剧烈缩短为仅 10 年！"
+      ],
+      "characters": ["emiya-kiritsugu", "artoria-pendragon", "kotomine-kirei", "gilgamesh", "irisviel", "iskandar", "waver-velvet", "matou-kariya", "tohsaka-tokiomi"]
+    },
+    {
+      "id": "interlude-2003",
+      "era": "2003–2004 年初",
+      "title": "魔眼收集列车事件与时钟塔暗流（《埃尔梅罗二世事件簿》）",
+      "tag": "战间期",
+      "branch": "main",
+      "workSlug": "el-melloi-case-files",
+      "sectionAnchor": "outline",
+      "summary": "第四次战争幸存者韦伯·维尔维特承继肯尼斯的君主之位，成为君主·埃尔梅罗二世，带着酷似亚瑟王的守墓人少女格蕾在时钟塔处理魔术疑案。与此同时，远坂凛与间桐樱在冬木悄然长大，第五次圣杯战争的倒计时已经归零。",
+      "keyFacts": [
+        "系统揭露魔术协会时钟塔十二君主派系格局与「冠位指定」概念的前哨。",
+        "韦伯始终背负着“再见征服王一面”与“阻止冬木圣杯继续害人”的双重执念，为十年后的解体战争埋下伏笔。"
+      ],
+      "characters": ["waver-velvet", "gray", "kayneth", "iskandar", "tohsaka-rin"]
+    },
+    {
+      "id": "war-5",
+      "era": "2004 年 2 月",
+      "title": "第五次圣杯战争（《Fate/stay night》三线交响）",
+      "tag": "第5次 · 核心高潮",
+      "branch": "main",
+      "workSlug": "fsn-hf",
+      "sectionAnchor": "outline",
+      "summary": "仅隔十年便异常开启的最终圣杯战争。卫宫士郎因体内剑鞘意外召唤阿尔托莉雅，与远坂凛、间桐樱、伊莉雅及来自未来的英灵卫宫（红A）卷入宿命漩涡。从同一开端分岔出三条逐层深入的路线：Fate（守望理想）、UBW（审判理想）、HF（超越理想并揭开黑圣杯终极真相）。",
+      "keyFacts": [
+        "【Fate 线】揭晓 Saber 真名与不列颠悔恨，二人借阿瓦隆击溃吉尔伽美什并毁掉小圣杯；Saber 放弃修改历史安然归去，终在死后之乡「阿瓦隆」与历经无限旅途的士郎重逢。",
+        "【UBW 线】揭穿 Archer 即为成为抑止力清道夫后的未来卫宫士郎；士郎明知理想尽头是地狱仍选择坚持，以固有结界「无限剑制」击败轻敌的吉尔伽美什，彻底击碎其借黑泥清洗人类的企图。",
+        "【HF 线】间桐脏砚五百年执念爆发，间桐樱沦为黑圣杯容器并黑化 Saber；士郎为拯救樱放弃“正义伙伴”梦想，与凛、Rider 联手粉碎黑影与言峰绮礼，最终伊莉雅启动不完全第三法关闭大圣杯之门，苍崎橙子所制人偶承载士郎灵魂迎向春天。"
+      ],
+      "characters": ["emiya-shirou", "tohsaka-rin", "matou-sakura", "artoria-pendragon", "emiya-archer", "illyasviel", "kotomine-kirei", "gilgamesh", "medusa", "matou-zouken", "aozaki-touko"]
+    },
+    {
+      "id": "hollow-2004",
+      "era": "2004 年 10 月",
+      "title": "第五次战争的残响（《Fate/hollow ataraxia》）",
+      "tag": "后日谈",
+      "branch": "main",
+      "workSlug": "hollow-ataraxia",
+      "sectionAnchor": "outline",
+      "summary": "第五次圣杯战争结束半年后，借助巴泽特的求生执念与宝石翁第二魔法引发的平行世界融合，安格拉·曼纽以卫宫士郎的外壳编织出不断重复的四日梦境，让所有战死者拥有一场温暖的日常，最终走向彻底告别。",
+      "keyFacts": [
+        "以“无名凡人”视角补全了安格拉·曼纽的真实性格，使其不再只是符号化的邪恶黑泥。",
+        "解释了为何三条路线都不存在唯一正统结局——所有可能性在型月平行世界观中同等成立。"
+      ],
+      "characters": ["angra-mainyu", "emiya-shirou", "tohsaka-rin", "matou-sakura", "cu-chulainn", "zelretch"]
+    },
+    {
+      "id": "dismantling-war",
+      "era": "约 2014 年",
+      "title": "大圣杯解体战争：冬木两百年诅咒的真正终结",
+      "tag": "官方后史",
+      "branch": "main",
+      "workSlug": "holy-grail-chronicle",
+      "sectionAnchor": "dismantling-war",
+      "summary": "据《Fate/complete material》与《TYPE-MOON Ace》官方年表：在 Fate 线与 UBW 线约十年后，远坂凛与君主·埃尔梅罗二世联手重返冬木，与企图重启大圣杯的魔术协会保守派爆发激烈冲突，最终彻底解体冬木大圣杯系统。（注：在 HF 线中，大圣杯已于 2004 年由伊莉雅与士郎彻底关闭毁坏。）",
+      "keyFacts": [
+        "规模不亚于一场真正的圣杯战争，标志着自 1800 年起的冬木圣杯系统永久画上句号。",
+        "体现了韦伯与凛两代魔术师共同终结父辈执念的传承闭环。"
+      ],
+      "characters": ["tohsaka-rin", "waver-velvet"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "branch-fuyuki",
+      "title": "冬木本传正史轴",
+      "origin": "第三次召唤 Avenger 污染圣杯",
+      "works": ["fate-zero", "el-melloi-case-files", "fsn-fate", "fsn-ubw", "fsn-hf", "hollow-ataraxia"],
+      "trait": "黑圣杯污染、五次圣杯战争、大圣杯解体战争终结。"
+    },
+    {
+      "id": "branch-apocrypha",
+      "title": "罗马尼亚圣杯大战分支",
+      "origin": "第三次改为召唤 Ruler，大圣杯被达尼克劫走",
+      "works": ["fate-apocrypha"],
+      "trait": "圣杯未被黑泥污染；2000年代爆发红黑 7v7 十四骑大战，核心冲突转向“第三法强制救赎是否扼杀人类自由”。"
+    },
+    {
+      "id": "branch-fgo",
+      "title": "迦勒底人理修复分支（FGO）",
+      "origin": "2004 年举办唯一一次冬木战争，马里斯比利携所罗门夺冠",
+      "works": ["fate-grand-order"],
+      "trait": "圣杯未污染，奖金用于建成迦勒底；2016 年遭魔术王盖提亚发动“人理烧却”，格局跃升至冠位指定与七大特异点。"
+    },
+    {
+      "id": "branch-strange-fake",
+      "title": "雪原市伪圣杯与混合分支",
+      "origin": "美国魔术师在 2009 年窃取冬木系统搭建不完全复制品",
+      "works": ["fate-strange-fake"],
+      "trait": "真假两组从者交错，罕见地同时存在部分死徒二十七祖阶梯与英灵召唤的特殊折中世界线。"
+    },
+    {
+      "id": "branch-extra",
+      "title": "月面灵子虚构分支（EXTRA）",
+      "origin": "1970 年代“大源魔力枯竭事件”发生",
+      "works": ["fate-extra-last-encore"],
+      "trait": "地球魔术衰亡，2030 年后在月球外星遗物 Moon Cell 内举行 128 人淘汰制灵子圣杯战争。"
+    },
+    {
+      "id": "branch-prisma",
+      "title": "无四战平行分支（魔法少女伊莉雅）",
+      "origin": "切嗣与爱丽提前中止第四次圣杯战争并保全家人",
+      "works": ["prisma-illya"],
+      "trait": "伊莉雅过上普通小学生生活，却卷入“职阶卡回收”与平行世界美游的残酷绝境。"
+    },
+    {
+      "id": "branch-tsukihime",
+      "title": "死徒强势分支（月姬 / 空境）",
+      "origin": "人理奠基相对薄弱、星球盖亚侧死徒力量占据上风",
+      "works": ["tsukihime", "kara-no-kyoukai", "mahoutsukai-no-yoru"],
+      "trait": "存在正式的“死徒二十七祖”制度，但无法像 Fate 世界那样召唤英灵（英灵仅存在于理论）；《空之境界》与《魔法使之夜》则居于共享底层法则的邻近世界。"
+    }
+  ],
+  "cosmology": [
+    {
+      "id": "the-root",
+      "term": "根源之涡（阿卡夏记录）",
+      "alias": "「 」（空白）/ Akasha",
+      "summary": "型月全宇宙万事万物的起点与终点，记录所有时间线一切因果的终极坐标。全天下所有正统魔术师（包括冬木御三家、苍崎家、时钟塔贵族）毕生追求的终极目标就是“触及根源”，而两仪式本身就是与根源直连的肉体奇迹。",
+      "relatedWorks": ["holy-grail-chronicle", "kara-no-kyoukai", "typemoon-cosmology"],
+      "relatedChars": ["ryougi-shiki", "zelretch", "aozaki-touko"]
+    },
+    {
+      "id": "five-magics",
+      "term": "五大魔法（真魔法 vs 魔术）",
+      "alias": "Magic vs Magecraft",
+      "summary": "在型月设定中，“魔术”是用神秘捷径重现人类科技理论上能办到的事；而“魔法”是即便给人类无限时间和资源也绝不可能实现的奇迹，现代仅存五席：第一法（无之否定/以太块，久远寺有珠母系相关）、第二法（平行世界运营，泽尔里奇）、第三法（天之杯/灵魂物质化，爱因兹贝伦与圣杯战争初衷）、第四法（隐匿不明）、第五法（青/时间与因果借贷，苍崎青子）。",
+      "relatedWorks": ["mahoutsukai-no-yoru", "fsn-hf", "typemoon-cosmology"],
+      "relatedChars": ["zelretch", "aozaki-aoko", "illyasviel", "amakusa-shirou"]
+    },
+    {
+      "id": "counter-force",
+      "term": "抑止力双翼：阿赖耶识 & 盖亚",
+      "alias": "Counter Force（人理 vs 星球）",
+      "summary": "维护世界存续的无意识防卫机制分为两翼：阿赖耶识代表“人类集体想延续下去的求生欲”（英灵座与守护者红A即隶属此处）；盖亚代表“地球本身的生命意志”（真祖爱尔奎特与精灵隶属此处）。人类过度繁盛危害星球时，两翼甚至会产生根本立场冲突。",
+      "relatedWorks": ["fsn-ubw", "tsukihime", "fate-grand-order", "typemoon-cosmology"],
+      "relatedChars": ["emiya-archer", "arcueid-brunestud", "romani-archaman"]
+    },
+    {
+      "id": "pruning-phenomenon",
+      "term": "编纂事象与剪定事象（平行世界修剪）",
+      "alias": "Quantum Time-Lock",
+      "summary": "为防止无限分叉的平行世界耗尽宇宙能量，世界每隔约一百年会锁死关键历史节点，并无情“剪除”陷入停滞或灭亡死胡同的平行世界（剪定事象），只保留仍有未来可能性的分支（编纂事象）。这是理解 FGO 第二部异闻带、EXTRA 与阿瓦隆机制的关键钥匙。",
+      "relatedWorks": ["fate-grand-order", "fate-extra-last-encore", "typemoon-cosmology"],
+      "relatedChars": ["zelretch", "fujimaru-ritsuka", "artoria-pendragon"]
+    },
+    {
+      "id": "throne-of-heroes",
+      "term": "英灵座与从者降灵容器",
+      "alias": "Throne of Heroes / Servant",
+      "summary": "英灵座位于超越时间轴的外部空间，因此未来人物（如英灵卫宫）也能被召唤到过去。圣杯战争召唤出的并非英灵本体，而是塞进七大“职阶容器”的劣化分身（从者）；通常情况下从者消散后不会把完整情感记忆直接覆写给本体，唯一例外是尚未真正死去、仍在临终剑丘等待的阿尔托莉雅。",
+      "relatedWorks": ["fsn-fate", "fsn-ubw", "fate-zero", "canon-factcheck-errata"],
+      "relatedChars": ["artoria-pendragon", "emiya-archer", "gilgamesh"]
+    },
+    {
+      "id": "fate-vs-tsukihime-split",
+      "term": "Fate 线与月姬线的底层互斥律",
+      "alias": "人理奠基 vs 死徒二十七祖",
+      "summary": "官方明确规定：在人理奠基稳固的「Fate 世界」中，人类可以召唤英灵，但不存在名为“死徒二十七祖”的吸血鬼统治制度（部分个体仍存在但未成体系）；而在「月姬世界」中，死徒二十七祖势力鼎盛，反过来压制了英灵召唤机制使其无法成立。",
+      "relatedWorks": ["tsukihime", "fate-strange-fake", "typemoon-cosmology"],
+      "relatedChars": ["arcueid-brunestud", "tohno-shiki", "zelretch"]
+    }
+  ]
+}

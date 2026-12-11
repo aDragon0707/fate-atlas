@@ -1,0 +1,252 @@
+{
+  "fate-zero-1": {
+    "key": "fate-zero-1",
+    "work": "fate-zero",
+    "label": "Fate/Zero 第1季",
+    "bgm_subject_id": 10639,
+    "bgm_name": "Fate/Zero",
+    "bgm_name_cn": "Fate/Zero",
+    "local_path": "assets/posters/fate-zero-1.jpg",
+    "bytes": 45342
+  },
+  "fate-zero-2": {
+    "key": "fate-zero-2",
+    "work": "fate-zero",
+    "label": "Fate/Zero 第2季",
+    "bgm_subject_id": 67181,
+    "bgm_name": "Fate/Zero アニメビジュアルガイド II",
+    "bgm_name_cn": "",
+    "local_path": "assets/posters/fate-zero-2.jpg",
+    "bytes": 124102
+  },
+  "fsn-fate-1": {
+    "key": "fsn-fate-1",
+    "work": "fsn-fate",
+    "label": "Fate/stay night (2006)",
+    "bgm_subject_id": 290,
+    "bgm_name": "Fate/stay night",
+    "bgm_name_cn": "Fate/stay night",
+    "local_path": "assets/posters/fsn-fate-1.jpg",
+    "bytes": 72024
+  },
+  "fsn-ubw-1": {
+    "key": "fsn-ubw-1",
+    "work": "fsn-ubw",
+    "label": "UBW 第1季",
+    "bgm_subject_id": 95225,
+    "bgm_name": "Fate/stay night [Unlimited Blade Works]",
+    "bgm_name_cn": "Fate/stay night [Unlimited Blade Works]",
+    "local_path": "assets/posters/fsn-ubw-1.jpg",
+    "bytes": 46448
+  },
+  "fsn-ubw-2": {
+    "key": "fsn-ubw-2",
+    "work": "fsn-ubw",
+    "label": "UBW 第2季",
+    "bgm_subject_id": 109386,
+    "bgm_name": "Fate/stay night [Unlimited Blade Works] 2ndシーズン",
+    "bgm_name_cn": "Fate/stay night [Unlimited Blade Works] 第二季",
+    "local_path": "assets/posters/fsn-ubw-2.jpg",
+    "bytes": 54523
+  },
+  "fsn-hf-1": {
+    "key": "fsn-hf-1",
+    "work": "fsn-hf",
+    "label": "HF I 恶兆之花",
+    "bgm_subject_id": 109375,
+    "bgm_name": "劇場版 Fate/stay night [Heaven's Feel] I.presage flower",
+    "bgm_name_cn": "剧场版 Fate/stay night [Heaven's Feel] I.presage flower",
+    "local_path": "assets/posters/fsn-hf-1.jpg",
+    "bytes": 315645
+  },
+  "fsn-hf-2": {
+    "key": "fsn-hf-2",
+    "work": "fsn-hf",
+    "label": "HF II 迷失之蝶",
+    "bgm_subject_id": 175599,
+    "bgm_name": "劇場版 Fate/stay night [Heaven's Feel] II.lost butterfly",
+    "bgm_name_cn": "剧场版 Fate/stay night [Heaven's Feel] II.lost butterfly",
+    "local_path": "assets/posters/fsn-hf-2.jpg",
+    "bytes": 219340
+  },
+  "fsn-hf-3": {
+    "key": "fsn-hf-3",
+    "work": "fsn-hf",
+    "label": "HF III 春之歌",
+    "bgm_subject_id": 175600,
+    "bgm_name": "劇場版 Fate/stay night [Heaven's Feel] III.spring song",
+    "bgm_name_cn": "剧场版 Fate/stay night [Heaven's Feel] III.spring song",
+    "local_path": "assets/posters/fsn-hf-3.jpg",
+    "bytes": 439529
+  },
+  "hollow-ataraxia-1": {
+    "key": "hollow-ataraxia-1",
+    "work": "hollow-ataraxia",
+    "label": "Fate/hollow ataraxia",
+    "bgm_subject_id": 911,
+    "bgm_name": "Fate/hollow ataraxia",
+    "bgm_name_cn": "",
+    "local_path": "assets/posters/hollow-ataraxia-1.jpg",
+    "bytes": 57300
+  },
+  "el-melloi-1": {
+    "key": "el-melloi-1",
+    "work": "el-melloi-case-files",
+    "label": "魔眼收集列车 Grace note",
+    "bgm_subject_id": 267732,
+    "bgm_name": "ロード・エルメロイⅡ世の事件簿 -魔眼蒐集列車 Grace note-",
+    "bgm_name_cn": "君主·埃尔梅罗二世事件簿 魔眼收集列车 Grace note",
+    "local_path": "assets/posters/el-melloi-1.jpg",
+    "bytes": 94947
+  },
+  "apocrypha-1": {
+    "key": "apocrypha-1",
+    "work": "fate-apocrypha",
+    "label": "Fate/Apocrypha",
+    "bgm_subject_id": 204855,
+    "bgm_name": "Fate/Apocrypha",
+    "bgm_name_cn": "Fate/Apocrypha",
+    "local_path": "assets/posters/apocrypha-1.jpg",
+    "bytes": 135395
+  },
+  "fgo-first-order": {
+    "key": "fgo-first-order",
+    "work": "fate-grand-order",
+    "label": "序章 First Order",
+    "bgm_subject_id": 196773,
+    "bgm_name": "Fate/Grand Order -First Order-",
+    "bgm_name_cn": "Fate/Grand Order -First Order-",
+    "local_path": "assets/posters/fgo-first-order.jpg",
+    "bytes": 110099
+  },
+  "fgo-camelot": {
+    "key": "fgo-camelot",
+    "work": "fate-grand-order",
+    "label": "第六章 卡美洛",
+    "bgm_subject_id": 255525,
+    "bgm_name": "劇場版 Fate/Grand Order -神聖円卓領域キャメロット- 前編 Wandering; Agateram",
+    "bgm_name_cn": "剧场版 Fate/Grand Order 神圣圆桌领域卡美洛 前篇 漂泊的银之臂",
+    "local_path": "assets/posters/fgo-camelot.jpg",
+    "bytes": 302685
+  },
+  "fgo-babylonia": {
+    "key": "fgo-babylonia",
+    "work": "fate-grand-order",
+    "label": "第七章 巴比伦尼亚",
+    "bgm_subject_id": 255526,
+    "bgm_name": "Fate/Grand Order -絶対魔獣戦線バビロニア-",
+    "bgm_name_cn": "Fate/Grand Order -绝对魔兽战线巴比伦尼亚-",
+    "local_path": "assets/posters/fgo-babylonia.jpg",
+    "bytes": 327327
+  },
+  "fgo-solomon": {
+    "key": "fgo-solomon",
+    "work": "fate-grand-order",
+    "label": "终局特异点 所罗门",
+    "bgm_subject_id": 302572,
+    "bgm_name": "Fate/Grand Order -終局特異点 冠位時間神殿ソロモン-",
+    "bgm_name_cn": "Fate/Grand Order -终局特异点 冠位时间神殿所罗门-",
+    "local_path": "assets/posters/fgo-solomon.jpg",
+    "bytes": 1557984
+  },
+  "extra-le-1": {
+    "key": "extra-le-1",
+    "work": "fate-extra-last-encore",
+    "label": "EXTRA Last Encore",
+    "bgm_subject_id": 175601,
+    "bgm_name": "Fate/EXTRA Last Encore",
+    "bgm_name_cn": "Fate/EXTRA Last Encore",
+    "local_path": "assets/posters/extra-le-1.jpg",
+    "bytes": 122814
+  },
+  "strange-fake-1": {
+    "key": "strange-fake-1",
+    "work": "fate-strange-fake",
+    "label": "Whispers of Dawn / TV",
+    "bgm_subject_id": 443831,
+    "bgm_name": "Fate/strange Fake",
+    "bgm_name_cn": "Fate/strange Fake",
+    "local_path": "assets/posters/strange-fake-1.jpg",
+    "bytes": 156882
+  },
+  "prisma-illya-1": {
+    "key": "prisma-illya-1",
+    "work": "prisma-illya",
+    "label": "魔法少女☆伊莉雅",
+    "bgm_subject_id": 43951,
+    "bgm_name": "Fate/kaleid liner プリズマ☆イリヤ",
+    "bgm_name_cn": "Fate/kaleid liner 魔法少女☆伊莉雅",
+    "local_path": "assets/posters/prisma-illya-1.jpg",
+    "bytes": 72029
+  },
+  "prisma-illya-snow": {
+    "key": "prisma-illya-snow",
+    "work": "prisma-illya",
+    "label": "剧场版 雪下的誓言",
+    "bgm_subject_id": 193373,
+    "bgm_name": "劇場版 Fate/kaleid liner プリズマ☆イリヤ 雪下の誓い",
+    "bgm_name_cn": "剧场版 Fate/kaleid liner 魔法少女☆伊莉雅 雪下的誓言",
+    "local_path": "assets/posters/prisma-illya-snow.jpg",
+    "bytes": 109631
+  },
+  "emiya-gohan-1": {
+    "key": "emiya-gohan-1",
+    "work": "emiya-gohan-carnival",
+    "label": "卫宫家今天的饭",
+    "bgm_subject_id": 234349,
+    "bgm_name": "衛宮さんちの今日のごはん",
+    "bgm_name_cn": "卫宫家今天的饭",
+    "local_path": "assets/posters/emiya-gohan-1.jpg",
+    "bytes": 66846
+  },
+  "carnival-1": {
+    "key": "carnival-1",
+    "work": "emiya-gohan-carnival",
+    "label": "幻想嘉年华",
+    "bgm_subject_id": 18882,
+    "bgm_name": "カーニバル・ファンタズム",
+    "bgm_name_cn": "幻想嘉年华",
+    "local_path": "assets/posters/carnival-1.jpg",
+    "bytes": 487211
+  },
+  "knk-1": {
+    "key": "knk-1",
+    "work": "kara-no-kyoukai",
+    "label": "空之境界 俯瞰风景",
+    "bgm_subject_id": 233,
+    "bgm_name": "劇場版 空の境界 第一章 俯瞰風景",
+    "bgm_name_cn": "剧场版 空之境界 第一章 俯瞰风景",
+    "local_path": "assets/posters/knk-1.jpg",
+    "bytes": 151260
+  },
+  "knk-5": {
+    "key": "knk-5",
+    "work": "kara-no-kyoukai",
+    "label": "空之境界 矛盾螺旋",
+    "bgm_subject_id": 1333,
+    "bgm_name": "劇場版 空の境界 第五章 矛盾螺旋",
+    "bgm_name_cn": "剧场版 空之境界 第五章 矛盾螺旋",
+    "local_path": "assets/posters/knk-5.jpg",
+    "bytes": 57781
+  },
+  "tsukihime-1": {
+    "key": "tsukihime-1",
+    "work": "tsukihime",
+    "label": "月姬 -A piece of blue glass moon-",
+    "bgm_subject_id": 385984,
+    "bgm_name": "月姫 -The other side of red garden-",
+    "bgm_name_cn": "月姬 -The other side of red garden-",
+    "local_path": "assets/posters/tsukihime-1.jpg",
+    "bytes": 74516
+  },
+  "mahoyo-1": {
+    "key": "mahoyo-1",
+    "work": "mahoutsukai-no-yoru",
+    "label": "魔法使之夜",
+    "bgm_subject_id": 5418,
+    "bgm_name": "魔法使いの夜",
+    "bgm_name_cn": "魔法使之夜",
+    "local_path": "assets/posters/mahoyo-1.jpg",
+    "bytes": 72790
+  }
+}

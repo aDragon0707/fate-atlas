@@ -1,0 +1,295 @@
+{
+  "workVisuals": {
+    "holy-grail-chronicle": {
+      "diagramType": "grail-chronicle-map",
+      "posterKeys": ["fate-zero-1", "fsn-hf-3", "apocrypha-1", "fgo-first-order"],
+      "oneLiner": "一张图看懂：御三家如何设局建杯、第三次战争如何劈开平行宇宙、黑泥如何让五战提前五十年。",
+      "matchups": [
+        {"tag": "1800 建杯三家族", "left": ["matou-zouken"], "right": ["irisviel", "tohsaka-tokiomi"], "link": "✦", "outcome": "第三法「天之杯」初衷", "note": "玛奇里设计令咒、爱因兹贝伦献出羽斯缇萨炉心、远坂提供冬木灵脉，第二魔法使泽尔里奇亲任见证。"},
+        {"tag": "第三次分叉 A（正史）", "left": ["angra-mainyu"], "right": ["matou-zouken"], "link": "⚡", "outcome": "大圣杯永久黑化污染", "note": "爱因兹贝伦违规召出最弱凡人安格拉·曼纽，败亡吸入大圣杯后将“此世全部之恶”写进许愿程序。"},
+        {"tag": "第三次分叉 B（外传）", "left": ["amakusa-shirou"], "right": ["jeanne-darc"], "link": "⇄", "outcome": "大圣杯被劫往罗马尼亚", "note": "改召 Ruler 天草四郎，大圣杯未被污染却被达尼克劫走，六十年后引爆 7v7 圣杯大战。"},
+        {"tag": "2014 终极善后", "left": ["tohsaka-rin"], "right": ["waver-velvet"], "link": "✦", "outcome": "大圣杯解体战争胜利", "note": "Fate/UBW 线十年后，远坂凛与君主·埃尔梅罗二世击败时钟塔保守派，永久拆解冬木大圣杯。"}
+      ],
+      "storyboard": [
+        {"step": "01 建杯设局", "tone": "normal", "title": "1800 · 伪装成许愿机的根源通道", "actors": ["matou-zouken", "zelretch", "irisviel"], "punchline": "“万能许愿机”只是诱饵！御三家真正企图是借七骑英灵同时回归英灵座的洪流撕开「根源之涡」，重现第三魔法。", "leadsTo": "↳ 第一次因缺少令咒与规则内讧失败"},
+        {"step": "02 确立规则", "tone": "normal", "title": "1810–1870 · 令咒诞生与教会介入", "actors": ["matou-zouken", "kotomine-kirei"], "punchline": "玛奇里补全三划令咒与七职阶容器；第二次战争全员玉碎后引入圣堂教会监督，定下 60 年一届周期。", "leadsTo": "↳ 连败两次的爱因兹贝伦决定违规作弊"},
+        {"step": "03 命运分叉", "tone": "turning", "title": "1930s 第三次战争 · 宇宙大分裂⚡", "actors": ["angra-mainyu", "amakusa-shirou"], "punchline": "正史线召出 Avenger 安格拉·曼纽污染圣杯变成黑泥；平行线改召 Ruler 天草四郎，大圣杯被夺走开启 Apocrypha。", "leadsTo": "↳ 无人察觉黑圣杯已悄然成型"},
+        {"step": "04 灾厄爆发", "tone": "climax", "title": "1994 四战大火 → 周期骤缩至 10 年", "actors": ["emiya-kiritsugu", "artoria-pendragon", "gilgamesh"], "punchline": "切嗣强令 Saber 斩毁小圣杯引发冬木大火，但大圣杯魔力未耗尽，直接逼出 10 年后的第五次最终战争！", "leadsTo": "↳ 2004 三线并行收束两百年恩怨"},
+        {"step": "05 彻底终结", "tone": "aftermath", "title": "2004 HF毁杯 / 2014 大圣杯解体", "actors": ["illyasviel", "tohsaka-rin", "waver-velvet"], "punchline": "HF 线当场关闭毁坏大圣杯；Fate/UBW 线则由凛与埃尔梅罗二世于十年后发动解体战争彻底终结诅咒。", "leadsTo": "✦ 冬木两百年圣杯史正式落幕"}
+      ]
+    },
+    "fate-zero": {
+      "diagramType": null,
+      "posterKeys": ["fate-zero-1", "fate-zero-2"],
+      "oneLiner": "七组各怀鬼胎的成年人厮杀：理想主义杀手、觉醒愉悦的神父、三位帝王与一场烧毁整座城市的悲剧。",
+      "matchups": [
+        {"tag": "Saber 组 · 冰火相斥", "left": ["emiya-kiritsugu", "irisviel"], "right": ["artoria-pendragon"], "link": "⚡", "outcome": "令咒毁杯 · 信念决裂", "note": "切嗣暗杀流与骑士王正道水火不容，全程仅对话三次；妻子爱丽丝菲尔是唯一润滑剂兼活体小圣杯。"},
+        {"tag": "Archer 组 · 弑师易主", "left": ["tohsaka-tokiomi", "kotomine-kirei"], "right": ["gilgamesh"], "link": "⚔", "outcome": "双双沐浴黑泥存活十年", "note": "英雄王厌倦恭敬无趣的时臣，步步诱出绮礼内心愉悦本性，促成绮礼阿佐特剑背刺恩师。"},
+        {"tag": "Rider 组 · 唯一烈日", "left": ["waver-velvet"], "right": ["iskandar"], "link": "✦", "outcome": "韦伯幸存 · 蜕变二世", "note": "盗走圣遗物的三流少年遇见豪迈征服王，冬木大桥死战后韦伯扛起臣子誓言走完余生。"},
+        {"tag": "Lancer 组 · 荣誉粉碎", "left": ["kayneth"], "right": ["diarmuid"], "link": "⚡", "outcome": "被逼自尽 · 惨遭狙杀", "note": "高贵魔术贵族撞上切嗣的炸楼与起源弹，最终签下契约漏洞被逼下令忠犬枪兵血泪自尽。"},
+        {"tag": "Berserker 组 · 双重疯魔", "left": ["matou-kariya"], "right": ["lancelot"], "link": "⚡", "outcome": "雁夜惨死 · 骑士王崩溃", "note": "为救小樱以命换虫的雁夜与渴望吾王裁决的挚友兰斯洛特，双双被执念与绮礼恶意绞杀。"},
+        {"tag": "Caster 组 · 纯粹疯狂", "left": ["uryuu-ryuunosuke"], "right": ["gilles-de-rais"], "link": "⚔", "outcome": "未远川海魔讨伐战陨落", "note": "连环杀手与把 Saber 错认成贞德的堕落元帅一拍即合，迫使众阵营停战联手净化。"}
+      ],
+      "storyboard": [
+        {"step": "01 开战布阵", "tone": "normal", "title": "港口初战 & 炸毁酒店宣战", "actors": ["emiya-kiritsugu", "artoria-pendragon", "diarmuid", "kayneth"], "punchline": "英灵在港口讲骑士道，切嗣直接用 C4 夷平肯尼斯整栋酒店并用起源弹废其魔术回路——宣告这是现代冷血暗杀战。", "leadsTo": "↳ 三王夜聚古堡展开哲学交锋"},
+        {"step": "02 思想高潮", "tone": "turning", "title": "王者之宴：骑士王的初次动摇", "actors": ["artoria-pendragon", "iskandar", "gilgamesh"], "punchline": "征服王怒斥亚瑟王“只懂自我牺牲却从未为人而活”，英雄王冷眼讥讽，孤王的信念出现第一道裂纹。", "leadsTo": "↳ 疯癫元帅引爆未远川海魔危机"},
+        {"step": "03 彻底决裂", "tone": "turning", "title": "枪兵血泪自尽 & 绮礼背刺时臣", "actors": ["diarmuid", "emiya-kiritsugu", "kotomine-kirei", "tohsaka-tokiomi"], "punchline": "切嗣以人质逼死迪卢木多彻底寒透 Saber 心；另一边绮礼在英雄王启发下弑师夺主，雁夜也在恶意摆布下发疯惨死。", "leadsTo": "↳ 最后之夜三场巅峰终战同时爆发"},
+        {"step": "04 终局三战", "tone": "climax", "title": "大桥冲锋 · 挚友现容 · 枪拳肉搏", "actors": ["iskandar", "gilgamesh", "lancelot", "emiya-kiritsugu", "kotomine-kirei"], "punchline": "征服王明知不敌仍冲向乖离剑；黑骑士头盔碎裂露出兰斯洛特令 Saber 崩塌；切嗣击穿绮礼心脏率先触及圣杯。", "leadsTo": "↳ 黑圣杯给出最残酷的电车难题答案"},
+        {"step": "05 火海与火种", "tone": "aftermath", "title": "斩毁小圣杯 → 冬木大火 → 救下士郎", "actors": ["emiya-kiritsugu", "artoria-pendragon", "emiya-shirou"], "punchline": "黑圣杯推演的“和平”竟是杀光全人类！切嗣强令 Saber 斩毁小圣杯引发冬木大火，却在焦土中挖出孤儿士郎埋入阿瓦隆。", "leadsTo": "✦ 十年后第五次圣杯战争埋下全部伏笔"}
+      ]
+    },
+    "fsn-fate": {
+      "diagramType": "fsn-routes-map",
+      "posterKeys": ["fsn-fate-1"],
+      "oneLiner": "《Fate/stay night》第一路线：围绕剑鞘阿瓦隆，两个习惯自我否定的残缺灵魂互相拥抱，终在理想乡重逢。",
+      "matchups": [
+        {"tag": "剑与鞘核心组", "left": ["emiya-shirou"], "right": ["artoria-pendragon"], "link": "✦", "outcome": "阿瓦隆理想乡永恒重逢", "note": "体内剑鞘召唤出骑士王；士郎用不顾生死的守护融化她否定过去人生的悔恨。"},
+        {"tag": "终局宿命对决", "left": ["artoria-pendragon"], "right": ["gilgamesh"], "link": "⚔", "outcome": "理想乡完防乖离剑反杀", "note": "归还真正剑鞘阿瓦隆的阿尔托莉雅正面完防英雄王全力 Ea 并斩杀暴君。"},
+        {"tag": "雪原守护与断后", "left": ["emiya-archer"], "right": ["heracles", "illyasviel"], "link": "⚔", "outcome": "红A独杀B叔六命慷慨退场", "note": "英灵卫宫在本线未与士郎反目，临终将投影诀窍托付给年轻的自己。"},
+        {"tag": "十年旧债清算", "left": ["emiya-shirou", "tohsaka-rin"], "right": ["kotomine-kirei"], "link": "⚡", "outcome": "阿佐特剑反杀黑泥神父", "note": "凛交付当年时臣留下的阿佐特剑，由士郎亲手刺穿隐藏十年的幕后黑手。"}
+      ],
+      "storyboard": [
+        {"step": "01 月夜召唤", "tone": "normal", "title": "“试问，你就是我的 Master 吗？”", "actors": ["emiya-shirou", "artoria-pendragon", "tohsaka-rin", "cu-chulainn"], "punchline": "士郎目击枪弓大战遭灭口被凛救活，回家后凭体内沉睡十年的剑鞘「阿瓦隆」意外召唤出最强 Saber。", "leadsTo": "↳ 共同迎战狂战士与各路强敌"},
+        {"step": "02 真名与裂痕", "tone": "normal", "title": "石中剑七杀 & 亚瑟王的残酷愿望", "actors": ["emiya-shirou", "artoria-pendragon", "emiya-archer", "heracles"], "punchline": "红A断后牺牲并指点投影诀窍，士郎投影石中剑与 Saber 击溃赫拉克勒斯；却惊觉 Saber 竟想用圣杯抹去自己成为王的过去。", "leadsTo": "↳ 十年前幸存的黄金暴君降临街头"},
+        {"step": "03 灵魂告白", "tone": "turning", "title": "桥头争执：绝不允许你否定自己", "actors": ["emiya-shirou", "artoria-pendragon", "gilgamesh"], "punchline": "面对吉尔伽美什压倒性逼婚与 Saber 自暴自弃，士郎呐喊“你拼命守护过不列颠的日子无比耀眼”，彻底治愈了骑士王。", "leadsTo": "↳ 决战柳洞寺与教会地下"},
+        {"step": "04 剑鞘归还", "tone": "climax", "title": "阿瓦隆展开！完防乖离剑斩杀英雄王", "actors": ["artoria-pendragon", "gilgamesh", "emiya-shirou", "kotomine-kirei"], "punchline": "士郎识破体内剑鞘并归还 Saber；阿瓦隆隔绝一切攻击挡下乖离剑，骑士王斩杀英雄王，士郎用阿佐特剑击溃绮礼。", "leadsTo": "↳ 放下执念亲手斩毁污染圣杯"},
+        {"step": "05 永恒重逢", "tone": "aftermath", "title": "剑栏山坡安眠 → 《Last Episode》阿瓦隆相见", "actors": ["artoria-pendragon", "emiya-shirou"], "punchline": "亚瑟王微笑长眠不再悔恨；士郎耗尽一生追寻奇迹，灵魂终在理想乡阿瓦隆的清风里与久候的她重逢。", "leadsTo": "✦ 奠定“理想之美”，等待 UBW 线的残酷反题"}
+      ]
+    },
+    "fsn-ubw": {
+      "diagramType": "fsn-routes-map",
+      "posterKeys": ["fsn-ubw-1", "fsn-ubw-2"],
+      "oneLiner": "《Fate/stay night》第二路线：当未来的自己跨越时空来亲手抹杀梦想，少年以无限剑制给出了最炽热的答案。",
+      "matchups": [
+        {"tag": "灵魂镜像死斗", "left": ["emiya-shirou"], "right": ["emiya-archer"], "link": "⚡", "outcome": "红A找回初心 · 托付未来", "note": "来自未来的自己试图杀死少年制造悖论，却在剑丘死斗中被少年无悔的信念彻底打醒。"},
+        {"tag": "双人救赎锚点", "left": ["emiya-shirou"], "right": ["tohsaka-rin"], "link": "✦", "outcome": "同赴伦敦时钟塔", "note": "远坂凛成为拉住士郎不致坠入红A绝境的唯一风筝线，二人携手走向截然不同的明天。"},
+        {"tag": "赝品逆袭正品", "left": ["emiya-shirou"], "right": ["gilgamesh"], "link": "⚔", "outcome": "无限剑制天克王财断臂", "note": "结界内省去取出步骤的极速投影抢先压制轻敌的英雄王，最后由红A一箭精准补刀。"},
+        {"tag": "侠客反杀恶徒", "left": ["cu-chulainn"], "right": ["kotomine-kirei"], "link": "⚔", "outcome": "被逼自尽后战斗续行穿心", "note": "库·丘林违抗杀凛命令遭令咒逼迫自尽，凭惊人意志反杀绮礼救下凛潇洒退场。"},
+        {"tag": "柳洞寺悲剧夫妻", "left": ["medea"], "right": ["sasaki-kojirou"], "link": "✦", "outcome": "剑雨陨落 · 月夜燕返", "note": "美狄亚夺杯只为与凡人丈夫多活片刻；山门无名剑客小次郎与 Saber 奉献纯净剑术终战。"}
+      ],
+      "storyboard": [
+        {"step": "01 微小分岔", "tone": "normal", "title": "一划令咒拦住 Saber → 红A全程满血入局", "actors": ["emiya-shirou", "tohsaka-rin", "emiya-archer", "artoria-pendragon"], "punchline": "开战第一夜士郎阻止 Saber 砍伤红A，令红A得以全程紧盯士郎，反复冷嘲热讽士郎“借来的虚伪理想”。", "leadsTo": "↳ 美狄亚设局夺杯，红A突然叛变"},
+        {"step": "02 剧变重创", "tone": "turning", "title": "美狄亚夺走 Saber · 英雄王雪堡挖心惨剧", "actors": ["medea", "emiya-archer", "gilgamesh", "illyasviel", "heracles"], "punchline": "美狄亚用破戒夺走 Saber，红A主动倒戈；更惨烈的是吉尔伽美什血洗古堡击杀 B 叔、亲手挖出伊莉雅心脏制杯。", "leadsTo": "↳ 教会反水清场，红A亮出真正杀机"},
+        {"step": "03 惊天揭秘", "tone": "turning", "title": "真名摊牌：Archer 就是未来的卫宫士郎！", "actors": ["emiya-archer", "emiya-shirou", "tohsaka-rin"], "punchline": "红A反杀美狄亚后绑架凛逼士郎赴约，展开荒凉齿轮剑丘，控诉正义伙伴的尽头唯有被绞死与永恒屠杀。", "leadsTo": "↳ 少年与未来自己的理想审判战"},
+        {"step": "04 理想确证", "tone": "climax", "title": "“那并不是什么错误！” → 无限剑制单挑英雄王", "actors": ["emiya-shirou", "emiya-archer", "gilgamesh", "cu-chulainn"], "punchline": "士郎明知未来是地狱仍坚信梦想之美，击碎红A执念；随后借凛魔力展开夕阳无限剑制，天克轻敌的英雄王斩断其右臂！", "leadsTo": "↳ 红A暗中射出绝杀一箭微笑告别"},
+        {"step": "05 全新未来", "tone": "aftermath", "title": "红A微笑消散 → 士郎与凛远赴伦敦时钟塔", "actors": ["emiya-shirou", "tohsaka-rin", "waver-velvet"], "punchline": "红A嘱托凛照看好士郎后释然离去；大狗反杀绮礼，Saber 斩毁圣杯；两年后士郎在凛陪伴下步入时钟塔。", "leadsTo": "✦ 十年后凛与二世发起大圣杯解体战争"}
+      ]
+    },
+    "fsn-hf": {
+      "diagramType": "fsn-routes-map",
+      "posterKeys": ["fsn-hf-1", "fsn-hf-2", "fsn-hf-3"],
+      "oneLiner": "《Fate/stay night》终极真相线：为拯救饱受十一年虫仓折磨的樱，士郎亲手背叛“正义伙伴”，撕开御三家两百年黑暗。",
+      "matchups": [
+        {"tag": "雨夜弃刀誓言", "left": ["emiya-shirou"], "right": ["matou-sakura"], "link": "✦", "outcome": "背叛全世界 · 迎来春天", "note": "士郎彻底放弃拯救所有人的抽象理想，甘愿背负全部罪孽成为只属于樱的骑士。"},
+        {"tag": "十年姐妹心结", "left": ["tohsaka-rin"], "right": ["matou-sakura"], "link": "⚡", "outcome": "宝石剑前相拥而泣", "note": "凛手握抽干平行世界魔力的宝石剑，却在致命一击前冲入黑泥紧紧抱住崩溃的妹妹。"},
+        {"tag": "大空洞铁血决战", "left": ["medusa", "emiya-shirou"], "right": ["artoria-pendragon"], "link": "⚔", "outcome": "极速天马击破黑呆防线", "note": "誓死护樱的 R 姐与士郎联手正面击溃被黑影吞噬反转的暴君 Saber Alter。"},
+        {"tag": "最温柔的自我传承", "left": ["emiya-archer"], "right": ["emiya-shirou"], "link": "✦", "outcome": "献出麒麟臂 · 射杀百头", "note": "见士郎走出截然不同的道路，红A主动舍身献出左臂，助士郎投影九命原典击败黑B叔。"},
+        {"tag": "空洞同类的终极肉搏", "left": ["emiya-shirou"], "right": ["kotomine-kirei"], "link": "⚔", "outcome": "拳拳见血 · 彼此承认", "note": "绮礼为了验证天生恶人诞生的意义，与肉体剑化崩溃的士郎在大圣杯前展开宿命拳战。"},
+        {"tag": "五百年执念与天之衣", "left": ["illyasviel"], "right": ["matou-zouken", "aozaki-touko"], "link": "✦", "outcome": "关闭大圣杯 · 人偶重生", "note": "伊莉雅发动不完全第三法保住士郎灵魂，令脏砚临终记起初心；橙子人偶令士郎重回人间。"}
+      ],
+      "storyboard": [
+        {"step": "01 规则崩毁", "tone": "normal", "title": "老虫子入局 · 咒腕破腹 · 黑影吞噬 Saber", "actors": ["matou-zouken", "hassan-cursed-arm", "artoria-pendragon", "cu-chulainn"], "punchline": "士郎门前撞见脏砚引发剧变：真 Assassin 降临、大狗与 C 妈骤逝、黑影直接吞噬阿尔托莉雅化作黑呆，全盘规则崩塌！", "leadsTo": "↳ 森林惨败，红A献臂，樱的十一年地狱曝光"},
+        {"step": "02 伦理地震", "tone": "turning", "title": "雨夜弃刀：我只做樱一个人的正义伙伴", "actors": ["emiya-shirou", "matou-sakura", "emiya-archer", "tohsaka-rin"], "punchline": "红A舍身把左臂移植给濒死士郎；得知樱是黑圣杯容器后，凛冷酷下达处决令，士郎却在雨夜含泪弃刀背叛毕生理想。", "leadsTo": "↳ 慎二羞辱压垮最后理智，黑樱降世"},
+        {"step": "03 黑樱觉醒", "tone": "turning", "title": "吞噬英雄王 · 捏碎脏砚 · 走向大空洞", "actors": ["matou-sakura", "matou-shinji", "gilgamesh", "matou-zouken"], "punchline": "绝望的樱失手杀掉慎二、瞬间吞噬轻敌的吉尔伽美什并捏碎脏砚本体，彻底化身黑圣杯前往圆藏山准备生下此世全部之恶。", "leadsTo": "↳ 士郎、凛、R姐、伊莉雅总攻大空洞"},
+        {"step": "04 四重神回", "tone": "climax", "title": "射杀百头 · R姐战黑呆 · 姐妹相拥 · 绮礼肉搏", "actors": ["emiya-shirou", "heracles", "medusa", "artoria-pendragon", "tohsaka-rin", "kotomine-kirei"], "punchline": "士郎以毁脑代价投影射杀百头与宝石剑；与 R 姐击破黑呆；凛在黑泥中拥抱救回樱；士郎拳击溃绮礼抵达祭坛。", "leadsTo": "↳ 姐姐伊莉雅身披天之衣拦截弟弟"},
+        {"step": "05 春天归来", "tone": "aftermath", "title": "不完全第三法关闭大圣杯 → 橙子人偶迎春", "actors": ["illyasviel", "aozaki-touko", "emiya-shirou", "matou-sakura"], "punchline": "伊莉雅以生命发动第三法关闭大圣杯并保全士郎灵魂；凛与樱重金购得《空之境界》苍崎橙子顶级人偶，一家人在樱花下重聚。", "leadsTo": "✦ 冬木大圣杯当场彻底终结"}
+      ]
+    },
+    "hollow-ataraxia": {
+      "diagramType": null,
+      "posterKeys": ["hollow-ataraxia-1"],
+      "oneLiner": "五战半年后的温柔四日循环：剥开“此世全部之恶”的黑泥外壳，看见那个渴望平凡日常的无名凡人。",
+      "matchups": [
+        {"tag": "善恶双面借壳", "left": ["angra-mainyu"], "right": ["emiya-shirou"], "link": "⇄", "outcome": "四天温暖的日常告别", "note": "安格拉·曼纽借士郎外壳体验白天的幸福，与渴望拯救全人类的士郎形成最残酷温柔的镜像。"},
+        {"tag": "平行世界融合幕后", "left": ["zelretch"], "right": ["tohsaka-rin", "cu-chulainn"], "link": "✦", "outcome": "三线全员共存黄昏", "note": "凛实验宝石剑引发第二魔法波动，让死去从者与三条路线记忆齐聚四日循环。"}
+      ],
+      "storyboard": [
+        {"step": "01 异常奇迹", "tone": "normal", "title": "2004年10月：死去的英灵全员复活日常", "actors": ["emiya-shirou", "artoria-pendragon", "cu-chulainn", "medea"], "punchline": "五战结束半年后冬木市诡异地全员和平共存，但每过四天世界就会无声重置回第一天清晨。", "leadsTo": "↳ 夜晚降临，漆黑杀戮打破日常"},
+        {"step": "02 真相揭晓", "tone": "turning", "title": "巴泽特的执念 × 安格拉·曼纽的梦境盒子", "actors": ["angra-mainyu", "cu-chulainn", "kotomine-kirei"], "punchline": "大狗原御主巴泽特濒死时的不甘执念引动残存小安，编织出永不终结的四日黄昏梦境。", "leadsTo": "↳ 小安爱上了借来的这四天幸福"},
+        {"step": "03 挥手告别", "tone": "climax", "title": "攀登天之逆月 · 亲手击碎温柔循环", "actors": ["angra-mainyu", "emiya-shirou", "tohsaka-rin", "matou-sakura"], "punchline": "哪怕再舍不得温暖日常，小安依然选择击碎梦境让巴泽特回到现实活下去，带着四天美好记忆微笑归于虚无。", "leadsTo": "✦ 直接孕育治愈日常线《卫宫家今天的饭》"}
+      ]
+    },
+    "el-melloi-case-files": {
+      "diagramType": null,
+      "posterKeys": ["el-melloi-1"],
+      "oneLiner": "四战十年后：当年痛哭的韦伯成长为时钟塔传奇导师埃尔梅罗二世，以凡人之智解构魔术政治迷案。",
+      "matchups": [
+        {"tag": "跨越十年的君臣誓言", "left": ["waver-velvet"], "right": ["iskandar"], "link": "✦", "outcome": "以凡人智慧传颂王之背影", "note": "征服王虽已不在，他的意志驱动着二世在尔虞我诈的时钟塔始终守住良知与傲骨。"},
+        {"tag": "拒做替身的师徒守护", "left": ["waver-velvet"], "right": ["gray"], "link": "✦", "outcome": "超越亚瑟王容器的真正自我", "note": "二世坚定把顶着亚瑟王面孔的格蕾当作独立女孩保护，格蕾则持圣枪誓死护师。"},
+        {"tag": "时钟塔奇才交锋", "left": ["waver-velvet"], "right": ["aozaki-touko", "kayneth"], "link": "⚡", "outcome": "化解魔眼列车危局", "note": "既背负恩师肯尼斯遗留的沉重债务与愧疚，又在列车上直面传奇人偶师苍崎橙子。"}
+      ],
+      "storyboard": [
+        {"step": "01 扛债登位", "tone": "normal", "title": "韦伯接过埃尔梅罗之名与巨额债务", "actors": ["waver-velvet", "kayneth", "gray"], "punchline": "为偿还四战愧疚，天赋平庸的韦伯成为君主·埃尔梅罗二世，收下酷似亚瑟王的守墓人少女格蕾为内弟子。", "leadsTo": "↳ 穿梭伦敦破解魔术贵族奇案"},
+        {"step": "02 圣遗物失窃", "tone": "turning", "title": "登上幽灵「魔眼收集列车」", "actors": ["waver-velvet", "gray", "iskandar", "aozaki-touko"], "punchline": "有人竟盗走二世珍藏十年的征服王披风碎片！二世携格蕾登上拍卖稀有魔眼的神秘列车直面幕后魔术师与苍崎橙子。", "leadsTo": "↳ 伪赫费斯提翁唤醒神代魔兽"},
+        {"step": "03 圣枪破局", "tone": "climax", "title": "凡人推理拆解布局 · 格蕾解放圣枪", "actors": ["waver-velvet", "gray"], "punchline": "二世凭极致魔术解析看破敌人执念，格蕾解除亚德封印轰出圣枪伦戈米尼亚德击碎强敌夺回王的披风。", "leadsTo": "↳ 极东冬木传来第五次圣杯战争悸动"},
+        {"step": "04 桥梁收束", "tone": "aftermath", "title": "直连 FSN 五战与 2014 大圣杯解体", "actors": ["waver-velvet", "tohsaka-rin"], "punchline": "时钟塔远望极东，年轻的远坂凛即将步入五战；未来师徒二人更将联手彻底拆解冬木大圣杯。", "leadsTo": "✦ 无缝衔接《Fate/stay night》"}
+      ]
+    },
+    "fate-apocrypha": {
+      "diagramType": null,
+      "posterKeys": ["apocrypha-1"],
+      "oneLiner": "第三次战争“劫杯”平行宇宙：罗马尼亚红黑 14 骑圣杯大战，直面“纯净圣杯强制救世是否等于人类末日”。",
+      "matchups": [
+        {"tag": "双 Ruler 理念终战", "left": ["jeanne-darc"], "right": ["amakusa-shirou"], "link": "⚡", "outcome": "捍卫人类不完美的自由意志", "note": "天草企图用无污染圣杯发动第三法消灭罪恶；贞德坚定拒绝剥夺人类成长的“无菌天堂”。"},
+        {"tag": "龙心新生与永恒赴约", "left": ["sieg"], "right": ["jeanne-darc"], "link": "✦", "outcome": "世界里侧跨越永恒重逢", "note": "继承齐格飞心脏的人造人齐格化龙携杯飞入世界里侧，终迎贞德跨越星海而来。"},
+        {"tag": "全剧灵魂高光组", "left": ["mordred"], "right": ["artoria-pendragon"], "link": "⚡", "outcome": "放下父王执念含笑消散", "note": "叛逆骑士小莫与死灵御主狮子劫并肩破敌，终于领悟自己只是想替孤独父王分担重担。"},
+        {"tag": "顶级大英雄巅峰燃烧", "left": ["karna", "achilles"], "right": ["sieg"], "link": "⚔", "outcome": "第22话作画封神决战", "note": "太阳神之子迦尔纳脱甲燃尽挥出弑神枪；阿喀琉斯与恩师喀戎奉献纯粹拳战并托付世界盾。"}
+      ],
+      "storyboard": [
+        {"step": "01 劫杯宣战", "tone": "normal", "title": "罗马尼亚黑方独立 → 红黑 14 骑全面开战", "actors": ["jeanne-darc", "mordred", "karna", "achilles"], "punchline": "达尼克于三战劫走大圣杯藏于东欧，60 年后召出黑方七骑；时钟塔派红方七骑讨伐，大圣杯自动召出裁定者贞德。", "leadsTo": "↳ 逃亡人造人获屠龙英雄齐格飞赐心"},
+        {"step": "02 黄雀夺杯", "tone": "turning", "title": "空中庭院奇袭 · 天草四郎亮出三战真身⚡", "actors": ["amakusa-shirou", "jeanne-darc", "sieg"], "punchline": "伪装神父的天草四郎瞬间反杀达尼克、夺走大圣杯并接管红方指挥权，准备对全人类强制发动第三魔法！", "leadsTo": "↳ 残存黑方、贞德与小莫总攻空中庭院"},
+        {"step": "03 群星燃尽", "tone": "climax", "title": "迦尔纳 vs 齐格 · 莫德雷德破阵 · 贞德诀别", "actors": ["karna", "sieg", "mordred", "achilles", "jeanne-darc", "amakusa-shirou"], "punchline": "小莫斩破毒王座含笑退场；阿喀琉斯激战恩师托付宝具；迦尔纳与齐格上演作画巅峰死斗；贞德击碎天草偏执。", "leadsTo": "↳ 大圣杯已无法停止启动"},
+        {"step": "04 携杯入里侧", "tone": "aftermath", "title": "化作邪龙带走大圣杯 → 世界尽头重逢", "actors": ["sieg", "jeanne-darc"], "punchline": "齐格承受龙化诅咒孤身携大圣杯飞往世界里侧保住人类未来；历经无数岁月守望，贞德终于跨越英灵座找到他。", "leadsTo": "✦ 补全“纯净圣杯为何仍不可取”的思想拼图"}
+      ]
+    },
+    "fate-grand-order": {
+      "diagramType": null,
+      "posterKeys": ["fgo-first-order", "fgo-camelot", "fgo-babylonia", "fgo-solomon"],
+      "oneLiner": "四部曲动画连贯史诗：从燃烧的冬木一路踏破圆桌与神代乌鲁克，见证凡人御主与所罗门王夺回人类未来。",
+      "matchups": [
+        {"tag": "迦勒底核心三人组", "left": ["fujimaru-ritsuka", "mash-kyrielight"], "right": ["romani-archaman"], "link": "✦", "outcome": "夺回未来 · 医生永久消逝", "note": "最普通的凡人高中生、寿命有限的盾娘与隐藏真身的所罗门王，联手改写人理灭绝终局。"},
+        {"tag": "第六章 · 卡美洛对抗", "left": ["artoria-pendragon"], "right": ["hassan-cursed-arm", "lancelot", "mordred"], "link": "⚔", "outcome": "贝狄威尔归还圣剑唤醒吾王", "note": "神灵化女神「狮子王」执行冷酷圣拔，咒腕哈桑与山之民拼死抗争，剑兰反叛。"},
+        {"tag": "第七章 · 乌鲁克双智囊", "left": ["gilgamesh"], "right": ["merlin", "enkidu"], "link": "✦", "outcome": "人类正式告别神代独立前行", "note": "过劳死贤王联手偷跑下凡的花之魔术师梅林对抗原初之母提亚马特，金固残存挚友记忆锁敌。"},
+        {"tag": "序章 · 燃烧冬木盟友", "left": ["cu-chulainn"], "right": ["artoria-pendragon"], "link": "⚔", "outcome": "术阶大狗击破黑呆启航", "note": "2004 特异点 F 中唯一坚守到最后的术阶库·丘林，带领刚觉醒的立香与玛修赢得首胜。"}
+      ],
+      "storyboard": [
+        {"step": "01 序章启航", "tone": "normal", "title": "First Order：人理烧却与最后御主诞生", "actors": ["fujimaru-ritsuka", "mash-kyrielight", "romani-archaman", "cu-chulainn"], "punchline": "2016 人类未来归零，爆炸后仅剩凡人立香与融合加拉哈德的玛修；二人在罗曼指挥与术阶大狗协助下攻破特异点 F。", "leadsTo": "↳ 回收 1~5 特异点，盖提亚现身宣战"},
+        {"step": "02 圆桌悲歌", "tone": "turning", "title": "第六章卡美洛：银臂骑士千里归剑", "actors": ["artoria-pendragon", "hassan-cursed-arm", "lancelot", "mordred"], "punchline": "耶路撒冷降临冷酷圣都卡美洛，失去人性的女神「狮子王」展开圣拔；凡人骑士贝狄威尔燃尽灵魂归还圣剑终唤醒吾王。", "leadsTo": "↳ 踏入公元前 2655 年神代末期"},
+        {"step": "03 神代决别", "tone": "climax", "title": "第七章巴比伦尼亚：贤王统率凡人逆弑创世母神", "actors": ["gilgamesh", "merlin", "enkidu", "fujimaru-ritsuka", "mash-kyrielight"], "punchline": "贤王吉尔伽美什封印乖离剑死守乌鲁克，直面 Beast II 提亚马特；梅林花海镇泥、金固锁母神，宣告人类自立时代到来！", "leadsTo": "↳ 全部特异点修复，决战冠位时间神殿"},
+        {"step": "04 诀别赞歌", "tone": "climax", "title": "终章所罗门：Ars Nova 自我抹消 & 玛修奇迹复活", "actors": ["romani-archaman", "mash-kyrielight", "fujimaru-ritsuka"], "punchline": "玛修舍身挡下灭星光带化灰；罗曼揭晓魔术王所罗门真身发动 Ars Nova 将自己从宇宙永久抹除击破盖提亚，芙芙耗尽理智复活玛修！", "leadsTo": "✦ 《Lostroom》衔接第二部异闻带风暴"}
+      ]
+    },
+    "fate-extra-last-encore": {
+      "diagramType": null,
+      "posterKeys": ["extra-le-1"],
+      "oneLiner": "2030 年后月面赛博歌剧：亿万败者怨念聚合成的“死面”少年，携红衣皇帝尼禄攀登七层停滞之塔。",
+      "matchups": [
+        {"tag": "月面炽烈奏者组", "left": ["nero-claudius"], "right": ["tohsaka-rin"], "link": "✦", "outcome": "斩碎炽天之槛重归明天", "note": "热情如太阳的蔷薇皇帝尼禄与平行体金发黑客凛，引领“死面”岸波白野登顶月球高塔。"},
+        {"tag": "原作三初始对照", "left": ["nero-claudius"], "right": ["emiya-archer", "gilgamesh"], "link": "⇄", "outcome": "独立于冬木的月面体系", "note": "月面无铭与尼禄同为 PSP 原作核心从者，注意尼禄与阿尔托莉雅并无血缘关系。"}
+      ],
+      "storyboard": [
+        {"step": "01 魔力枯竭", "tone": "normal", "title": "1970s 大源干涸 → 月球超级灵子电脑", "actors": ["nero-claudius", "tohsaka-rin"], "punchline": "地球魔术衰亡，人类意识上传至月球外星装置 Moon Cell 举行 128 人淘汰战；动画发生在原作主角战败一千年后！", "leadsTo": "↳ 亿万败者怨念苏醒为“死面”白野"},
+        {"step": "02 登塔破局", "tone": "turning", "title": "拔出原典之剑，逐层击破七层炽天之槛", "actors": ["nero-claudius", "tohsaka-rin"], "punchline": "毫无记忆的白野契约尼禄，在反抗军凛协助下接连击破堕落英灵盘踞的停滞阶层，逐步记起自己只是怨念集合体。", "leadsTo": "↳ 登顶直面冻结人类时间的终极壁垒"},
+        {"step": "03 黄金剧场", "tone": "climax", "title": "生命礼赞击败停滞 → 含笑交还未来", "actors": ["nero-claudius"], "punchline": "尼禄展开「招荡的黄金剧场」以热烈生命力击溃永恒停滞系统，白野坦然消散，把自由明天还给现实人类。", "leadsTo": "✦ 强烈建议读完本图解后再开看新房电波演出"}
+      ]
+    },
+    "fate-strange-fake": {
+      "diagramType": null,
+      "posterKeys": ["strange-fake-1"],
+      "oneLiner": "2026 最重磅新番：美国盗版复制冬木系统引发真假 13 骑大混战，英雄王与唯一挚友恩奇都四千年后震天重逢！",
+      "matchups": [
+        {"tag": "四千年挚友重逢", "left": ["gilgamesh"], "right": ["enkidu"], "link": "✦", "outcome": "荒漠互轰宝具喜极重逢", "note": "全系列最震撼名场面之一：暴君收起傲慢露出畅快笑颜，与真正神造兵器恩奇都天地对撞。"},
+        {"tag": "神格复仇宿敌", "left": ["heracles"], "right": ["gilgamesh"], "link": "⚔", "outcome": "堕落阿尔喀德斯强势破局", "note": "理智真弓 B 叔惨遭御主用三划令咒与黑泥扭曲成无神性复仇者阿尔喀德斯，正面猎杀英雄王！"},
+        {"tag": "幕后跨作风暴眼", "left": ["waver-velvet"], "right": ["zelretch"], "link": "⚡", "outcome": "连宝石翁都不敢轻易观测", "note": "二世问题弟子弗拉特亲手点燃雪原市战火，稀罕地融汇了 Fate 英灵与月姬死徒两侧要素。"}
+      ],
+      "storyboard": [
+        {"step": "01 盗版失控", "tone": "normal", "title": "2009 雪原市 · 漏掉 Saber 的六骑伪从者", "actors": ["gilgamesh", "enkidu", "waver-velvet"], "punchline": "美国魔术师拙劣复制冬木系统企图操纵战局，却意外召出英雄王、银狼御主的真恩奇都、瘟疫骑士等破格伪从者。", "leadsTo": "↳ 四千年未见的挚友感应到彼此气息"},
+        {"step": "02 天地对撞", "tone": "climax", "title": "序章神回：乖离剑 vs 人子啊紧系神明吧！", "actors": ["gilgamesh", "enkidu"], "punchline": "吉尔伽美什与恩奇都荒漠重逢，二话不说互轰巅峰宝具掀翻半片荒漠，宣告操控者彻底失去局面控制。", "leadsTo": "↳ 真 Saber 狮心王降临触发真圣杯战争"},
+        {"step": "03 真假混战", "tone": "turning", "title": "2026 TV 第1季：阿尔喀德斯降临雪原风暴", "actors": ["heracles", "gilgamesh", "enkidu", "zelretch"], "punchline": "真弓赫拉克勒斯被黑泥强行扭曲成憎神复仇者阿尔喀德斯，联同死徒、教会与美国政府将雪原市推向全面失控，续篇已官宣。", "leadsTo": "✦ 2026 年 13 话完结，静待已官宣续篇"}
+      ]
+    },
+    "prisma-illya": {
+      "diagramType": null,
+      "posterKeys": ["prisma-illya-1", "prisma-illya-snow"],
+      "oneLiner": "切嗣保住家人的温柔平行线，却在《雪下的誓言》引爆全系列最燃催泪神回：美游线卫宫士郎为妹妹一夜打穿圣杯战争！",
+      "matchups": [
+        {"tag": "双生圣杯少女", "left": ["illyasviel"], "right": ["miyu-edelfelt"], "link": "✦", "outcome": "跨次元双向奔赴拯救", "note": "幸福长大的伊莉雅遇见绝望平行世界的神稚儿美游，誓言拼上性命也要夺回挚友与她的哥哥。"},
+        {"tag": "背叛世界的兄妹", "left": ["emiya-shirou"], "right": ["miyu-edelfelt"], "link": "✦", "outcome": "一夜七杀送妹往阳光世界", "note": "美游线“巨侠士郎”直面同样怀揣救世大义的强敌，毫不犹豫自称恶棍只为守护妹妹笑容。"},
+        {"tag": "完美家庭对照", "left": ["emiya-kiritsugu", "irisviel"], "right": ["illyasviel"], "link": "✦", "outcome": "提前毁杯保全妻女", "note": "与 Fate/Zero 截然相反的温柔分叉：切嗣与爱丽选择放弃宏愿守护家人。"}
+      ],
+      "storyboard": [
+        {"step": "01 萌系日常", "tone": "normal", "title": "无四战的冬木 · 职阶卡回收", "actors": ["illyasviel", "miyu-edelfelt", "tohsaka-rin"], "punchline": "普通小学生伊莉雅被万花筒之杖选中回收职阶卡，与神秘冷清的转校生美游成为无可替代的挚友。", "leadsTo": "↳ 恩兹华斯跨次元突袭强掳美游"},
+        {"step": "02 雪下悲歌", "tone": "climax", "title": "剧场版《雪下的誓言》：一夜打穿平行圣杯战！", "actors": ["emiya-shirou", "miyu-edelfelt", "emiya-archer", "kotomine-kirei"], "punchline": "平行世界士郎拒绝把义妹美游当救世祭品，强行同调红A职阶卡一夜连斩七大强敌，许愿将美游送往和平的伊莉雅世界！", "leadsTo": "↳ 士郎孤身留守地牢，伊莉雅率队反攻"},
+        {"step": "03 终章前夜", "tone": "aftermath", "title": "《3rei!!》→《Licht》→ 2027 终章 FINALE", "actors": ["illyasviel", "miyu-edelfelt", "emiya-shirou", "gilgamesh"], "punchline": "伊莉雅救出哥哥并与幼闪联手直面恩兹华斯终极真相，终章 TV 动画已官宣定档 2027 年。", "leadsTo": "✦ 补齐卫宫士郎伦理光谱的最极端一极"}
+      ]
+    },
+    "emiya-gohan-carnival": {
+      "diagramType": null,
+      "posterKeys": ["emiya-gohan-1", "carnival-1"],
+      "oneLiner": "被本传刀惨后的最佳解药：看五战全员幸存围坐四季餐桌，再看官方在《幻想嘉年华》亲手玩坏所有悲剧梗！",
+      "matchups": [
+        {"tag": "四季餐桌大团圆", "left": ["emiya-shirou", "artoria-pendragon"], "right": ["tohsaka-rin", "matou-sakura", "illyasviel"], "link": "✦", "outcome": "没有黑泥的温柔冬木", "note": "连大狗都在鱼店兼职、C妈向士郎学做炖肉给葛木，治愈本传全部遗憾。"},
+        {"tag": "月世界欢乐破壁", "left": ["emiya-shirou", "artoria-pendragon"], "right": ["tohno-shiki", "arcueid-brunestud"], "link": "⇄", "outcome": "Lancer 又死了！官方吐槽狂欢", "note": "《幻想嘉年华》打破 Fate 与月姬法则隔离，两大主角团同台约会修罗场与飙车大赛。"}
+      ],
+      "storyboard": [
+        {"step": "01 四季食谱", "tone": "normal", "title": "《卫宫饭》：十二个月的烟火气与真实食谱", "actors": ["emiya-shirou", "artoria-pendragon", "medea", "cu-chulainn"], "punchline": "ufotable 换上温暖水彩画风，每一道家常菜都在不动声色地缝合本传里最深的刀子。", "leadsTo": "↳ 看完美食立刻切换爆笑狂欢"},
+        {"step": "02 官方自黑", "tone": "aftermath", "title": "《幻想嘉年华》：型月十周年全明星恶搞", "actors": ["cu-chulainn", "gilgamesh", "arcueid-brunestud", "tohno-shiki"], "punchline": "用最无厘头的喜剧消化最沉重的设定，也是新观众零压力认识《月姬》角色的最佳窗口。", "leadsTo": "✦ 推荐在刚刷完 Zero + HF 后立刻服用"}
+      ]
+    },
+    "kara-no-kyoukai": {
+      "diagramType": null,
+      "posterKeys": ["knk-1", "knk-5"],
+      "oneLiner": "ufotable 与型月结缘封神之作：直连宇宙根源的少女两仪式、温柔凡人黑桐干也，以及后来救活士郎的最高位人偶师苍崎橙子。",
+      "matchups": [
+        {"tag": "根源与平凡之爱", "left": ["ryougi-shiki"], "right": ["kokutou-mikiya"], "link": "✦", "outcome": "跨过杀意相守一生", "note": "全魔术界求之不得的根源连接者两仪式，最终被毫无超能力的普通人黑桐干也温柔留住。"},
+        {"tag": "伽蓝之堂师友", "left": ["aozaki-touko"], "right": ["ryougi-shiki", "kokutou-mikiya"], "link": "✦", "outcome": "引路直死魔眼 & 完美人偶术", "note": "橙子教导式接纳自我；她在《矛盾螺旋》展现的完美人偶复活术直接救了 HF 线的卫宫士郎！"}
+      ],
+      "storyboard": [
+        {"step": "01 昏迷觉醒", "tone": "normal", "title": "双重人格「式/织」→ 车祸觉醒直死之魔眼", "actors": ["ryougi-shiki", "kokutou-mikiya", "aozaki-touko"], "punchline": "两仪式因怀疑自己连环杀人崩溃遇险昏迷两年，男性人格「织」代死消逝，苏醒后获得可斩断万物死线的魔眼。", "leadsTo": "↳ 加入苍崎橙子的伽蓝之堂"},
+        {"step": "02 最高潮神回", "tone": "climax", "title": "第五章《矛盾螺旋》：直面荒耶宗莲与完美人偶术", "actors": ["ryougi-shiki", "aozaki-touko", "kokutou-mikiya"], "punchline": "前四章倒叙伏笔全部收束！橙子展现完美人偶不死机制，两仪式斩碎时空太极结界，干也凭凡人推理瓦解布局。", "leadsTo": "↳ 揭晓四年前连环杀人案真凶白纯里绪"},
+        {"step": "03 雪夜圆满", "tone": "aftermath", "title": "杀人考察（后）→ 告别空虚组建家庭", "actors": ["ryougi-shiki", "kokutou-mikiya"], "punchline": "干也负伤失明仍誓言“若你背负孤独便陪你下地狱”，彻底唤醒式的人性，终与干也相守并育有女儿未那。", "leadsTo": "✦ 橙子的人偶魔术直接闭环 Fate HF 线结局！"}
+      ]
+    },
+    "tsukihime": {
+      "diagramType": "cosmology-layers",
+      "posterKeys": ["tsukihime-1"],
+      "oneLiner": "型月宇宙另一半暗夜版图：真祖公主爱尔奎特与死徒二十七祖体系，解释为何“月姬世界无法召唤英灵”。",
+      "matchups": [
+        {"tag": "白月宿命之恋", "left": ["arcueid-brunestud"], "right": ["tohno-shiki"], "link": "✦", "outcome": "十七分割启幕 · 共猎罗亚", "note": "星球处刑兵器真祖公主被少年失控切成十七块，却在并肩猎杀吸血鬼时第一次懂得爱。"},
+        {"tag": "魔眼杀启蒙师徒", "left": ["aozaki-aoko"], "right": ["tohno-shiki"], "link": "✦", "outcome": "赠予眼镜改变一生", "note": "第五魔法使青子在童年赠予志贵封印魔眼的眼镜，直连《魔法使之夜》。"},
+        {"tag": "星月古老因缘", "left": ["zelretch"], "right": ["arcueid-brunestud"], "link": "⚡", "outcome": "击退朱月 · 二十七祖第四位", "note": "泽尔里奇当年迎战爱尔奎特的原型“朱月”，在月姬世界线成为死徒二十七祖之一。"}
+      ],
+      "storyboard": [
+        {"step": "01 白昼失控", "tone": "turning", "title": "魔眼杀摘下 · 十七分割真祖公主！", "actors": ["tohno-shiki", "arcueid-brunestud", "aozaki-aoko"], "punchline": "靠青子眼镜压制直死魔眼的少年志贵，午后街头暗杀本能失控将路过的金发女子顺死线切成十七块，次日对方却笑着找上门。", "leadsTo": "↳ 强拉志贵充当保镖猎杀宿敌罗亚"},
+        {"step": "02 暗夜激战", "tone": "climax", "title": "真祖、死徒二十七祖与埋葬机关交锋", "actors": ["arcueid-brunestud", "tohno-shiki"], "punchline": "2021 重制版将舞台升级为现代都市，揭开真祖与死徒二十七祖的压迫格局；志贵以折叠小刀斩断转生蛇罗亚的灵魂死点。", "leadsTo": "↳ 里线深挖七夜退魔灭门血案"},
+        {"step": "03 宇宙互斥律", "tone": "aftermath", "title": "死徒强势线 vs Fate 人理强势线", "actors": ["arcueid-brunestud", "zelretch", "ryougi-shiki"], "punchline": "因死徒二十七祖霸权压制了人理奠基，月姬世界线无法像 Fate 那样召唤英灵——与 Fate 构成型月双极宇宙。", "leadsTo": "✦ 请远离 2003 旧版魔改动画，以 2021 重制版为准"}
+      ]
+    },
+    "mahoutsukai-no-yoru": {
+      "diagramType": "cosmology-layers",
+      "posterKeys": ["mahoyo-1"],
+      "oneLiner": "1980 年代型月魔术原点 & 2026 ufotable 剧场版：看第五魔法「青」真正发动，见证苍崎姐妹惊天决裂！",
+      "matchups": [
+        {"tag": "洋馆同居师友", "left": ["aozaki-aoko"], "right": ["kuonji-alice"], "link": "✦", "outcome": "第五魔法 × 第一魔法童话系", "note": "现代摇滚少女青子与孤傲纯血魔女有珠，共同守护昭和末年的三咲町洋馆与山中少年草十郎。"},
+        {"tag": "第五魔法夺嫡决裂", "left": ["aozaki-aoko"], "right": ["aozaki-touko"], "link": "⚡", "outcome": "游乐园夜战 · 姐妹分道扬镳", "note": "天才长女橙子被祖父剥夺继承权后杀回故乡复仇，败北后离去创立伽蓝之堂。"}
+      ],
+      "storyboard": [
+        {"step": "01 撞破神秘", "tone": "normal", "title": "三咲町洋馆：两位少女与山中少年的奇妙同居", "actors": ["aozaki-aoko", "kuonji-alice"], "punchline": "纯朴山中少年静希草十郎撞见青子与魔女有珠施展魔术，因零执念的纯粹之心免于灭口，开启洋馆监视同居日常。", "leadsTo": "↳ 叛逃伦敦的姐姐苍崎橙子携金狼杀回"},
+        {"step": "02 游乐园夜战", "tone": "climax", "title": "童话三大秘宝 & 草十郎两拳击溃千年金狼", "actors": ["aozaki-touko", "kuonji-alice", "aozaki-aoko"], "punchline": "有珠解放「雾中伦敦」「桥之巨人」激战橙子卢恩魔术；草十郎凭深山直觉拼死两拳击碎金狼，却遭橙子反手击穿心脏惨死！", "leadsTo": "↳ 愤怒与悲恸引爆真魔法觉醒"},
+        {"step": "03 第五魔法「青」", "tone": "climax", "title": "挪移死亡五分钟 · 预支未来力量逆转姐姐！", "actors": ["aozaki-aoko", "aozaki-touko"], "punchline": "青子彻底解放第五魔法「青」，以加速宇宙热寂的恐怖代价把草十郎的死亡推迟到遥远未来，击溃橙子。", "leadsTo": "↳ 橙子奔赴《空境/HF》，青子十年后点亮《月姬》"}
+      ]
+    },
+    "typemoon-cosmology": {
+      "diagramType": "cosmology-layers",
+      "posterKeys": ["mahoyo-1", "knk-5", "tsukihime-1", "fgo-solomon"],
+      "oneLiner": "一张四层宇宙架构图彻底告别黑话：根源 ➔ 五大魔法 ➔ 抑止力双翼 ➔ 编纂/剪定与 Fate/月姬分界。",
+      "matchups": [
+        {"tag": "抑止力双翼对照", "left": ["emiya-archer"], "right": ["arcueid-brunestud"], "link": "⇄", "outcome": "阿赖耶识（人理）vs 盖亚（星球）", "note": "守护人类延续的红A 与 维护地球存续的真祖爱尔奎特，正好代表世界防卫机制的左右两翼。"},
+        {"tag": "现存真魔法使同行", "left": ["zelretch"], "right": ["aozaki-aoko"], "link": "✦", "outcome": "第二法万华镜 × 第五法青", "note": "超越常规从者规格的绝对奇迹执掌者，俯瞰平行世界树与时间因果。"},
+        {"tag": "两双直死之魔眼", "left": ["ryougi-shiki"], "right": ["tohno-shiki"], "link": "⇄", "outcome": "斩杀概念 vs 洞察死点", "note": "两仪式直连根源几乎零负荷；远野志贵负荷极重却极擅长捕捉生命死点。"}
+      ],
+      "storyboard": [
+        {"step": "L1 终极顶点", "tone": "climax", "title": "根源之涡（「 」/ 阿卡夏记录）", "actors": ["ryougi-shiki", "zelretch"], "punchline": "宇宙万物起点与终点，全天下魔术师毕生追寻的彼岸；两仪式肉体深处天然与之直连。", "leadsTo": "↳ 触碰根源之门降下世间仅存五席奇迹"},
+        {"step": "L2 五大魔法", "tone": "turning", "title": "科技永不能及的绝对奇迹（第一至第五法）", "actors": ["kuonji-alice", "zelretch", "illyasviel", "aozaki-aoko"], "punchline": "区别于可被科学追上的“魔术”，真魔法是绝对奇迹：二法平行世界、三法天之杯（圣杯初衷）、五法时间因果借贷。", "leadsTo": "↳ 世界运转由抑止力与平行修剪机制守护"},
+        {"step": "L3 防火墙机制", "tone": "normal", "title": "抑止力双翼 & 编纂 / 剪定事象", "actors": ["emiya-archer", "arcueid-brunestud", "fujimaru-ritsuka"], "punchline": "阿赖耶保人类、盖亚保星球；宇宙每百年“剪定”删除陷入停滞死胡同的平行世界（如天草的天堂与 FGO 异闻带）。", "leadsTo": "↳ 底层天平倾斜分化出两大宇宙版图"},
+        {"step": "L4 宇宙大分裂", "tone": "aftermath", "title": "Fate 线（英灵召唤）⇄ 月姬线（死徒二十七祖）", "actors": ["artoria-pendragon", "arcueid-brunestud", "gilgamesh"], "punchline": "人理强盛则能召唤英灵、压死二十七祖制度（Fate）；死徒强盛则二十七祖称霸、无法召唤英灵（月姬）。", "leadsTo": "✦ 一图打通全部型月核心专有名词"}
+      ]
+    },
+    "canon-factcheck-errata": {
+      "diagramType": "fsn-routes-map",
+      "posterKeys": ["fsn-ubw-2", "fsn-hf-3", "fgo-solomon", "strange-fake-1"],
+      "oneLiner": "视觉化实体去重红黑榜：一秒分清“同源不同马甲”与“毫无关系的撞脸/独立体”，粉碎 15 条全网经典谣言！",
+      "matchups": [
+        {"tag": "拒绝亚瑟脸脸盲！", "left": ["artoria-pendragon", "gray"], "right": ["nero-claudius", "jeanne-darc"], "link": "⚡", "outcome": "仅格蕾有设定关联，其余撞脸无血缘", "note": "尼禄和贞德纯属武内崇画风彩蛋；唯独格蕾是因灵体化仪式被迫顶着亚瑟王容貌。"},
+        {"tag": "所罗门真假辨析", "left": ["romani-archaman"], "right": ["fujimaru-ritsuka"], "link": "✦", "outcome": "罗曼 = 真所罗门；盖提亚 = 独立 Beast I", "note": "罗曼不是转世而是真所罗门许愿化凡人；烧毁人理的则是其死后魔神术式聚合的独立反派盖提亚。"},
+        {"tag": "真假恩奇都去重", "left": ["enkidu"], "right": ["gilgamesh"], "link": "⇄", "outcome": "sF 为真恩奇都；巴比伦尼亚是金固", "note": "同一具泥土躯壳里装的是不同灵魂，直到终战残存记忆才替旧友作出了回应。"},
+        {"tag": "HF 复活真相辟谣", "left": ["emiya-shirou"], "right": ["aozaki-touko", "illyasviel"], "link": "✦", "outcome": "原装完整灵魂 + 血肉级人偶，非机器人", "note": "伊莉雅保住原装灵魂，橙子人偶入魂后彻底同化为会呼吸衰老的真实人类肉体。"}
+      ],
+      "storyboard": [
+        {"step": "红线 01", "tone": "turning", "title": "FSN 三线是平行分岔，不是 1/2/3 季！", "actors": ["emiya-shirou", "artoria-pendragon", "tohsaka-rin", "matou-sakura"], "punchline": "阿尔托莉雅保留了四战 Zero 记忆进五战，但在 UBW 线并不记得 Fate 线发生的事。", "leadsTo": "↳ 严防混淆不同世界线时间轴"},
+        {"step": "红线 02", "tone": "turning", "title": "FGO 2004 冬木战争 ≠ FSN 第五次战争", "actors": ["romani-archaman", "fujimaru-ritsuka", "angra-mainyu"], "punchline": "FGO 线 2004 年是冬木唯一一次无污染战争，获胜者马里斯比利与所罗门王建起迦勒底。", "leadsTo": "↳ 严防把手游马甲梗硬套回本传"},
+        {"step": "红线 03", "tone": "climax", "title": "型月战力铁律：神秘相性 > 纸面数值", "actors": ["gilgamesh", "emiya-shirou", "arcueid-brunestud", "zelretch"], "punchline": "士郎赢闪闪靠极速天敌相性 + 英雄王轻敌，绝非士郎面板无敌；常规从者远低于真祖全盛与五大魔法使。", "leadsTo": "✦ 下方展开全部 15 条官方出处实锤勘误"}
+      ]
+    }
+  }
+}

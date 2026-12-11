@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "emiya-shirou",
+    "name": "卫宫士郎",
+    "originalName": "衛宮士郎",
+    "bgmQuery": "衛宮士郎",
+    "aliases": ["士郎", "正义的伙伴", "核弹剑仙", "巨侠士郎", "卫宫"],
+    "roleClass": "第五次御主 · 魔术投影使",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "卫宫家 / 正义理想轴",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-fate", "fsn-ubw", "fsn-hf", "hollow-ataraxia", "fate-zero", "prisma-illya", "emiya-gohan-carnival", "canon-factcheck-errata"],
+    "trueIdentity": "1994 年冬木大火唯一幸存的孤儿，被卫宫切嗣收养并埋入圣剑剑鞘「阿瓦隆」。因极端幸存者愧疚导致自我价值虚无，起源与属性双双被改写为「剑」，持有固有结界「无限剑制」。",
+    "fateArc": "三条路线构成对其人格的三次解剖：Fate线坚持借来的理想并与亚瑟王互为剑鞘；UBW线直面未来的自己（红A）的血腥控诉仍无悔前行；HF线为了拯救间桐樱主动背叛“拯救所有人”的抽象正义，完成从“机械理想”到“真实人类”的跨越。",
+    "variants": [
+      {"form": "FSN 三线卫宫士郎（本传本体）", "work": "Fate/stay night 三线", "note": "同一少年在 2004 年 2 月分岔出的三种伦理选择：守望者（Fate）/ 理想践行者（UBW）/ 樱的骑士（HF）。"},
+      {"form": "美游线卫宫士郎（巨侠士郎）", "work": "魔法少女☆伊莉雅《雪下的誓言》", "note": "平行世界版，为守护义妹美游与全人类为敌，一夜打穿整个平行圣杯战争，与 HF 线士郎形成极致镜像。"},
+      {"form": "未来因果体：英灵卫宫（红A）", "work": "FSN / EXTRA / FGO", "note": "为便于独立展示命运对峙，红A单列主档并与本档双向标明「同源未来体」归并关系。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-fate", "sectionId": "analysis", "label": "Fate线：阿瓦隆与两个残缺灵魂的互相救赎"},
+      {"workSlug": "fsn-ubw", "sectionId": "analysis", "label": "UBW线：与未来自我（红A）的理想审判"},
+      {"workSlug": "fsn-hf", "sectionId": "analysis", "label": "HF线：放弃正义伙伴与苍崎橙子人偶新生"},
+      {"workSlug": "prisma-illya", "sectionId": "analysis", "label": "《雪下的誓言》：背叛世界的另一条卫宫弧光"}
+    ]
+  },
+  {
+    "id": "tohsaka-rin",
+    "name": "远坂凛",
+    "originalName": "遠坂凛",
+    "bgmQuery": "遠坂凛",
+    "aliases": ["凛", "远坂大小姐", "红色恶魔", "宝石魔术师", "伊什塔尔凭依体"],
+    "roleClass": "第五次御主 · 远坂家第六代家主",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "远坂家 / 时钟塔",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-fate", "fsn-ubw", "fsn-hf", "fate-zero", "hollow-ataraxia", "el-melloi-case-files", "holy-grail-chronicle", "fate-grand-order", "fate-extra-last-encore", "prisma-illya", "emiya-gohan-carnival"],
+    "trueIdentity": "冬木管理者远坂时臣之长女、间桐樱的亲生姐姐。罕见的「五大元素（架空元素之外全属性）」天才魔术师，继承宝石魔术，表面严苛理智、内心极度珍视人性底线。",
+    "fateArc": "十年前失去父亲与妹妹，在冷酷魔术师准则与人类温情间挣扎。在 UBW 线救赎了濒临崩坏的士郎并成为其前往时钟塔的伴侣；在 HF 线亲手用宝石剑斩断黑影并向樱告白多年愧疚；在 Fate/UBW 后史约 2014 年与君主·埃尔梅罗二世联手发起「大圣杯解体战争」，亲手埋葬冬木两百年诅咒。",
+    "variants": [
+      {"form": "本传远坂凛（Zero 幼年 → FSN → 解体战争）", "work": "Zero / FSN / 事件簿 / 解体战争", "note": "主时间线完整成长弧光：从四战目睹父亡的女孩到终结大圣杯的传奇魔术师。"},
+      {"form": "FGO 拟似从者凭依体（伊什塔尔 / 埃列什基伽勒）", "work": "Fate/Grand Order 巴比伦尼亚", "note": "美索不达米亚女神借用与自身波长契合的远坂凛肉体降临，性格中保留了约三成凛的骄傲与体贴。"},
+      {"form": "EXTRA 平行体远坂凛（月面黑客）", "work": "Fate/EXTRA Last Encore", "note": "月面世界线中的远坂血脉后裔，金发反抗军黑客，与本传凛并非同一历史个体。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-ubw", "sectionId": "analysis", "label": "UBW线：防止士郎走向红A末路的唯一锚点"},
+      {"workSlug": "fsn-hf", "sectionId": "analysis", "label": "HF线：远坂姐妹的十年心结与宝石剑绝杀"},
+      {"workSlug": "holy-grail-chronicle", "sectionId": "dismantling-war", "label": "2014大圣杯解体战争：凛与二世终结冬木诅咒"}
+    ]
+  },
+  {
+    "id": "matou-sakura",
+    "name": "间桐樱",
+    "originalName": "間桐桜",
+    "bgmQuery": "間桐桜",
+    "aliases": ["樱", "远坂樱", "黑樱", "黑圣杯容器", "学妹"],
+    "roleClass": "第五次真御主 · 黑圣杯容器",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "间桐家 / 远坂血脉",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-hf", "fate-zero", "fsn-fate", "fsn-ubw", "hollow-ataraxia", "prisma-illya", "emiya-gohan-carnival", "canon-factcheck-errata"],
+    "trueIdentity": "原名远坂樱，天生拥有罕见的「虚数」魔术属性。因魔术师家族“一子继承”规则被远坂时臣过继给间桐家，自幼遭受间桐脏砚长达十一年的刻印虫改造与凌虐，体内被植入第四次圣杯碎片而成为第五次战争的「黑圣杯」。",
+    "fateArc": "在 Fate 线与 UBW 线中命运悬而未决的“被遗忘之人”；唯有在 HF 线中，她十一年积累的痛苦、自卑与嫉妒借助安格拉·曼纽的黑影彻底决堤。最终士郎以放弃抽象正义的代价接纳她全部的黑暗，姐姐凛在最后一刻拥抱了她，让樱终于走出虫仓迎来真正的春天。",
+    "variants": [
+      {"form": "间桐樱（常态 / 黑圣杯形态）", "work": "Zero / FSN 三线 / HF 三部曲", "note": "黑化并非本性邪恶，而是刻印虫长期侵蚀叠加黑圣杯放大人类负面情感的极端产物。"},
+      {"form": "FGO 拟似从者与 EXTRA 派生体（帕尔瓦蒂 / 迦摩 / BB）", "work": "FGO / Fate/EXTRA CCC", "note": "同源角色基因衍生：FGO 帕尔瓦蒂与迦摩借用樱之容器；EXTRA 中的 AI 保健医樱衍生出著名反派 BB 与樱系五人组。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-hf", "sectionId": "analysis", "label": "HF线：黑影真相、十一年虫仓炼狱与春天"},
+      {"workSlug": "fate-zero", "sectionId": "details", "label": "Fate/Zero：过继交易与间桐雁夜未能完成的救赎"},
+      {"workSlug": "canon-factcheck-errata", "sectionId": "analysis", "label": "权威勘误：拆解对间桐樱黑化动机的常见误解"}
+    ]
+  },
+  {
+    "id": "illyasviel",
+    "name": "伊莉雅丝菲尔·冯·爱因兹贝伦",
+    "originalName": "イリヤスフィール・フォン・アインツベルン",
+    "bgmQuery": "イリヤスフィール・フォン・アインツベルン",
+    "aliases": ["伊莉雅", "白圣杯", "爱因兹贝伦小圣杯", "魔伊"],
+    "roleClass": "第五次御主 · 活体小圣杯",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "爱因兹贝伦",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-hf", "fsn-fate", "fsn-ubw", "fate-zero", "hollow-ataraxia", "prisma-illya", "emiya-gohan-carnival"],
+    "trueIdentity": "卫宫切嗣与人造人爱丽丝菲尔的亲生女儿，比卫宫士郎年长一岁的姐姐。四战后切嗣数次试图回城救她皆被尤布斯塔库哈依德阻断，她却误以为被父亲抛弃并被改造成全身布满魔术回路的第五次活体小圣杯，寿命本就所剩无几。",
+    "fateArc": "在 Fate 线与士郎和解；在 UBW 线惨遭吉尔伽美什掏心成为系列最大意难平之一；唯有在 HF 线真正完成姐姐的使命——身着「天之衣」启动不完全第三法，以自身存在为代价强行关闭圆藏山大圣杯并保全了弟弟卫宫士郎的灵魂。",
+    "variants": [
+      {"form": "FSN 本传伊莉雅（18岁外观仍如少女的活体小圣杯）", "work": "Zero / FSN 三线 / HA", "note": "背负爱因兹贝伦宿命与父女误解，HF 线真结局以生命成就“姐姐保护弟弟”的泪目巅峰。"},
+      {"form": "魔伊线伊莉雅（小学五年级普通女孩）", "work": "魔法少女☆伊莉雅系列", "note": "切嗣提前毁掉圣杯的世界线中健康长大的妹妹定位伊莉雅（被封印的圣杯人格分离为克洛伊·冯·爱因兹贝伦）。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-hf", "sectionId": "analysis", "label": "HF线：天之衣、不完全第三法与姐姐的最后拥抱"},
+      {"workSlug": "fsn-ubw", "sectionId": "details", "label": "UBW线：为何伊莉雅之死是全篇最残酷的转折"},
+      {"workSlug": "prisma-illya", "sectionId": "overview", "label": "魔法少女伊莉雅：无四战世界线的温柔救赎"}
+    ]
+  },
+  {
+    "id": "emiya-kiritsugu",
+    "name": "卫宫切嗣",
+    "originalName": "衛宮切嗣",
+    "bgmQuery": "衛宮切嗣",
+    "aliases": ["切嗣", "魔术师杀手", "切嗣papa", "正义的伙伴"],
+    "roleClass": "第四次御主 · 魔术师杀手",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "爱因兹贝伦（雇佣）/ 卫宫家",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero", "fsn-fate", "fsn-ubw", "fsn-hf", "prisma-illya", "canon-factcheck-errata"],
+    "trueIdentity": "魔术世家卫宫矩贤之子，童年亲手射杀引发死徒灾厄的父亲、青年又被迫击落恩师娜塔莉亚的客机。精通枪械、炸药、固有时间控制与「起源弹（切断与结合）」，被爱因兹贝伦招为入赘御主。",
+    "fateArc": "将“牺牲少数人拯救多数人”的功利天平奉为铁律，直到黑圣杯把他的计算逻辑推演至只剩毁灭时才彻底崩溃。他在冬木火海中救下孤儿士郎，第一次不是为了算术而是为了救眼前人；临终前在月下将未竟梦想交给士郎，成为贯穿第五次三线的精神幽灵。",
+    "variants": [
+      {"form": "第四次圣杯战争卫宫切嗣（本传）", "work": "Fate/Zero & FSN 回忆", "note": "理想破产、晚年魔术回路枯竭且被黑泥诅咒，却在士郎身上找到了最后救赎。"},
+      {"form": "FGO 守护者卫宫〔Assassin〕", "work": "FGO 联动活动（仅设定对照）", "note": "若切嗣从未遇见爱丽丝菲尔并持续冷酷行事，最终与阿赖耶签约化作无情暗杀者的平行剪影。"},
+      {"form": "魔伊线卫宫切嗣", "work": "魔法少女☆伊莉雅", "note": "为保妻子女儿彻底破坏冬木圣杯系统并长期出差善后的温和父亲。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "analysis", "label": "Fate/Zero：电车难题的终极破产与圣杯幻境审判"},
+      {"workSlug": "fate-zero", "sectionId": "details", "label": "细节考据：起源弹原理、阿瓦隆与切嗣对Saber的沉默"}
+    ]
+  },
+  {
+    "id": "kotomine-kirei",
+    "name": "言峰绮礼",
+    "originalName": "言峰綺礼",
+    "bgmQuery": "言峰綺礼",
+    "aliases": ["麻婆神父", "愉悦神父", "绮礼", "第八代监督者"],
+    "roleClass": "第四次御主 / 第五次监督者 · 圣堂教会代行者",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "圣堂教会",
+    "debutWork": "fsn-fate",
+    "works": ["fate-zero", "fsn-fate", "fsn-ubw", "fsn-hf", "prisma-illya", "canon-factcheck-errata"],
+    "trueIdentity": "圣堂教会高阶代行者、八极拳大师，天生的情感畸形者——唯独目睹他人不幸与挣扎才能感受到活着与愉悦。四战心脏被切嗣击穿后靠圣杯黑泥维系生命十年，是整个冬木篇最深邃的反派与哲学镜像。",
+    "fateArc": "前半生拼命做善事、娶绝症妻子试图证明自己“是正常人”却彻底失败；在吉尔伽美什的诱惑下承认扭曲本性，背刺恩师时臣，将黑泥与英雄王留到十年后。在 HF 线末段，他并非出于邪恶而是为了验证“生来为恶的此世全部之恶，究竟有没有诞生的资格”，与同样空洞的卫宫士郎展开了震古烁今的肉搏终战。",
+    "variants": [
+      {"form": "四战觉醒期 & 五战成熟期言峰绮礼", "work": "Fate/Zero / FSN 三线", "note": "从压抑虚无的求道者蜕变为坦然拥抱“愉悦”的教会神父，对士郎抱有奇异的同类共鸣。"},
+      {"form": "FGO 拉斯普京凭依体", "work": "FGO 第二部异闻带（背景提及）", "note": "异星之神使徒拉斯普京借用言峰绮礼之躯行动，保留了绮礼的冷峻理智与幽默感。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "analysis", "label": "Fate/Zero：切嗣与绮礼的空洞镜像与愉悦觉醒"},
+      {"workSlug": "fsn-hf", "sectionId": "analysis", "label": "HF线：士郎 vs 绮礼——两个残缺者关于诞生意义的终极肉搏"}
+    ]
+  },
+  {
+    "id": "irisviel",
+    "name": "爱丽丝菲尔·冯·爱因兹贝伦",
+    "originalName": "アイリスフィール・フォン・アインツベルン",
+    "bgmQuery": "アイリスフィール・フォン・アインツベルン",
+    "aliases": ["爱丽", "太太", "第四次小圣杯"],
+    "roleClass": "代理御主 · 第四次活体小圣杯",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "爱因兹贝伦",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero", "holy-grail-chronicle", "prisma-illya"],
+    "trueIdentity": "爱因兹贝伦仿照冬之圣女羽斯缇萨制造的高阶人造人，卫宫切嗣之妻、伊莉雅之母，本质是用于盛放第四次圣杯战争七骑从者灵魂的「小圣杯」。",
+    "fateArc": "明知战争胜利之日便是自己化为器皿消亡之时，依然毫不犹豫地以代理御主身份陪阿尔托莉雅走入战场，在切嗣冷硬的世界里撑起唯一的温暖。临终惨死于言峰绮礼之手，其残留意识在黑圣杯幻境中被扭曲用来拷问切嗣。",
+    "variants": [
+      {"form": "第四次圣杯战争爱丽丝菲尔", "work": "Fate/Zero", "note": "人造人却拥有最纯粹的母爱与人性，是切嗣与阿尔托莉雅之间唯一的缓冲带。"},
+      {"form": "魔伊线爱丽丝菲尔", "work": "魔法少女☆伊莉雅", "note": "成功幸存并陪女儿健康长大的开朗母亲。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "outline", "label": "Fate/Zero：作为代理御主与小圣杯的双重宿命"},
+      {"workSlug": "holy-grail-chronicle", "sectionId": "origin-three-families", "label": "小圣杯机制：羽斯缇萨模板与爱因兹贝伦的人造人系谱"}
+    ]
+  },
+  {
+    "id": "matou-kariya",
+    "name": "间桐雁夜",
+    "originalName": "間桐雁夜",
+    "bgmQuery": "間桐雁夜",
+    "aliases": ["雁夜", "叔叔", "虫爷的棋子"],
+    "roleClass": "第四次御主 · 间桐家叛逃者",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "间桐家",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero", "fsn-hf"],
+    "trueIdentity": "间桐鹤野之弟，曾因厌恶间桐家残忍虫魔术而离家出走，却因深爱禅城葵、不忍见小樱在虫仓受苦，与间桐脏砚达成必死契约，承受一年刻印虫噬身改造以换取第四次参战资格。",
+    "fateArc": "第四次圣杯战争中最令人窒息的悲剧：他以透支生命的代价强行驱动 Berserker 兰斯洛特，却因自身嫉恨与绮礼的恶意摆布，在失去理智后亲手掐伤深爱的葵，最终在濒死幻觉中以为自己救出了樱，惨死于虫仓。",
+    "variants": [
+      {"form": "第四次战争间桐雁夜", "work": "Fate/Zero", "note": "唯一主登场作品，其惨烈下场直接衬托出 HF 线卫宫士郎最终救出樱的分量。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "analysis", "label": "Fate/Zero：间桐雁夜——善意如何被嫉妒与恶意步步绞杀"}
+    ]
+  },
+  {
+    "id": "matou-zouken",
+    "name": "间桐脏砚（玛奇里·佐尔根）",
+    "originalName": "間桐臓硯",
+    "bgmQuery": "間桐臓硯",
+    "aliases": ["虫爷", "玛奇里·佐尔根", "老虫子"],
+    "roleClass": "御三家始祖 · 第五次幕后黑手",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "间桐家（原玛奇里）",
+    "debutWork": "fsn-hf",
+    "works": ["holy-grail-chronicle", "fsn-hf", "fate-zero"],
+    "trueIdentity": "活过五百年的俄罗斯魔术师玛奇里·佐尔根，圣杯战争三大缔造者之一与令咒系统发明者。靠刻印虫不断吞噬他人肉体延续腐朽灵魂，早已遗忘两百年前曾深爱冬之圣女羽斯缇萨、渴望借助第三法消除世间苦难的青年初心。",
+    "fateArc": "本打算等间桐樱再成长六十年迎接第六次战争，因第四次提前催生第五次而被迫孤注一掷，违规借小次郎肉体召出真 Assassin 咒腕哈桑，并在 HF 线企图夺舍黑化后的樱。临死前见到穿上天之衣、酷似羽斯缇萨的伊莉雅，才在最后一秒想起自己活过五百年究竟为了什么，含悔化灰。",
+    "variants": [
+      {"form": "腐朽老者间桐脏砚 / 青年玛奇里·佐尔根", "work": "圣杯前史 / Zero / HF", "note": "同一人跨越五百年的堕落对照：从渴望救世的温柔魔术师沦为执着苟活的怪物。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "holy-grail-chronicle", "sectionId": "origin-three-families", "label": "圣杯起源：年轻时的玛奇里·佐尔根与羽斯缇萨"},
+      {"workSlug": "fsn-hf", "sectionId": "analysis", "label": "HF线：五百年执念的崩塌与脏砚临终的记忆复苏"}
+    ]
+  },
+  {
+    "id": "matou-shinji",
+    "name": "间桐慎二",
+    "originalName": "間桐慎二",
+    "bgmQuery": "間桐慎二",
+    "aliases": ["二爷", "海带头", "伪御主"],
+    "roleClass": "第五次代理御主 · 间桐家长子",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "间桐家",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-fate", "fsn-ubw", "fsn-hf", "hollow-ataraxia", "emiya-gohan-carnival"],
+    "trueIdentity": "间桐家名义上的长子，魔术回路彻底退化封闭的普通人。自小得知自己只是无能的替补、真正继承人是养妹樱后，在自卑与家族扭曲压迫中彻底畸变，以虐待樱和凭「伪臣之书」假冒御主来维持可怜的自尊。",
+    "fateArc": "Fate 线死于 Berserker 手下；UBW 线被吉尔伽美什塞入黑圣杯核心化作肉块，却在凛与士郎拼死救出后奇迹生还并洗心革面；HF 线因持续逼迫崩溃边缘的樱，成为压垮黑圣杯理智的最后一根稻草并死于黑樱之手。",
+    "variants": [
+      {"form": "FSN 三线间桐慎二", "work": "FSN 三线", "note": "最能映照魔术师血统制度残酷性的小人物：在 UBW 线存活后反倒回归了曾与士郎交好的普通少年模样。"},
+      {"form": "EXTRA 平行体间桐慎二", "work": "Fate/EXTRA", "note": "月面世界线中实为8岁天才少年黑客，与本传性格截然不同。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-hf", "sectionId": "outline", "label": "HF线：间桐慎二之死如何引爆黑樱彻底失控"},
+      {"workSlug": "fsn-ubw", "sectionId": "details", "label": "UBW线：慎二被救出后的真实转变细节"}
+    ]
+  },
+  {
+    "id": "waver-velvet",
+    "name": "韦伯·维尔维特（君主·埃尔梅罗二世）",
+    "originalName": "ロード・エルメロイII世",
+    "bgmQuery": "ロード・エルメロイII世",
+    "aliases": ["韦伯", "二世", "王妃", "孔明凭依体", "埃尔梅罗二世"],
+    "roleClass": "第四次御主 → 时钟塔现代魔术科君主",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "时钟塔 · 埃尔梅罗教室",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero", "el-melloi-case-files", "holy-grail-chronicle", "fate-apocrypha", "fate-strange-fake", "fate-grand-order"],
+    "trueIdentity": "第四次圣杯战争中盗取导师肯尼斯圣遗物参战的三流魔术师少年；战后被恩师妹妹莱妮丝强迫扛下巨额债务并继任埃尔梅罗家名号，成为时钟塔最擅长发掘天才的传奇导师。",
+    "fateArc": "四战中在征服王伊斯坎达尔的震撼引领下彻底摆脱懦弱与虚荣，许下“作为臣子活下去并向世人传颂王的背影”的誓言。十年后在《事件簿》以凡人之智斡旋魔术政局；又在 2014 年与弟子远坂凛联手打响「大圣杯解体战争」，成为串联起 Zero、FSN、事件簿、Apocrypha、strange Fake 与 FGO 的全系列第一人脉枢纽。",
+    "variants": [
+      {"form": "少年韦伯·维尔维特（19岁）", "work": "Fate/Zero", "note": "四战幸存者，与征服王结下全系列最动人的主从羁绊。"},
+      {"form": "君主·埃尔梅罗二世（29岁+）", "work": "事件簿 / 解体战争 / strange Fake / Apocrypha", "note": "烟不离手、背负负债却桃李满天下的时钟塔君主，学生涵盖凛、露维亚、弗拉特等全系列英才。"},
+      {"form": "FGO 拟似从者诸葛孔明", "work": "Fate/Grand Order", "note": "三国军师诸葛亮主动让出主导权，由埃尔梅罗二世人格全权执掌的拟似从者。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "analysis", "label": "Fate/Zero：从卑微学生到征服王臣子的完美成长线"},
+      {"workSlug": "el-melloi-case-files", "sectionId": "analysis", "label": "事件簿：凡人如何以洞察力在魔术贵族间立足"},
+      {"workSlug": "holy-grail-chronicle", "sectionId": "dismantling-war", "label": "大圣杯解体战争：终结四战遗恨的最终一役"}
+    ]
+  },
+  {
+    "id": "tohsaka-tokiomi",
+    "name": "远坂时臣",
+    "originalName": "遠坂時臣",
+    "bgmQuery": "遠坂時臣",
+    "aliases": ["时臣", "一切都是时臣的错", "优雅的魔术师"],
+    "roleClass": "第四次御主 · 远坂家第五代家主",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "远坂家",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero", "holy-grail-chronicle", "fsn-hf"],
+    "trueIdentity": "凛与樱的生父，将魔术师荣耀与抵达根源视作至高使命的传统贵族。为不浪费两个女儿的魔术才能而将樱过继给间桐家（但并不知晓间桐脏砚残忍的虫仓折磨方式），凭借「世界第一条蛇蜕下的化石」召唤出最强从者吉尔伽美什。",
+    "fateArc": "自诩步步优雅、胜券在握，却因骨子里的魔术师傲慢未能察觉最信任的弟子言峰绮礼内心的觉醒，也未能看穿英雄王对其“无趣平庸”的厌倦，最终在自家地下室死于亲手送给绮礼的阿佐特剑下。",
+    "variants": [
+      {"form": "第四次战争远坂时臣", "work": "Fate/Zero", "note": "型月“传统正统魔术师思维”的最佳样本：并非单纯坏人，而是把家族魔术传承凌驾于常识伦理之上的悲剧父亲。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "analysis", "label": "Fate/Zero：远坂时臣为何代表正统魔术师的必然盲区"},
+      {"workSlug": "fate-zero", "sectionId": "details", "label": "细节考据：时臣真的知道间桐家虫仓真相吗？"}
+    ]
+  },
+  {
+    "id": "kayneth",
+    "name": "肯尼斯·埃尔梅罗·阿其波卢德",
+    "originalName": "ケイネス・エルメロイ・アーチボルト",
+    "bgmQuery": "ケイネス・エルメロイ・アーチボルト",
+    "aliases": ["肯主任", "时钟塔降灵科君主", "月灵髓液"],
+    "roleClass": "第四次御主 · 时钟塔君主",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "时钟塔 · 埃尔梅罗派",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero", "el-melloi-case-files"],
+    "trueIdentity": "时钟塔九代名门天才魔术师、降灵科君主、韦伯的导师，带着未婚妻索拉与圣遗物本欲召唤征服王却被韦伯截胡，遂改召爱尔兰光辉之貌迪卢木多。",
+    "fateArc": "本以为圣杯战争是一场高贵魔术师的荣誉决斗，却被卫宫切嗣一记“整栋酒店定向爆破”与「起源弹」彻底击碎魔术回路与贵族尊严。最终为救未婚妻签下自我契约，被切嗣利用契约漏洞冷血狙杀，成为四战中“旧魔术贵族遇上现代冷酷暗杀者”的最惨烈注脚。",
+    "variants": [
+      {"form": "第四次战争肯尼斯", "work": "Fate/Zero & 事件簿回忆", "note": "生前看似傲慢，死后在《事件簿》中被揭露其实对学生怀有真挚魔术师担当，是韦伯一生无法抹去的阴影。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "outline", "label": "Fate/Zero：酒店爆破与自我契约漏洞的冷血猎杀"}
+    ]
+  },
+  {
+    "id": "uryuu-ryuunosuke",
+    "name": "雨生龙之介",
+    "originalName": "雨生龍之介",
+    "bgmQuery": "雨生龍之介",
+    "aliases": ["龙之介", "连环杀手"],
+    "roleClass": "第四次御主 · 愉悦杀人魔",
+    "group": "fuyuki_masters",
+    "groupLabel": "冬木本传 · 御主与人类",
+    "faction": "无所属（Caster 组）",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero"],
+    "trueIdentity": "毫无魔术知识的现代连环杀人犯，出于猎奇按古书血祭意外召唤出同频的疯癫从者吉尔·德·莱斯。",
+    "fateArc": "在全员背负沉重理想与政治野心的第四次圣杯战争中，他以最纯粹、最荒诞的“赞美鲜血与神明之恶”与 Caster 构成最默契也最疯狂的搭档，成为逼迫正派阵营暂时停战联手清剿的“海魔事件”催化剂，最终在河岸大笑时被切嗣远程狙杀。",
+    "variants": [
+      {"form": "第四次战争雨生龙之介", "work": "Fate/Zero", "note": "零魔术师执念却最“快乐”的御主，反衬出其余六组御主的压抑与扭曲。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "outline", "label": "Fate/Zero：未远川海魔讨伐战与邪恶纯粹性的对照"}
+    ]
+  },
+  {
+    "id": "artoria-pendragon",
+    "name": "阿尔托莉雅·潘德拉贡",
+    "originalName": "アルトリア・ペンドラゴン",
+    "bgmQuery": "アルトリア・ペンドラゴン",
+    "aliases": ["Saber", "呆毛王", "骑士王", "亚瑟王", "蓝呆", "黑呆", "Saber Alter", "狮子王"],
+    "roleClass": "Saber（骑士王）· 亦含 Alter / 枪阶狮子王变体",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "圆桌骑士 / 卫宫家",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-fate", "fate-zero", "fsn-ubw", "fsn-hf", "fate-grand-order", "fate-apocrypha", "el-melloi-case-files", "emiya-gohan-carnival", "canon-factcheck-errata"],
+    "trueIdentity": "拔出选王之剑、隐瞒女性身份以“完美之王”统治不列颠十年的传奇亚瑟王。在剑栏之丘濒死之际与「世界（阿赖耶识）」签下生前契约：以死后成为守护者为代价，跨越时空降临圣杯战争以求“重选更有资格的王、抹去不列颠灭亡”。",
+    "fateArc": "因契约特殊性，她是唯一保留四战完整记忆进入五战的“活体英灵”。在 Zero 遭切嗣冷遇与王者之宴否定而几近崩溃；在 Fate 线被士郎的包容唤醒“身为人类的骄傲”，放弃改写历史安然赴死，终在理想乡阿瓦隆等来跨越永恒寻找她的士郎；在 HF 线则被黑影吞噬化作冷酷无情的黑化 Saber Alter，展现了绝对王权的暴虐一面。",
+    "variants": [
+      {"form": "阿尔托莉雅〔Saber〕（蓝呆本传）", "work": "Zero / FSN 三线 / 卫宫饭", "note": "持誓约胜利之剑（Excalibur）的生前契约体，正史主轴核心。"},
+      {"form": "阿尔托莉雅〔Alter〕（黑呆）", "work": "FSN Heaven's Feel / FGO First Order", "note": "被圣杯黑泥吞噬反转后的暴君形态，魔力放出无限制爆发，在 HF III 与 Rider 奉献史诗级决战。"},
+      {"form": "狮子王（枪阶阿尔托莉雅）", "work": "FGO 剧场版《神圣圆桌领域卡美洛》", "note": "剑栏之丘未归还圣剑、长期持有圣枪伦戈米尼亚德导致彻底神灵化的平行分支，试图用“圣拔”冻结人类灵魂。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "analysis", "label": "Fate/Zero：王者之宴——骑士王为何被征服王与英雄王联手拷问"},
+      {"workSlug": "fsn-fate", "sectionId": "analysis", "label": "Fate线：从否定过去到在阿瓦隆重逢的完整救赎"},
+      {"workSlug": "fsn-hf", "sectionId": "details", "label": "HF线：黑呆为何在决战时刻对士郎有一瞬迟疑"},
+      {"workSlug": "fate-grand-order", "sectionId": "analysis", "label": "卡美洛：当亚瑟王变成失去人性的女神“狮子王”"}
+    ]
+  },
+  {
+    "id": "emiya-archer",
+    "name": "英灵卫宫（Archer / 红A）",
+    "originalName": "エミヤ",
+    "bgmQuery": "エミヤ",
+    "aliases": ["红A", "Archer", "无铭", "卫宫", "核弹剑仙未来体"],
+    "roleClass": "Archer · 阿赖耶识守护者",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "抑止力守护者 / 远坂凛从者",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-ubw", "fsn-fate", "fsn-hf", "fate-extra-last-encore", "prisma-illya", "emiya-gohan-carnival", "canon-factcheck-errata"],
+    "trueIdentity": "来自某条近似 Fate 线的未来平行世界的卫宫士郎。为了拯救眼前即将殒命的百人，他与世界（阿赖耶识）签下死后契约成为“守护者”，却沦为无限次被召唤至历史灾厄现场执行大屠杀的清道夫，连生前也被曾拯救过的人们背叛绞死。",
+    "fateArc": "因持有远坂凛救活少年士郎时留下的红宝石吊坠作为逆向圣遗物，跨越时空被召唤回 2004 年的冬木。UBW 线中他试图斩杀年轻的自己以制造时空悖论结束永恒折磨，却在与士郎的死斗中找回了最初仰望星空时的炙热，临别留下“凛，士郎就拜托你了”的名台词；HF 线中他主动放下执念，舍身将自己的左臂移植给濒死的士郎，亲手托起了与自己截然不同的未来。",
+    "variants": [
+      {"form": "第五次 Archer 英灵卫宫（红A）", "work": "FSN 三线（核心高光在 UBW 与 HF）", "note": "UBW 灵魂对决主角；HF 献出麒麟臂成就士郎九命原典。"},
+      {"form": "月面无铭（Nameless）", "work": "Fate/EXTRA 系列", "note": "与 Moon Cell 签约的代表“所有无名正义英雄”的象征，性格比本传红A更释然温和。"},
+      {"form": "魔伊线职阶卡形态 & 卫宫士郎本体对照", "work": "魔法少女☆伊莉雅", "note": "美游线士郎正是通过梦幻召唤同步了英灵卫宫的无限剑制。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-ubw", "sectionId": "analysis", "label": "UBW线：红A的绝望、悖论杀机与重新找回初心"},
+      {"workSlug": "fsn-ubw", "sectionId": "details", "label": "UBW细节：从第0话起埋下的七处红A身份伏笔"},
+      {"workSlug": "fsn-hf", "sectionId": "details", "label": "HF线：红A献臂——最温柔也最残酷的自我传承"}
+    ]
+  },
+  {
+    "id": "gilgamesh",
+    "name": "吉尔伽美什",
+    "originalName": "ギルガメッシュ",
+    "bgmQuery": "ギルガメッシュ",
+    "aliases": ["金闪闪", "英雄王", "贤王", "最古之王", "王财", "幼闪"],
+    "roleClass": "Archer（暴君）/ Caster（贤王）",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "乌鲁克 / 第四&五次圣杯战争",
+    "debutWork": "fsn-fate",
+    "works": ["fate-zero", "fsn-fate", "fsn-ubw", "fsn-hf", "fate-grand-order", "fate-strange-fake", "prisma-illya", "fate-extra-last-encore", "canon-factcheck-errata"],
+    "trueIdentity": "人类最古老史诗的主角、三分之二为神、三分之一为人的苏美尔乌鲁克第五代国王。宝库「王之财宝」收藏着人类一切宝具原典，并持有切裂世界的对界宝具「乖离剑·Ea」。",
+    "fateArc": "横跨整个 Fate 宇宙的终极坐标人物：在 Zero 与 FSN 中作为高傲暴君形态受肉现世十年，因蔑视现代人类的庸碌与冗杂，企图用黑泥“筛选”全人类，却分别因轻敌或大意在 Fate 线败于阿瓦隆、UBW 线被无限剑制克制、HF 线惨遭黑樱吞噬；在 FGO《巴比伦尼亚》中以历经失友与寻草沧桑的「贤王 Caster」形态鞠躬尽瘁守护子民，在《strange Fake》则迎来与唯一挚友恩奇都跨越四千年的巅峰重逢。",
+    "variants": [
+      {"form": "暴君弓阶吉尔伽美什（Archer）", "work": "Zero / FSN 三线 / strange Fake", "note": "全盛傲慢姿态，实力冠绝常规从者，唯一致命弱点是对“杂修”的绝对轻敌。"},
+      {"form": "贤王术阶吉尔伽美什（Caster）", "work": "FGO 绝对魔兽战线巴比伦尼亚", "note": "封印乖离剑、以过劳死般的毅力统率人类凡人对抗神代魔兽的巅峰人格形态。"},
+      {"form": "幼年吉尔伽美什（幼闪）", "work": "Hollow Ataraxia / 魔法少女伊莉雅", "note": "尚未变得暴虐前的清澈明君少年形态。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "analysis", "label": "Fate/Zero：王者之宴与英雄王为何点醒言峰绮礼"},
+      {"workSlug": "fsn-ubw", "sectionId": "analysis", "label": "UBW线：赝品胜过正品的逻辑——为何无限剑制天克王财"},
+      {"workSlug": "fate-grand-order", "sectionId": "analysis", "label": "巴比伦尼亚：从暴君到“人类决别神代”的贤王弧光"},
+      {"workSlug": "fate-strange-fake", "sectionId": "analysis", "label": "strange Fake：与唯一挚友恩奇都的四千年重逢"}
+    ]
+  },
+  {
+    "id": "cu-chulainn",
+    "name": "库·丘林",
+    "originalName": "クー・フーリン",
+    "bgmQuery": "クー・フーリン",
+    "aliases": ["大狗", "Lancer", "枪哥", "光之子", "C狗", "幸运E"],
+    "roleClass": "Lancer（爱尔兰光之子）/ Caster",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "第五次圣杯战争 / 圣堂教会（被夺契约）",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-fate", "fsn-ubw", "fsn-hf", "hollow-ataraxia", "fate-grand-order", "emiya-gohan-carnival", "fate-extra-last-encore"],
+    "trueIdentity": "凯尔特神话阿尔斯特最强英雄“库兰的猛犬”，师从影之国女王斯卡哈，持有逆转因果的必中魔枪「刺穿死棘之枪（Gáe Bolg）」并精通卢恩魔术。本应由巴泽特召唤，却因言峰绮礼暗算原御主被迫为鄙夷之人效力。",
+    "fateArc": "虽然在圈内以“自古枪兵幸运E”闻名，实则是第五次战争中最顶天立地的真正侠客：Fate 线为给士郎争取逃生机会独战吉尔伽美什半日不倒；UBW 线在被令咒逼迫自尽后凭战斗续行反杀言峰绮礼、救下凛并放火烧毁据点潇洒退场；FGO 序章中更以 Caster 职阶独自守望燃烧的冬木并助迦勒底讨伐黑呆。",
+    "variants": [
+      {"form": "第五次 Lancer 库·丘林", "work": "FSN 三线 / HA / 卫宫饭", "note": "全能近战猛将，重义轻生，在三条线分别展现出绝佳侠义风骨。"},
+      {"form": "Caster 库·丘林（C狗）", "work": "FGO First Order 序章", "note": "以卢恩魔术师身份降临的罕见形态，背负奥丁权能的隐秘伏笔。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-ubw", "sectionId": "details", "label": "UBW高光：被逼自尽后反杀绮礼的真男人退场"},
+      {"workSlug": "fate-grand-order", "sectionId": "outline", "label": "FGO First Order：特异点F唯一站到最后的 Caster 盟友"}
+    ]
+  },
+  {
+    "id": "medusa",
+    "name": "美杜莎",
+    "originalName": "メドゥーサ",
+    "bgmQuery": "メドゥーサ",
+    "aliases": ["R姐", "Rider", "戈耳工", "石化魔眼"],
+    "roleClass": "Rider · 希腊神话戈耳工三姐妹幼妹",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "间桐樱从者",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-hf", "fsn-fate", "fsn-ubw", "hollow-ataraxia", "emiya-gohan-carnival", "fate-grand-order"],
+    "trueIdentity": "原本是受神明忌妒与诅咒、最终在绝望中沦为怪物的希腊女神美杜莎，拥有石化魔眼「Cybele」与天马宝具「骑英之缰绳」。其真正御主始终是间桐樱，只是樱把控制权转交给了慎二。",
+    "fateArc": "在 Fate 与 UBW 线因慎二的无能早早退场；在 HF 线中迎来惊天翻身——她从樱身上看到了当年同样被世界孤立、濒临怪物化的自己，誓死效忠樱。在剧场版终章中与士郎默契配合，以极速锁链与魔眼正面击溃黑化 Saber Alter，缔造动画影史级打戏，并在战后留在樱与士郎身边迎接温暖的每一天。",
+    "variants": [
+      {"form": "第五次 Rider 美杜莎（R姐）", "work": "FSN 三线（HF核心女主角级战力）/ HA / 卫宫饭", "note": "外表冷艳实则温柔护短，与樱同病相怜。"},
+      {"form": "FGO 幼女枪兵安娜 & 怪物形态戈耳工", "work": "FGO 巴比伦尼亚", "note": "将美杜莎“尚未化魔的少女时期”与“彻底堕落后的复仇怪物”拆分为对立双面呈现，极富宿命美感。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-hf", "sectionId": "analysis", "label": "HF线：从怪物到守护神——R姐与樱的同病相怜及黑呆决战"},
+      {"workSlug": "fate-grand-order", "sectionId": "details", "label": "巴比伦尼亚：安娜与戈耳工的双生悲剧回响"}
+    ]
+  },
+  {
+    "id": "medea",
+    "name": "美狄亚",
+    "originalName": "メディア",
+    "bgmQuery": "メディア",
+    "aliases": ["C妈", "Caster", "背叛的魔女", "万符必应破戒"],
+    "roleClass": "Caster · 神代魔术师",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "柳洞寺组（葛木宗一郎）",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-ubw", "fsn-fate", "fsn-hf", "hollow-ataraxia", "emiya-gohan-carnival"],
+    "trueIdentity": "希腊神话科尔基斯公主，被爱神操纵爱上伊阿宋、背叛祖国又惨遭抛弃的“背叛的魔女”。魔术水平直逼神代，拥有强制解除任何魔术契约的宝具「万符必应破戒（Rule Breaker）」。",
+    "fateArc": "第五次战争中第一个杀掉冷酷原御主、在濒死之际被冷漠教师葛木宗一郎无条件收留的违规者。她在 UBW 线中以高超计谋夺取 Saber 与圣杯控制权，看似是全篇最阴狠的反派，实则内心唯一的愿望极其卑微——只是想在温暖的家里做葛木宗一郎的普通妻子，直到挡在爱人面前死在万箭齐发之下。",
+    "variants": [
+      {"form": "第五次 Caster 美狄亚（C妈）", "work": "FSN 三线（UBW前半主反派）/ HA / 卫宫饭", "note": "全作唯一自己违规召唤从者（佐佐木小次郎）的绝顶神代魔术师。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-ubw", "sectionId": "outline", "label": "UBW线：美狄亚的完美夺杯布局与卑微的“妻子梦”"}
+    ]
+  },
+  {
+    "id": "heracles",
+    "name": "赫拉克勒斯",
+    "originalName": "ヘラクレス",
+    "bgmQuery": "ヘラクレス",
+    "aliases": ["B叔", "Berserker", "海格力斯", "十二试炼"],
+    "roleClass": "Berserker · 希腊最强半神大英雄",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "爱因兹贝伦（伊莉雅从者）",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-fate", "fsn-ubw", "fsn-hf", "fate-strange-fake", "hollow-ataraxia"],
+    "trueIdentity": "宙斯之子、希腊神话最负盛名的全能大英雄，本具备除 Caster 外全部六职阶的顶尖适性，却被爱因兹贝伦强行套上狂化枷锁以 Berserker 现界，持有「十二试炼（God Hand）」——需用十二种不同高阶攻击才能彻底斩杀。",
+    "fateArc": "即便理智被狂化烧毁，他仍以本能将孤苦的伊莉雅视作自己必须守护的孩子：UBW 线中为护伊莉雅强撑天之锁挣脱神性束缚；HF 线中虽被黑泥吞噬失去双眼与理智，仍在面对继承红A左臂、挥出“射杀百头”的士郎时于最后一瞬恢复清明，将妹妹托付给了卫宫士郎。",
+    "variants": [
+      {"form": "第五次 Berserker 赫拉克勒斯（B叔）", "work": "FSN 三线", "note": "全作最具压迫感的终极战力壁垒，也是最温柔的无言守护者。"},
+      {"form": "扭曲复仇者阿尔喀德斯（Alcides）", "work": "Fate/strange Fake", "note": "原本以理智满载的真 Archer 形态降临雪原市，却遭御主用三划令咒与黑泥强行扭曲成憎恶神明的 Avenger 复仇者。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-hf", "sectionId": "details", "label": "HF线：九命原典·射杀百头与大英雄最后的托付"},
+      {"workSlug": "fate-strange-fake", "sectionId": "analysis", "label": "strange Fake：从真Archer堕落为阿尔喀德斯的异变考据"}
+    ]
+  },
+  {
+    "id": "sasaki-kojirou",
+    "name": "佐佐木小次郎",
+    "originalName": "佐々木小次郎",
+    "bgmQuery": "佐々木小次郎",
+    "aliases": ["门卫", "柳洞寺门卫", "燕返", "伪Assassin"],
+    "roleClass": "伪 Assassin · 无名剑客",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "柳洞寺组（美狄亚从者）",
+    "debutWork": "fsn-fate",
+    "works": ["fsn-ubw", "fsn-fate", "fsn-hf", "hollow-ataraxia"],
+    "trueIdentity": "并非真实存在的历史人物，而是美狄亚违规召唤时以“佐佐木小次郎”之传说为模板，从英灵座外招来的一名仅凭凡人之躯将剑技磨炼至“多重次元曲折现象（接近第二魔法领域）·燕返”的无名日本农夫剑客。",
+    "fateArc": "被束缚在柳洞寺山门无法离开，却毫不在意圣杯与魔术阴谋，一生唯求一场畅快淋漓的剑术死斗。UBW 线末段与 Saber 在山门月下展开纯净剑客对决，惜败于刀刃微缺；HF 线则惨遭间桐脏砚作为载体破腹召出真 Assassin 咒腕哈桑。",
+    "variants": [
+      {"form": "第五次伪 Assassin 佐佐木小次郎", "work": "FSN 三线 / HA", "note": "用凡人纯剑技触摸到第二魔法门槛的传奇，象征“无名者的极致纯粹”。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-ubw", "sectionId": "details", "label": "UBW细节：燕返如何仅凭挥刀触及第二魔法边缘"}
+    ]
+  },
+  {
+    "id": "hassan-cursed-arm",
+    "name": "咒腕的哈桑",
+    "originalName": "呪腕のハサン",
+    "bgmQuery": "呪腕のハサン",
+    "aliases": ["真Assassin", "咒腕", "山中老人"],
+    "roleClass": "真 Assassin · 暗杀教团历代首领之一",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "间桐脏砚从者 / FGO 圣都反抗军",
+    "debutWork": "fsn-hf",
+    "works": ["fsn-hf", "fate-grand-order"],
+    "trueIdentity": "历代暗杀教团十九位“山中老人（哈桑·萨巴赫）”之一，将右臂替换为恶魔沙伊坦之腕，借宝具「妄想心音」直接捏碎敌人心脏。原本圣杯战争 Assassin 职阶因语源限制只能召唤历代哈桑。",
+    "fateArc": "在 HF 线中作为间桐脏砚最冷酷狡诈的猎犬，利用黑影联手暗杀了库·丘林与数位强敌，只求拥有真正属于自己的名字；而在 FGO《卡美洛》中形象彻底升华，作为保护难民、对抗狮子王圆桌骑士团的铁血义士赢得无数观众敬意。",
+    "variants": [
+      {"form": "HF 线暗杀猎犬咒腕哈桑", "work": "FSN Heaven's Feel", "note": "深谙弱者生存之道的致命刺客，绝不与强者正面硬碰。"},
+      {"form": "卡美洛义士咒腕哈桑", "work": "FGO 剧场版《神圣圆桌领域卡美洛》", "note": "为守护流民不惜燃尽生命直面太阳骑士高文的真英雄。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-hf", "sectionId": "outline", "label": "HF线：真Assassin破腹降临与精准狩猎战"},
+      {"workSlug": "fate-grand-order", "sectionId": "analysis", "label": "卡美洛：咒腕哈桑与山之民的信仰之战"}
+    ]
+  },
+  {
+    "id": "iskandar",
+    "name": "伊斯坎达尔（征服王）",
+    "originalName": "イスカンダル",
+    "bgmQuery": "イスカンダル",
+    "aliases": ["大帝", "征服王", "亚历山大大帝", "Rider"],
+    "roleClass": "Rider · 马其顿征服王",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "第四次战争韦伯组",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero", "el-melloi-case-files"],
+    "trueIdentity": "历史上横跨欧亚非三洲的马其顿帝国亚历山大大帝，宝具「王之军势（Ionioi Hetairoi）」将生前数万忠臣的灵魂化为固有结界共同现世。渴望获得肉体再次向世界尽头的大洋发起征服。",
+    "fateArc": "《Fate/Zero》整部压抑悲剧中唯一如烈日般豪迈的存在。王者之宴上痛批阿尔托莉雅自我牺牲的孤王之道；终战前明知不敌吉尔伽美什的乖离剑，仍以全部尊严率军冲锋，并册封哭泣的韦伯为自己的臣子，其背影直接塑造了此后二十年的君主·埃尔梅罗二世。",
+    "variants": [
+      {"form": "第四次 Rider 征服王伊斯坎达尔", "work": "Fate/Zero & 事件簿回忆", "note": "哪怕已经退场十年，他的意志依然驱动着整个《事件簿》的剧情内核。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "analysis", "label": "Fate/Zero：王者之宴与“王必须贪婪地引领臣民”的霸道哲学"},
+      {"workSlug": "el-melloi-case-files", "sectionId": "analysis", "label": "事件簿：征服王的背影如何跨越十年指引埃尔梅罗二世"}
+    ]
+  },
+  {
+    "id": "diarmuid",
+    "name": "迪卢木多·奥迪那",
+    "originalName": "ディルムッド・オディナ",
+    "bgmQuery": "ディルムッド・オディナ",
+    "aliases": ["刷子", "Lancer", "光辉之貌", "双枪骑士"],
+    "roleClass": "Lancer · 费奥纳骑士团第一勇士",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "第四次战争肯尼斯组",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero"],
+    "trueIdentity": "凯尔特神话费奥纳骑士团的英俊双枪骑士，脸带魅惑女性的魔痣，生前因与主君未婚妻私奔抱憾终身，降临四战唯愿以绝对忠诚侍奉一位主君、光明正大地决斗。",
+    "fateArc": "与阿尔托莉雅惺惺相惜，甚至在海魔战中主动折断破魔红蔷薇助她施放誓约胜利之剑；却因魅惑魔痣导致肯尼斯的未婚妻索拉移情，又遭卫宫切嗣以人质威逼肯尼斯下达自尽令咒。他在绝望与悲愤中发出诅咒圣杯的血泪遗言，令阿尔托莉雅与切嗣的裂痕彻底不可弥合。",
+    "variants": [
+      {"form": "第四次 Lancer 迪卢木多", "work": "Fate/Zero", "note": "“自古枪兵幸运E”梗的直接缔造者，骑士荣誉在现代冷血战争中粉碎的象征。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "outline", "label": "Fate/Zero：迪卢木多血泪自尽——骑士道与切嗣主义的彻底决裂"}
+    ]
+  },
+  {
+    "id": "lancelot",
+    "name": "兰斯洛特",
+    "originalName": "ランスロット",
+    "bgmQuery": "ランスロット",
+    "aliases": ["长江", "长江骑士", "黑骑士", "湖上骑士", "狂兰"],
+    "roleClass": "Berserker（四战狂兰）/ Saber（FGO 剑兰）",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "圆桌骑士 / 第四次战争间桐雁夜组",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero", "fate-grand-order", "fsn-fate"],
+    "trueIdentity": "圆桌骑士团最强武者“湖上骑士”，亚瑟王最信赖的挚友。因与王后桂妮薇儿发生不伦之恋引发圆桌内战与不列颠覆灭，却因亚瑟王非但未加责罚反倒宽恕祝福他，令其陷入无尽自我厌恶与赎罪渴望，主动坠入狂化化作黑骑士。",
+    "fateArc": "四战中被黑雾掩面、手握万般武器皆化宝具「骑士不徒手而亡」，疯狂追杀阿尔托莉雅只求死在吾王剑下接受审判。终局头盔碎裂露出真容的一刻，阿尔托莉雅心神彻底崩塌，成为她执着于抹消自身为王历史的直接导火索。在 FGO《卡美洛》中以理智的 Saber 形态再临，最终违抗狮子王守护正义。",
+    "variants": [
+      {"form": "第四次 Berserker 兰斯洛特（狂兰）", "work": "Fate/Zero", "note": "全篇压迫感最强的堕落骑士，渴望被王裁决的悲剧化身。"},
+      {"form": "Saber 兰斯洛特（剑兰）", "work": "FGO 卡美洛", "note": "重归理智的圆桌最强剑士，在忠诚与良知之间做出艰难反叛。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "analysis", "label": "Fate/Zero：头盔碎裂瞬间——为何亚瑟王的宽恕反而逼疯了兰斯洛特"}
+    ]
+  },
+  {
+    "id": "gilles-de-rais",
+    "name": "吉尔·德·莱斯",
+    "originalName": "ジル・ド・レェ",
+    "bgmQuery": "ジル・ド・レェ",
+    "aliases": ["元帅", "蓝胡子", "Caster"],
+    "roleClass": "Caster · 法国堕落元帅",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "第四次战争雨生龙之介组",
+    "debutWork": "fate-zero",
+    "works": ["fate-zero", "fate-apocrypha"],
+    "trueIdentity": "百年战争中曾与圣女贞德并肩作战的法国元帅。贞德被教会与盟友背叛处以火刑后，他信仰彻底崩塌，堕入黑魔术与虐杀幼童的深渊，手持魔导书「螺湮城教本」向神明挑衅。",
+    "fateArc": "四战中将金发持剑的阿尔托莉雅错认为复活的圣女贞德，疯狂试图用最极致的恶行唤回“真正的贞德”。在未远川召唤出遮天海魔，最终被阿尔托莉雅的誓约胜利之剑净化，临死在耀眼金光中仿佛重见圣女背影。",
+    "variants": [
+      {"form": "第四次 Caster 吉尔·德·莱斯", "work": "Fate/Zero", "note": "痴狂堕落却对圣女怀有扭曲执念的悲剧恶役，与《Apocrypha》真正的贞德形成跨作呼应。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-zero", "sectionId": "outline", "label": "Fate/Zero：错认阿尔托莉雅为贞德的未远川海魔之夜"}
+    ]
+  },
+  {
+    "id": "angra-mainyu",
+    "name": "安格拉·曼纽（此世全部之恶）",
+    "originalName": "アンリマユ",
+    "bgmQuery": "アンリマユ",
+    "aliases": ["安哥拉曼纽", "此世全部之恶", "小安", "Avenger", "黑圣杯污染源"],
+    "roleClass": "Avenger · 第三次圣杯战争违规从者",
+    "group": "fuyuki_servants",
+    "groupLabel": "冬木本传 · 核心从者",
+    "faction": "冬木黑圣杯核心",
+    "debutWork": "fsn-hf",
+    "works": ["holy-grail-chronicle", "fsn-hf", "hollow-ataraxia", "fate-zero", "canon-factcheck-errata"],
+    "trueIdentity": "本是古波斯一个连名字都未留下的普通青年，被村人强行选中刻满诅咒、囚禁虐待，作为“世界一切邪恶的替罪羊”死去。第三次圣杯战争被爱因兹贝伦误当成琐罗亚斯德教恶神召唤，第四天即弱小败亡，灵魂吸入大圣杯后将人类赋予他的“愿恶存在”的诅咒与万能许愿机制结合，彻底污染了冬木大圣杯。",
+    "fateArc": "他是贯穿第三、第四、第五次圣杯战争全部悲剧的真正元凶，却在本体上极其悲悯讽刺：他本身只是最弱的凡人，在 HF 线中企图借间桐樱的子宫作为人类“此世全部之恶”真正诞生，而被卫宫士郎与言峰绮礼的冲突所截断；在《hollow ataraxia》中借士郎之形度过温柔四日，展现出对人类爱恨交织的赤裸本心。",
+    "variants": [
+      {"form": "黑泥污染核心 / 无名青年小安（Avenger）", "work": "圣杯前史 / HF / Hollow Ataraxia", "note": "HF 线揭示其作为大圣杯灾厄的机制，HA 补完其作为鲜活人格的救赎与告别。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "holy-grail-chronicle", "sectionId": "third-war-divergence", "label": "第三次战争：一个最弱的凡人如何污染整座大圣杯"},
+      {"workSlug": "hollow-ataraxia", "sectionId": "analysis", "label": "Hollow Ataraxia：剥开黑泥后“此世全部之恶”的真实灵魂"}
+    ]
+  },
+  {
+    "id": "gray",
+    "name": "格蕾",
+    "originalName": "グレイ",
+    "bgmQuery": "グレイ",
+    "aliases": ["小灰", "守墓人", "圣枪持有者"],
+    "roleClass": "内弟子 · 圣枪伦戈米尼亚德封印持有者",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "时钟塔 · 埃尔梅罗教室",
+    "debutWork": "el-melloi-case-files",
+    "works": ["el-melloi-case-files"],
+    "trueIdentity": "不列颠布莱克莫尔墓地守墓人村落为复活亚瑟王而刻意培育的灵体化容器。随着村落仪式的推进，她的容貌逐渐变得与阿尔托莉雅·潘德拉贡一模一样，手持由魔术礼装「亚德」封印的圣枪伦戈米尼亚德。",
+    "fateArc": "厌恶自己逐渐丧失原本面孔的恐惧，却被埃尔梅罗二世收为内弟子并尊重她“作为格蕾自己而非亚瑟王容器”的人格，两人建立起超越师徒的深厚信任，在魔眼收集列车等诡谲事件中守护着笨拙的导师。",
+    "variants": [
+      {"form": "埃尔梅罗二世内弟子格蕾", "work": "君主·埃尔梅罗二世事件簿", "note": "型月著名的“亚瑟脸”背后竟藏着严谨而沉重的魔术灵体化设定。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "el-melloi-case-files", "sectionId": "details", "label": "事件簿细节：格蕾为何拥有亚瑟王的容貌与圣枪"}
+    ]
+  },
+  {
+    "id": "jeanne-darc",
+    "name": "贞德",
+    "originalName": "ジャンヌ・ダルク",
+    "bgmQuery": "ジャンヌ・ダルク",
+    "aliases": ["白贞", "村姑", "圣女", "Ruler"],
+    "roleClass": "Ruler · 圣杯大战裁定者",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "大圣杯裁定者（Apocrypha）",
+    "debutWork": "fate-apocrypha",
+    "works": ["fate-apocrypha", "fate-zero", "fate-grand-order"],
+    "trueIdentity": "百年战争奥尔良圣女，生前遭背叛火刑仍无丝毫怨恨，因此具备无欲无求、裁决圣杯战争的特殊职阶 Ruler 适性。在《Fate/Apocrypha》中因非常规的 7v7 圣杯大战被大圣杯自动召唤，凭依于法国少女蕾蒂希娅之躯现界。",
+    "fateArc": "面对试图借助无污染大圣杯发动第三法、将全人类灵魂物质化“强制消灭罪恶”的天草四郎，贞德坚定捍卫人类虽然丑陋却仍能凭自由意志走向美好的尊严。在见证人造人齐格成长为独立灵魂的过程中收获超越圣女职责的爱恋，并在世界尽头的里侧等待了无数岁月，终与化龙的齐格重逢。",
+    "variants": [
+      {"form": "Ruler 贞德（白贞）", "work": "Fate/Apocrypha / FGO", "note": "圣洁坚韧的裁定者，与 Zero 中吉尔·德·莱斯的疯狂记忆形成正本清源对照。"},
+      {"form": "区分实体：贞德〔Alter〕（黑贞）", "work": "FGO 衍生（仅做去重区分）", "note": "黑贞并非贞德本人黑化，而是吉尔·德·莱斯向圣杯许愿凭空捏造出的复仇幻想体，切勿混为一谈！"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-apocrypha", "sectionId": "analysis", "label": "Apocrypha：贞德 vs 天草四郎——自由意志与强制救赎的伦理之辩"}
+    ]
+  },
+  {
+    "id": "sieg",
+    "name": "齐格",
+    "originalName": "ジーク",
+    "bgmQuery": "ジーク",
+    "aliases": ["齐格君", "人造人", "齐格飞心脏继承者"],
+    "roleClass": "人造人御主 · 龙心融合体",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "黑方脱离者 / 贞德阵营",
+    "debutWork": "fate-apocrypha",
+    "works": ["fate-apocrypha"],
+    "trueIdentity": "尤格多米雷尼亚家族制造的无数消耗品魔力电池人造人之一，生而无名却萌发出渴望活下去的自我意识。逃亡中濒死之际，黑方 Saber 齐格飞主动挖出自己的屠龙英雄心脏移植给他，赐予他生命与变身之力。",
+    "fateArc": "从一无所有的空白人造人，在阿斯托尔福的善意、齐格飞的遗志与贞德的信念感召下，逐步懂得什么是人的渴望与抉择。终局为了彻底带走已启动的大圣杯不令人类失去未来，他承受龙化诅咒化作邪龙法夫纳，孤身携大圣杯飞入世界里侧，在漫长等待后迎来贞德的赴约。",
+    "variants": [
+      {"form": "《Apocrypha》主角齐格", "work": "Fate/Apocrypha", "note": "承受全剧最多争议也背负着“替齐格飞与无数人造人活下去”的核心隐喻。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-apocrypha", "sectionId": "outline", "label": "Apocrypha：人造人齐格的诞生、决战迦尔纳与携杯入里侧"}
+    ]
+  },
+  {
+    "id": "amakusa-shirou",
+    "name": "天草四郎时贞",
+    "originalName": "天草四郎時貞",
+    "bgmQuery": "天草四郎時貞",
+    "aliases": ["言峰四郎", "天草", "红方幕后黑手"],
+    "roleClass": "Ruler · 第三次圣杯战争受肉幸存者",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "红方实际掌控者",
+    "debutWork": "fate-apocrypha",
+    "works": ["fate-apocrypha", "holy-grail-chronicle"],
+    "trueIdentity": "日本江户时代岛原之乱起义少年领袖。在 Apocrypha 平行时间线的第三次圣杯战争中被爱因兹贝伦违规以 Ruler 召唤，趁大圣杯被劫走之际以圣杯魔力受肉存活六十年，化名“言峰四郎”潜伏教会，策划了罗马尼亚的 7v7 圣杯大战。",
+    "fateArc": "与黑圣杯的毁灭不同，他怀抱着绝对无私而危险的“圣人式救世愿景”：用未受污染的大圣杯对全人类发动第三法「天之杯」，将所有人类灵魂物质化为不老不死、无欲无争的高维存在，借此永绝罪恶与饥荒——代价是全人类从此停滞失去演化可能（必然沦为剪定事象）。",
+    "variants": [
+      {"form": "第三次受肉 Ruler 天草四郎", "work": "Fate/Apocrypha", "note": "与言峰绮礼的“愉悦之恶”相反，天草代表“剥夺自由的绝对之善”的哲学困境。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-apocrypha", "sectionId": "analysis", "label": "Apocrypha：天草四郎的第三法全人类救赎为何是温柔的末日"},
+      {"workSlug": "holy-grail-chronicle", "sectionId": "third-war-divergence", "label": "第三次战争分叉：召唤天草四郎如何改写整条时间线"}
+    ]
+  },
+  {
+    "id": "mordred",
+    "name": "莫德雷德",
+    "originalName": "モードレッド",
+    "bgmQuery": "モードレッド",
+    "aliases": ["小莫", "叛逆骑士", "红Saber"],
+    "roleClass": "Saber · 圆桌叛逆骑士",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "红方（狮子劫界离组）/ 圆桌骑士",
+    "debutWork": "fate-apocrypha",
+    "works": ["fate-apocrypha", "fate-grand-order", "fsn-fate"],
+    "trueIdentity": "摩根勒菲利用亚瑟王基因制造的克隆人造人“儿子”，因亚瑟王拒绝将其承认为王位继承人而由崇拜转为炽烈憎恨，最终在剑栏之丘与父王同归于尽。许愿想向圣杯挑战拔出选王之剑。",
+    "fateArc": "在《Apocrypha》中遇上最契合的死灵魔术师御主狮子劫界离，两人在并肩作战中彼此填补了失去女儿与渴望父爱的空洞。莫德雷德最终领悟到自己想要的从来不是王位，而只是渴望分担那位孤独父王肩上的沉重苦难，在击溃塞弥拉弥斯后含笑抽完最后一口烟消散。",
+    "variants": [
+      {"form": "红方 Saber 莫德雷德", "work": "Fate/Apocrypha", "note": "全剧人气最高的组合之一，狮子劫与莫德雷德堪称模范主从。"},
+      {"form": "卡美洛暴走骑士莫德雷德", "work": "FGO 剧场版卡美洛", "note": "承受狮子王“暴走”祝福、执拗求认可的悲情一面。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-apocrypha", "sectionId": "details", "label": "Apocrypha高光：狮子劫与莫德雷德为何被称为全剧灵魂"}
+    ]
+  },
+  {
+    "id": "karna",
+    "name": "迦尔纳",
+    "originalName": "カルナ",
+    "bgmQuery": "カルナ",
+    "aliases": ["小太阳", "施舍的英雄", "红Lancer", "日轮之子"],
+    "roleClass": "Lancer · 印度史诗太阳神之子",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "红方 / 天草阵营",
+    "debutWork": "fate-apocrypha",
+    "works": ["fate-apocrypha", "fate-extra-last-encore"],
+    "trueIdentity": "印度史诗《摩诃婆罗多》中太阳神苏利耶之子，生来身披不毁黄金甲，性格淡漠寡言却怀有极致的忠诚与无私仁德，实力足以与吉尔伽美什比肩的顶级规格从者，持有弑神枪「日轮呀，顺从死亡」。",
+    "fateArc": "虽被天草四郎夺取契约，仍恪守英雄信义贯彻战斗到底。在《Apocrypha》第 22 话中与获得齐格飞之力的齐格展开震撼动画界的作画巅峰决战，甚至不惜剥离无敌黄金甲以燃尽一切的弑神一击致敬对手，落败后坦然称赞“不愧是我认可的对手”。",
+    "variants": [
+      {"form": "红方 Lancer 迦尔纳（小太阳）", "work": "Fate/Apocrypha", "note": "以绝对公允与超越阵营的武德征服观众的完美大英雄。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-apocrypha", "sectionId": "details", "label": "Apocrypha名场面：迦尔纳 vs 齐格——纯粹英雄气概的极致燃烧"}
+    ]
+  },
+  {
+    "id": "achilles",
+    "name": "阿喀琉斯",
+    "originalName": "アキレウス",
+    "bgmQuery": "アキレウス",
+    "aliases": ["脚后跟", "红Rider", "希腊第一快足"],
+    "roleClass": "Rider · 希腊特洛伊战争英雄",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "红方",
+    "debutWork": "fate-apocrypha",
+    "works": ["fate-apocrypha"],
+    "trueIdentity": "希腊神话最负盛名的全能战神之子，除脚踝弱点外近乎免疫非神性伤害，恩师正是黑方 Archer 喀戎。在生前选择了“短暂而耀眼的英雄人生”。",
+    "fateArc": "在《Apocrypha》中既有与恩师喀戎在空中庭院展开拳拳到肉、不掺杂任何花哨魔术的师徒宿命搏杀，又在终局为了帮挚友阿塔兰忒解脱狂化之苦而战死，并将世界级防御宝具「苍天环绕的小世界」借给阿斯托尔福扭转了最终战局。",
+    "variants": [
+      {"form": "红方 Rider 阿喀琉斯", "work": "Fate/Apocrypha", "note": "爽朗耀眼的大英雄，师徒拳战是全作最具力量感的名场面之一。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-apocrypha", "sectionId": "details", "label": "Apocrypha细节：喀戎与阿喀琉斯的师徒终极一课"}
+    ]
+  },
+  {
+    "id": "fujimaru-ritsuka",
+    "name": "藤丸立香",
+    "originalName": "藤丸立香",
+    "bgmQuery": "藤丸立香",
+    "aliases": ["咕哒夫", "咕哒", "人类最后的御主", "迦勒底御主"],
+    "roleClass": "迦勒底第 48 号御主 · 凡人拯救者",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "人理继续保障机构 · 迦勒底",
+    "debutWork": "fate-grand-order",
+    "works": ["fate-grand-order"],
+    "trueIdentity": "既无显赫魔术血统也无惊天魔术天赋的普通日本高中生，仅因极高的灵子转移适性被临时招入迦勒底凑数，却在 2015 年迦勒底爆炸惨案后成为全机构唯一存活的可行动御主。",
+    "fateArc": "与士郎极端扭曲的自我牺牲不同，藤丸立香的核心力量是“极致的共情力与平凡人绝不放弃活下去的韧性”。他与玛修一步步踏破七大特异点，赢得贤王吉尔伽美什、梅林及数百位英灵的敬重，在终局特异点靠凡人之拳直面魔术王盖提亚，夺回了被焚毁的人类未来。",
+    "variants": [
+      {"form": "FGO 动画主线藤丸立香", "work": "FGO First Order / 巴比伦尼亚 / 所罗门 / Lostroom", "note": "动画主线以男性形象为主；《卡美洛》为保持电影聚焦同样沿用藤丸立香作为见证者。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-grand-order", "sectionId": "analysis", "label": "FGO主线：为什么拯救人理的必须是“最普通的凡人”"}
+    ]
+  },
+  {
+    "id": "mash-kyrielight",
+    "name": "玛修·基列莱特",
+    "originalName": "マシュ・キリエライト",
+    "bgmQuery": "マシュ・キリエライト",
+    "aliases": ["学妹", "盾娘", "Shielder", "加拉哈德凭依体"],
+    "roleClass": "Shielder · 亚从者",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "迦勒底",
+    "debutWork": "fate-grand-order",
+    "works": ["fate-grand-order"],
+    "trueIdentity": "迦勒底通过残酷“亚从者实验”培育出的设计婴儿，原本寿命仅有 18 年。在迦勒底爆炸濒死瞬间，体内融合的圆桌洁白骑士加拉哈德将其全部灵基与盾牌宝具让渡给她，使她成为史无前例的 Shielder。",
+    "fateArc": "从不知生命意义、只在冰冷病房里听罗曼医生讲故事的少女，在随立香穿越古今特异点的旅程中学会了喜怒哀乐与守护之志。在终局时间神殿中，她顶住足以蒸发星球的「诞生之刻已至」光带化为灰烬，最终凭迦勒底野兽芙芙（凯茜帕鲁格）耗尽全部魔力得以复活，迎来真正属于人类少女的人生。",
+    "variants": [
+      {"form": "亚从者 Shielder 玛修", "work": "FGO 动画全主线", "note": "全 FGO 故事最核心的情感锚点，她的成长就是对“生命虽短但意义非凡”的最佳回答。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-grand-order", "sectionId": "analysis", "label": "终局所罗门：玛修挡下光带与芙芙“比较之兽”的奇迹"}
+    ]
+  },
+  {
+    "id": "romani-archaman",
+    "name": "罗曼尼·阿基曼（魔术王所罗门）",
+    "originalName": "ロマニ・アーキマン",
+    "bgmQuery": "ロマニ・アーキマン",
+    "aliases": ["罗曼医生", "所罗门", "魔术王", "医生", "盖提亚考据对照"],
+    "roleClass": "迦勒底医疗部门长 / 代理司令官 · 冠位术阶所罗门",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "迦勒底",
+    "debutWork": "fate-grand-order",
+    "works": ["fate-grand-order", "typemoon-cosmology", "canon-factcheck-errata"],
+    "trueIdentity": "表面上是爱吃草莓蛋糕、喜欢偷懒看网偶像的废柴医生，真实身份正是 2004 年 FGO 世界线唯一一次冬木圣杯战争中获胜的「魔术王所罗门」本人！生前作为神的傀儡从未拥有人类自由意志，夺冠后他向圣杯许下的唯一愿望竟是“变成一个普通人类”，从此以罗曼尼之名活了十年，却也因此窥见了 2016 年人理烧却的末日预兆。",
+    "fateArc": "全 Fate 系列最催泪的伏笔回收之一：十年间他强忍孤寂与恐惧独自准备对策，温和地陪伴玛修长大、指导立香渡过难关；在终局面对冒充自己躯壳的魔神王盖提亚时，他走上舞台发动第一宝具「诀别之刻已至（Ars Nova）」——将神赐予的一切彻底归还天上，连同自己存在于英灵座上的所有痕迹永久抹除，以彻底虚无换来人类重生的曙光。",
+    "variants": [
+      {"form": "凡人医生罗曼尼·阿基曼（所罗门本体）", "work": "FGO 动画全主线", "note": "真身即为圣经所罗门王；发动 Ars Nova 后连英灵座记录都被永久消除，无法再被召唤。"},
+      {"form": "区分实体：魔神王盖提亚（Beast I）", "work": "FGO 伦敦 / 终局所罗门（考据区分）", "note": "前中期顶着“魔术王所罗门”皮囊发动人理烧却的反派并非所罗门本人，而是其死后 72 柱魔神魔术式聚合诞生的怜悯之人类恶「盖提亚」！"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-grand-order", "sectionId": "analysis", "label": "终局所罗门：Ars Nova——从神之傀儡到真正凡人的伟大告别"},
+      {"workSlug": "canon-factcheck-errata", "sectionId": "analysis", "label": "实体去重核验：罗曼、所罗门与盖提亚三者的精确关系"}
+    ]
+  },
+  {
+    "id": "merlin",
+    "name": "梅林",
+    "originalName": "マーリン",
+    "bgmQuery": "マーリン",
+    "aliases": ["花之魔术师", "梦魔混血", "冠位术阶候补", "阿瓦隆家里蹲"],
+    "roleClass": "Caster（冠位魔术师候补）· 亚瑟王导师",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "阿瓦隆 / 乌鲁克客卿",
+    "debutWork": "fate-grand-order",
+    "works": ["fate-grand-order", "fsn-fate"],
+    "trueIdentity": "人类与梦魔的混血儿，教导阿尔托莉雅成长的宫廷魔术师，持有俯瞰一切“现在”的千里眼。因不具完整人类感情而被囚禁在世界尽头「阿瓦隆」的幽闭之塔内至世界终结，永远不会死去，故理论上无法进入英灵座。",
+    "fateArc": "虽然口头上总说自己“不是人类的同伴、只是喜欢人类故事圆满结局的旁观者”，却在 FGO《巴比伦尼亚》中借“乌鲁克时代自己尚未出生”的规则漏洞硬生生从阿瓦隆徒步跑到神代战场支援立香与贤王，并在终战中用满地鲜花镇压了原初之母提亚马特的泥海。",
+    "variants": [
+      {"form": "花之魔术师梅林", "work": "FGO 巴比伦尼亚 / FSN 设定背景", "note": "正是他打造了阿尔托莉雅王权背后的魔术根基，又默默见证着阿瓦隆里的重逢。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-grand-order", "sectionId": "details", "label": "巴比伦尼亚细节：梅林为什么能绕过英灵座规则现身神代？"}
+    ]
+  },
+  {
+    "id": "enkidu",
+    "name": "恩奇都",
+    "originalName": "エルキドゥ",
+    "bgmQuery": "エルキドゥ",
+    "aliases": ["小恩", "天之锁", "神造兵器", "英雄王唯一挚友"],
+    "roleClass": "Lancer · 苏美尔神造兵器",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "雪原市狼群 / 乌鲁克传说",
+    "debutWork": "fate-strange-fake",
+    "works": ["fate-strange-fake", "fate-grand-order", "canon-factcheck-errata"],
+    "trueIdentity": "众神为了制裁桀骜不驯的吉尔伽美什而用粘土捏造出的无性别神造兵器，因接触人类妓女沙姆哈特而拥有人心与优雅姿容。与吉尔伽美什激战数日夜后惺惺相惜，成为英雄王漫长一生中唯一的对等挚友，后因共斩天之公牛遭众神降罪重归泥土。",
+    "fateArc": "在《Fate/strange Fake》中被一只银狼误触法阵作为真 Lancer 召唤，与英雄王跨越四千年后在美国荒漠重逢——二人见面第一件事便是互轰「乖离剑」与「人子啊，紧系神明吧」，掀起惊天动地的喜悦对撞。在 FGO《巴比伦尼亚》中出场的则是塞入他人灵魂的“金固”，与真恩奇都形成虐心对照。",
+    "variants": [
+      {"form": "真恩奇都（Lancer）", "work": "Fate/strange Fake（2023序章 & 2026 TV）", "note": "真正的神造兵器恩奇都本人，守护御主银狼，与吉尔伽美什并立。"},
+      {"form": "区分实体：金固（Kingu）", "work": "FGO 巴比伦尼亚（考据去重）", "note": "巴比伦尼亚登场的并非恩奇都灵魂，而是提亚马特借恩奇都遗体造出的新人类「金固」，直到临终一刻这具泥土之躯的记忆才替旧友作出了最后回应。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-strange-fake", "sectionId": "analysis", "label": "strange Fake：四千年后的挚友重逢与荒漠神域对撞"},
+      {"workSlug": "fate-grand-order", "sectionId": "details", "label": "巴比伦尼亚考据：为何金固不是恩奇都却同样令人泪目"}
+    ]
+  },
+  {
+    "id": "nero-claudius",
+    "name": "尼禄·克劳狄乌斯",
+    "originalName": "ネロ・クラウディウス",
+    "bgmQuery": "ネロ・クラウディウス",
+    "aliases": ["尼禄", "红Saber", "花嫁", "蔷薇皇帝", "唔姆"],
+    "roleClass": "Saber · 罗马第五代皇帝",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "月面 SE.RA.PH（岸波白野组）",
+    "debutWork": "fate-extra-last-encore",
+    "works": ["fate-extra-last-encore"],
+    "trueIdentity": "历史上传奇与恶名交织的古罗马暴君皇帝，在型月世界观中以热爱艺术、自信璀璨、深爱子民却又孤独偏执的红衣少女形象登场，固有结界为「招荡的黄金剧场」。",
+    "fateArc": "在《Fate/EXTRA Last Encore》中，她是陪伴由亿万败者怨念聚合而成的“死面”岸波白野一层层攀登月面七层炽天之槛的炽热太阳，始终无条件礼赞“人的爱、美与前进的勇气”，成为荒凉末日赛博世界里最鲜艳的红。",
+    "variants": [
+      {"form": "EXTRA 红 Saber 尼禄", "work": "Fate/EXTRA & Last Encore", "note": "视觉上虽与阿尔托莉雅同属武内崇“亚瑟脸”系谱，但世界观设定与血统毫无关系，纯属画风彩蛋。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fate-extra-last-encore", "sectionId": "analysis", "label": "Last Encore：尼禄的黄金剧场与月面“死面”主角真相"}
+    ]
+  },
+  {
+    "id": "miyu-edelfelt",
+    "name": "美游·艾德费尔特（朔月美游）",
+    "originalName": "美遊・エーデルフェルト",
+    "bgmQuery": "美遊・エーデルフェルト",
+    "aliases": ["美游", "朔月美游", "神稚儿"],
+    "roleClass": "平行世界圣杯（神稚儿）· 魔法少女",
+    "group": "spinoffs",
+    "groupLabel": "Fate 外传 · 核心主力",
+    "faction": "魔伊组 / 平行世界卫宫家",
+    "debutWork": "prisma-illya",
+    "works": ["prisma-illya"],
+    "trueIdentity": "诞生于濒临死寂的平行世界“朔月家”的天然奇迹圣杯「神稚儿」，被平行世界的卫宫切嗣收养，成为美游线卫宫士郎视为生命的义妹。",
+    "fateArc": "面对恩兹华斯家族企图牺牲她以拯救濒死世界的冷酷大义，哥哥卫宫士郎毅然举剑对抗全世界，并在最后借她的圣杯愿望将她送往没有战争的伊莉雅世界。正是在伊莉雅身边，美游第一次学会了作为普通少女展露微笑，并在《3rei!!》中与伊莉雅一起杀回绝境营救哥哥。",
+    "variants": [
+      {"form": "朔月美游 / 美游·艾德费尔特", "work": "魔法少女☆伊莉雅 & 雪下的誓言", "note": "串联起两个平行世界的核心圣杯少女，与兄长士郎的羁绊感人至深。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "prisma-illya", "sectionId": "analysis", "label": "《雪下的誓言》：美游的祈愿与兄妹跨越平行世界的救赎"}
+    ]
+  },
+  {
+    "id": "ryougi-shiki",
+    "name": "两仪式",
+    "originalName": "両儀式",
+    "bgmQuery": "両儀式",
+    "aliases": ["式姐", "根源式", "两仪织", "直死之魔眼"],
+    "roleClass": "根源连接者 · 直死之魔眼持有者",
+    "group": "typemoon_core",
+    "groupLabel": "广义型月 · 世界观基石",
+    "faction": "伽蓝之堂 / 两仪家",
+    "debutWork": "kara-no-kyoukai",
+    "works": ["kara-no-kyoukai", "typemoon-cosmology", "tsukihime"],
+    "trueIdentity": "退魔名门两仪家继承人，生来便被家族通过特殊仪式连接至宇宙终极坐标「根源之涡」，体内栖居着统合根源的第三人格「两仪式（根源式）」与表层人格「式」「织」。昏迷两年苏醒后，因“织”的牺牲获得可直视万物死线与死点的「直死之魔眼」。",
+    "fateArc": "整部《空之境界》是一场关于“空虚的杀人冲动如何被笨拙而纯粹的日常善意温柔填满”的哲学诗。她口中那句“只要是活着的，就算是神也杀给你看”成为整个型月宇宙最具辨识度的宣言，而在黑桐干也无条件信任的守护下，式最终跨过杀意与孤独，与干也组建了平凡温暖的家庭。",
+    "variants": [
+      {"form": "两仪式（表层人格「式」& 根源人格「「両儀式」」）", "work": "空之境界全章 & 未来福音", "note": "全型月最直接连通「根源之涡」的肉体奇迹，在 FGO 中亦曾以联动剑/杀两职阶客串。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "kara-no-kyoukai", "sectionId": "analysis", "label": "空之境界：双重人格、直死之魔眼与根源之涡的哲学解读"}
+    ]
+  },
+  {
+    "id": "kokutou-mikiya",
+    "name": "黑桐干也",
+    "originalName": "黒桐幹也",
+    "bgmQuery": "黒桐幹也",
+    "aliases": ["干也", "型月第一凡人丈夫", "找东西专家"],
+    "roleClass": "普通人类 · 伽蓝之堂调查员",
+    "group": "typemoon_core",
+    "groupLabel": "广义型月 · 世界观基石",
+    "faction": "伽蓝之堂",
+    "debutWork": "kara-no-kyoukai",
+    "works": ["kara-no-kyoukai"],
+    "trueIdentity": "毫无魔术资质、毫无超能力的纯粹普通人，却拥有令苍崎橙子都赞叹的极致情报检索力与“绝不伤害任何人”的澄澈心性。",
+    "fateArc": "在雪夜偶遇穿着和服的两仪式后便一见倾心；在式陷入连环杀人嫌疑、连她自己都认定自己是怪物时，干也用近乎顽固的信任与宽容拉住了坠向深渊的她，甚至愿以背负她一切罪孽的觉悟陪伴终生——是型月作品里“平凡人性胜过冰冷神秘”的终极范本。",
+    "variants": [
+      {"form": "伽蓝之堂调查员黑桐干也", "work": "空之境界全章", "note": "与两仪式育有女儿两仪未那，是全型月罕见的纯爱圆满夫妻。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "kara-no-kyoukai", "sectionId": "analysis", "label": "空之境界：为什么普通人黑桐干也能拉住直连根源的两仪式"}
+    ]
+  },
+  {
+    "id": "aozaki-touko",
+    "name": "苍崎橙子",
+    "originalName": "蒼崎橙子",
+    "bgmQuery": "蒼崎橙子",
+    "aliases": ["橙子", "伤痛之赤", "最高位人偶师", "伽蓝之堂社长"],
+    "roleClass": "冠位指定封印魔术师 · 最高位人偶师",
+    "group": "typemoon_core",
+    "groupLabel": "广义型月 · 世界观基石",
+    "faction": "伽蓝之堂（原时钟塔封印指定逃亡者）",
+    "debutWork": "kara-no-kyoukai",
+    "works": ["kara-no-kyoukai", "mahoutsukai-no-yoru", "fsn-hf", "el-melloi-case-files"],
+    "trueIdentity": "苍崎家原本惊才绝艳的长女、苍崎青子的亲姐姐。魔术协会赐予最高色彩称号「冠位（Grand）/ 伤痛之赤（忌讳称呼）」的绝代人偶魔术与卢恩魔术大师。当年被祖父剥夺第五魔法继承权转授妹妹后彻底与家族决裂，如今凭无数与本人毫无二致的完美人偶备份实现近乎不死。",
+    "fateArc": "她是串联起《魔法使之夜》《空之境界》《Fate/stay night [HF]》与《埃尔梅罗二世事件簿》四大作品的头号跨界灵魂人物！在魔夜中是极具压迫感的复仇姐姐；在空境中是洒脱优雅的侦探事务所社长；而在 HF 线大结局中，远坂凛与樱正是重金辗转找上这位神秘的红发人偶师，买下她的顶级人偶替身才让卫宫士郎的灵魂重新拥有了鲜活肉体！",
+    "variants": [
+      {"form": "魔夜青年橙子 → 空境/HF/事件簿成熟人偶师苍崎橙子", "work": "魔法使之夜 / 空之境界 / FSN HF / 事件簿", "note": "戴眼镜时温和理性、摘下眼镜则变为冷酷无情魔术师的经典人格开关。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "fsn-hf", "sectionId": "connections", "label": "HF线跨作闭环：远坂凛在结尾遇到的人偶师正是苍崎橙子！"},
+      {"workSlug": "kara-no-kyoukai", "sectionId": "details", "label": "空之境界：完美人偶替身理论与「第五章矛盾螺旋」"},
+      {"workSlug": "mahoutsukai-no-yoru", "sectionId": "analysis", "label": "魔法使之夜：苍崎姐妹的传承决裂与游乐园之夜"}
+    ]
+  },
+  {
+    "id": "aozaki-aoko",
+    "name": "苍崎青子",
+    "originalName": "蒼崎青子",
+    "bgmQuery": "蒼崎青子",
+    "aliases": ["青子", "魔法使", "Miss Blue", "第五魔法使", "人类弹头"],
+    "roleClass": "现存五大魔法使之一 · 第五魔法「青」",
+    "group": "typemoon_core",
+    "groupLabel": "广义型月 · 世界观基石",
+    "faction": "独立魔法使（苍崎家继承人）",
+    "debutWork": "mahoutsukai-no-yoru",
+    "works": ["mahoutsukai-no-yoru", "tsukihime", "typemoon-cosmology"],
+    "trueIdentity": "苍崎家次女，魔术回路质量平凡却拥有无与伦比的破坏魔术转化效率，被祖父突然指定继承家业与世间仅存五席之一的「第五魔法（青）」。虽然是姊妹夺嫡战的胜利者，内心却始终为夺走姐姐苦心钻研的一切而愧疚。",
+    "fateArc": "在《魔法使之夜》中从暴躁的高中少女一步步成长为真正驾驭时间与因果借贷的第五魔法使，为了救活山中少年静希草十郎甚至冒着加速宇宙热寂的代价动用第五魔法；十年后她以云游魔法使身份路过三咲町，将可以封印直死魔眼的「魔眼杀」眼镜送给幼年远野志贵，直接开启了《月姬》的全部命运。",
+    "variants": [
+      {"form": "高中少女苍崎青子（魔夜）→ 成熟魔法使老师（月姬）", "work": "魔法使之夜（2026剧场版）/ 月姬", "note": "横跨《魔法使之夜》与《月姬》的灵魂导师，型月战力与格局天花板之一。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "mahoutsukai-no-yoru", "sectionId": "analysis", "label": "魔法使之夜：第五魔法「青」的本质与青子的成长蜕变"},
+      {"workSlug": "tsukihime", "sectionId": "connections", "label": "月姬起点：为什么青子送给志贵的眼镜改变了整部月姬"}
+    ]
+  },
+  {
+    "id": "kuonji-alice",
+    "name": "久远寺有珠",
+    "originalName": "久遠寺有珠",
+    "bgmQuery": "久遠寺有珠",
+    "aliases": ["有珠", "最后纯血魔女", "童话魔术使"],
+    "roleClass": "魔女 · 童话体系魔术（Ploy Kickshaw）",
+    "group": "typemoon_core",
+    "groupLabel": "广义型月 · 世界观基石",
+    "faction": "久远寺洋馆",
+    "debutWork": "mahoutsukai-no-yoru",
+    "works": ["mahoutsukai-no-yoru", "typemoon-cosmology"],
+    "trueIdentity": "继承第一魔法相关体系「童话魔术」的现代最后纯血魔女，隐居在三咲町森林洋馆中，以母亲遗留的鹅妈妈童谣具现出「桥之巨人」「雾中伦敦」等远超常规魔术的三大秘宝使魔。",
+    "fateArc": "外表孤傲冷清、深守“魔术师绝不能被常人知晓”的古老戒律，却在与青子和不谙世事的山中少年静希草十郎的同居日常里渐渐融化坚冰，展现出古老神秘面对现代文明时的傲骨与一丝温柔。",
+    "variants": [
+      {"form": "久远寺洋馆主人久远寺有珠", "work": "魔法使之夜（2026剧场版）", "note": "型月第一魔法系谱在现代世界最珍贵的直系缩影。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "mahoutsukai-no-yoru", "sectionId": "details", "label": "魔法使之夜：童话魔术 Ploy 与第一魔法的隐秘渊源"}
+    ]
+  },
+  {
+    "id": "arcueid-brunestud",
+    "name": "爱尔奎特·布伦史塔德",
+    "originalName": "アルクェイド・ブリュンスタッド",
+    "bgmQuery": "アルクェイド・ブリュンスタッド",
+    "aliases": ["爱尔奎特", "公主", "白姬", "真祖公主", "月姬"],
+    "roleClass": "真祖公主 · 星球抑止力（盖亚）触手",
+    "group": "typemoon_core",
+    "groupLabel": "广义型月 · 世界观基石",
+    "faction": "真祖 / 星球盖亚侧",
+    "debutWork": "tsukihime",
+    "works": ["tsukihime", "typemoon-cosmology", "emiya-gohan-carnival"],
+    "trueIdentity": "地球星球意志（盖亚）以月球之王「朱月（Type-Moon）」为蓝本诞生的最高位吸血种真祖，本是用来处决堕落同族与死徒的终极兵器，实力凌驾于常规英灵之上，也是“TYPE-MOON”社团名字的真正精神图腾。",
+    "fateArc": "生来被当作无情感处刑工具、仅在猎杀邪恶死徒罗亚时苏醒，却在白天街角被拥有直死魔眼的少年远野志贵失控一刀切成十七块。重塑肉体后强拉虚弱的志贵充当保镖，在笨拙而炽烈的共同战斗中第一次尝到爱与欢笑的滋味，代表了与 Fate“人理侧”遥相对望的型月“星球侧”巅峰美学。",
+    "variants": [
+      {"form": "真祖公主爱尔奎特（月姬表线 / 重制版）", "work": "月姬（2000 / 2021重制版）& 幻想嘉年华", "note": "平时封印七成力量压制吸血冲动；在 FGO 亦有作为「Archetype: Earth」的特别联动形态。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "tsukihime", "sectionId": "analysis", "label": "月姬：白月真祖与死徒二十七祖构成的暗夜法则"},
+      {"workSlug": "typemoon-cosmology", "sectionId": "analysis", "label": "宇宙法则：为什么爱尔奎特所在世界线与 Fate 英灵召唤互斥"}
+    ]
+  },
+  {
+    "id": "tohno-shiki",
+    "name": "远野志贵",
+    "originalName": "遠野志貴",
+    "bgmQuery": "遠野志貴",
+    "aliases": ["志贵", "七夜志贵", "推土机", "直死魔眼少年"],
+    "roleClass": "退魔七夜后裔 · 直死之魔眼持有者",
+    "group": "typemoon_core",
+    "groupLabel": "广义型月 · 世界观基石",
+    "faction": "远野家 / 退魔七夜",
+    "debutWork": "tsukihime",
+    "works": ["tsukihime", "mahoutsukai-no-yoru", "emiya-gohan-carnival"],
+    "trueIdentity": "原名七夜志贵，灭门退魔世家七夜一族的唯一遗孤，被远野家主改写记忆收养。童年濒死体验令他与两仪式同样觉醒了「直死之魔眼」（但凡人肉体负荷极重，需依赖苍崎青子赠予的“魔眼杀”眼镜封印）。",
+    "fateArc": "在看似平和的高中生活下，随着远野家隐秘血脉与死徒罗亚转生事件爆发，他凭一把折叠小刀与直死魔眼斩断不死吸血鬼的死点，在真祖爱尔奎特、埋葬机关代行者希耶尔与远野家暗影之间谱写了型月最早的传奇视觉小说。",
+    "variants": [
+      {"form": "原版 & 2021重制版远野志贵", "work": "月姬 & 幻想嘉年华", "note": "其直死魔眼虽与两仪式同源，但因非根源直连者，长期使用极易灼烧大脑。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "tsukihime", "sectionId": "outline", "label": "月姬：直死之魔眼、七夜血脉与罗亚转生之战"}
+    ]
+  },
+  {
+    "id": "zelretch",
+    "name": "基修亚·泽尔里奇·修拜因奥古",
+    "originalName": "キシュア・ゼルレッチ・シュバインオーグ",
+    "bgmQuery": "ゼルレッチ",
+    "aliases": ["宝石翁", "第二魔法使", "万华镜", "老爷爷"],
+    "roleClass": "第二魔法使 · 平行世界运营者",
+    "group": "typemoon_core",
+    "groupLabel": "广义型月 · 世界观基石",
+    "faction": "独立魔法使 / 时钟塔元老",
+    "debutWork": "fsn-hf",
+    "works": ["holy-grail-chronicle", "fsn-hf", "hollow-ataraxia", "tsukihime", "fate-strange-fake", "typemoon-cosmology"],
+    "trueIdentity": "现存五大魔法使中最富传奇色彩的「第二魔法使」，执掌「平行世界运营（万华镜）」，曾以一己之力迎战坠落的月球之王朱月并将其击退（在月姬世界线因被反噬沦为死徒二十七祖第四位，在 Fate 线则未成二十七祖制度一员）。",
+    "fateArc": "全型月宇宙幕后的“老顽童总调度师”：1800 年亲自担任冬木御三家建杯见证人；赐予远坂家「宝石剑泽尔里奇」的设计图，直接让 HF 线的凛与士郎跨平行世界抽取无限魔力击败黑樱；在《strange Fake》与《Hollow Ataraxia》背后默默俯瞰平行世界树的编纂与修剪。",
+    "variants": [
+      {"form": "第二魔法使宝石翁泽尔里奇", "work": "圣杯前史 / HF / HA / 月姬 / strange Fake", "note": "全宇宙唯一能在 Fate 线与月姬线之间自由穿梭的超级观测者。"}
+    ],
+    "featuredAnalyses": [
+      {"workSlug": "holy-grail-chronicle", "sectionId": "origin-three-families", "label": "圣杯建杯：第二魔法使为何愿为冬木御三家作证"},
+      {"workSlug": "fsn-hf", "sectionId": "details", "label": "HF线：宝石剑泽尔里奇与平行世界魔力抽取原理"},
+      {"workSlug": "typemoon-cosmology", "sectionId": "analysis", "label": "宇宙法则：第二魔法与“万华镜”平行世界树"}
+    ]
+  }
+]

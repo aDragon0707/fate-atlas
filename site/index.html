@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fate &amp; TYPE-MOON 圣杯档案馆 · Fate Grand Atlas</title>
+  <meta name="description" content="Fate 全系列观影引导、冬木圣杯战争编年史、18部深度剧情与细节分析、50位去重核心人物高清头像与可交互命运纠缠身份图谱。" />
+  <link rel="stylesheet" href="styles.css" />
+  <script id="artifact-contract" type="application/json">
+  {
+    "primary_job": "explain",
+    "selected_pattern": "interactive-editorial-atlas-and-graph",
+    "why_html": "Reveals cross-work fate entanglement graphs with portrait nodes, interactive watch-order tracking, instant bidirectional character-to-plot deep links, and shareable static web publishing.",
+    "sources_used": [
+      "data/watch_guide.json",
+      "data/chronicle.json",
+      "data/works.json",
+      "data/characters.json",
+      "data/relations.json",
+      "content/works/*.md",
+      "data/portraits_manifest.json"
+    ],
+    "exports": [
+      "Copy Watch Progress as Obsidian Markdown",
+      "Copy Shareable Deep Link"
+    ],
+    "verification": "scripts/validate_atlas.py + scripts/build_site.py + headless browser visual & click-through audit"
+  }
+  </script>
+</head>
+<body>
+  <!-- Sticky Navigation Shell -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#guide" data-nav="guide">
+        <span class="brand-sigil" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="26" height="26" fill="none">
+            <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="1.2" opacity="0.65"/>
+            <polygon points="18,4 22.2,13.5 32,14.5 24.5,21.2 26.8,31 18,25.8 9.2,31 11.5,21.2 4,14.5 13.8,13.5" stroke="currentColor" stroke-width="1.2" fill="none"/>
+            <circle cx="18" cy="18" r="4" fill="currentColor" opacity="0.85"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">圣杯档案馆</span>
+          <span class="brand-sub">FATE GRAND ATLAS</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#guide" class="nav-link" data-nav="guide">观影引导</a>
+        <a href="#chronicle" class="nav-link" data-nav="chronicle">圣杯编年史</a>
+        <a href="#work/fate-zero" class="nav-link" data-nav="works">剧情与分析</a>
+        <a href="#graph" class="nav-link" data-nav="graph">命运图谱</a>
+        <a href="#characters" class="nav-link" data-nav="characters">人物图鉴</a>
+        <a href="#lore" class="nav-link" data-nav="lore">宇宙法则</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn search-trigger" id="openSearchBtn" title="全局检索 (Ctrl+K)" aria-label="全局检索">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"/>
+          </svg>
+          <span class="search-trigger-text">检索人物 / 剧情</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button type="button" class="icon-btn" id="copyShareBtn" data-export-label="Copy Shareable Deep Link" title="复制当前页面深链接分享给朋友" aria-label="Copy Shareable Deep Link">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+          </svg>
+          <span class="btn-label-desktop">分享链接</span>
+        </button>
+
+        <button type="button" class="icon-btn theme-btn" id="themeToggleBtn" title="切换黑曜石暗色 / 羊皮纸浅色主题" aria-label="切换深浅主题">
+          <span class="theme-icon" id="themeIcon">☀</span>
+          <span class="btn-label-desktop" id="themeText">羊皮纸浅色</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Stage -->
+  <main id="appMain" class="app-main">
+    <div class="loading-shell">正在加载圣杯档案馆数据…</div>
+  </main>
+
+  <!-- Footer Attribution -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Fate &amp; TYPE-MOON 圣杯档案馆</strong> · 全开放百科 · 权威设定交叉核验与去重版
+      </div>
+      <div class="footer-note">
+        本站点为非商业同人学习与设定考据整理项目；核心设定交叉核验自 <em>Fate/complete material</em>、<em>FGO Material</em> 与 <em>TYPE-MOON Ace</em> 官方年表（截至 2026 年 12 月）。角色图像检索自 Bangumi 公开词条，作品与角色著作权归 TYPE-MOON / ufotable / Aniplex 及各制作委员会所有。
+      </div>
+    </div>
+  </footer>
+
+  <!-- Right Slide-Over Character Identity & Plot-Link Dossier Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="char-drawer" id="charDrawer" aria-label="人物身份与命运档案" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-header-meta" id="drawerHeaderMeta">人物身份档案</div>
+      <div class="drawer-header-actions">
+        <button type="button" class="ghost-btn small" id="drawerGraphFocusBtn">在图谱中聚焦</button>
+        <button type="button" class="close-btn" id="drawerCloseBtn" aria-label="关闭档案">✕</button>
+      </div>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- Global Command Palette Search Modal -->
+  <div class="modal-backdrop" id="searchModal" aria-hidden="true">
+    <div class="search-dialog" role="dialog" aria-modal="true" aria-label="全局检索">
+      <div class="search-input-row">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"/>
+          <line x1="16.5" y1="16.5" x2="21" y2="21"/>
+        </svg>
+        <input type="text" id="globalSearchInput" placeholder="输入真名、外号（红A / 呆毛王 / 金闪闪 / 麻婆 / 二世）、作品或专有名词…" autocomplete="off" />
+        <button type="button" class="close-btn" id="closeSearchBtn" aria-label="关闭搜索">ESC</button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Full-Res Poster Lightbox -->
+  <div class="lightbox-backdrop" id="posterLightbox" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button type="button" class="close-btn lightbox-close" id="lightboxCloseBtn" aria-label="关闭大图">✕</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- Compiled Data + Graph Engine + App Controller (Zero External CDN, Offline Ready) -->
+  <script src="atlas-data.js"></script>
+  <script src="graph.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
