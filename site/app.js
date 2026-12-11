@@ -406,6 +406,9 @@
     const params = new URLSearchParams(queryPart || "");
     const head = segments[0] || "guide";
 
+    if (activeGraphInstance && typeof activeGraphInstance.destroy === "function") {
+      activeGraphInstance.destroy();
+    }
     activeGraphInstance = null;
 
     if (head === "guide") {
@@ -955,9 +958,6 @@
       },
     });
     activeGraphInstance.mount(scope, focusCharId);
-    if (focusCharId && CHAR_MAP.has(focusCharId)) {
-      openCharDrawer(focusCharId);
-    }
   }
 
   /* ==================== View 5: Characters Directory ==================== */
@@ -1243,14 +1243,23 @@
     if (!currentDrawerCharId) return;
     const cid = currentDrawerCharId;
     const ch = CHAR_MAP.get(cid);
+    closeCharDrawer();
+
+    // If already on the graph view, focus live without destroying the canvas!
+    if (activeGraphInstance) {
+      activeGraphInstance.focusNode(cid, { animate: true, openDrawer: false });
+      showToast(`已在图谱中居中聚焦：${ch ? ch.name.split("（")[0] : cid}`);
+      return;
+    }
+
     const scope =
       ch && (ch.group === "fuyuki_masters" || ch.group === "fuyuki_servants")
         ? "fuyuki"
         : ch && ch.group === "typemoon_core"
         ? "typemoon"
         : "all";
-    closeCharDrawer();
     navigateTo(`#graph?scope=${scope}&focus=${cid}`);
+    showToast(`已在图谱中聚焦：${ch ? ch.name.split("（")[0] : cid}`);
   });
 
   /* ==================== Global Click Delegation ==================== */
